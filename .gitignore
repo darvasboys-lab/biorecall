@@ -1,0 +1,4 @@
+node_modules/
+push-subscription.json
+.env
+*.pdf

@@ -1,0 +1,10 @@
+# BioRecall V1.1 Mobile
+Mobile-first biochemistry revision PWA. Original educational prompts aligned to Satyanarayana & Chakrapani, Biochemistry 4e (2013); textbook excluded. Starter bank of 64 study items across 5 populated chapters, with all 43 chapters indexed.
+## Deploy
+Settings → Pages → Deploy from a branch → main → / (root). Save. Open the Pages URL on iPhone Safari, then Share → Add to Home Screen. Offline caching follows a successful initial load. Personal progress stays on the device; export backups from Settings.
+## Learning
+Mixed revision prioritizes due then new cards; other modes allow early practice. Again: 10 minutes. Hard: one day and lower stage. Good: next stage (1,3,7,14,30,60,120 days). Easy: two stages. Wrong MCQs require Again. Three sessions are a daily target; completing a session increments the count, not a time-specific attendance record.
+## Reminders
+Calendar reminders are available in Settings. Web Push requires HTTPS, Home Screen installation on supported iPhones, a VAPID public key and permission. Generate keys using web-push, keep the private key and subscription JSON private, and set GitHub Actions secrets VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY, VAPID_SUBJECT (your contact URI), PUSH_SUBSCRIPTION. The scheduled workflow, when present, runs at approximately 8 AM, 2 PM and 9 PM IST, with best-effort delivery. Test manually from Actions. Never commit secrets, subscription files or the original PDF.
+## Content
+Edit data.json with stable unique IDs; options put the correct answer first (shuffled on display). Source chapter references are printed page ranges. Educational use; not a clinically validated question bank. Review the older edition against current evidence before clinical use.

@@ -1,0 +1,988 @@
+{
+  "chapters": [
+    {
+      "id": 1,
+      "name": "Biomolecules and the cell",
+      "section": "Chemical Constituents of Life",
+      "pages": "3–8"
+    },
+    {
+      "id": 2,
+      "name": "Carbohydrates",
+      "section": "Chemical Constituents of Life",
+      "pages": "9–27"
+    },
+    {
+      "id": 3,
+      "name": "Lipids",
+      "section": "Chemical Constituents of Life",
+      "pages": "28–42"
+    },
+    {
+      "id": 4,
+      "name": "Proteins and amino acids",
+      "section": "Chemical Constituents of Life",
+      "pages": "43–68"
+    },
+    {
+      "id": 5,
+      "name": "Nucleic acids and nucleotides",
+      "section": "Chemical Constituents of Life",
+      "pages": "69–84"
+    },
+    {
+      "id": 6,
+      "name": "Enzymes",
+      "section": "Chemical Constituents of Life",
+      "pages": "85–115"
+    },
+    {
+      "id": 7,
+      "name": "Vitamins",
+      "section": "Chemical Constituents of Life",
+      "pages": "116–164"
+    },
+    {
+      "id": 8,
+      "name": "Digestion and absorption",
+      "section": "Physiological Biochemistry",
+      "pages": "165–181"
+    },
+    {
+      "id": 9,
+      "name": "Plasma proteins",
+      "section": "Physiological Biochemistry",
+      "pages": "182–195"
+    },
+    {
+      "id": 10,
+      "name": "Hemoglobin and porphyrins",
+      "section": "Physiological Biochemistry",
+      "pages": "196–220"
+    },
+    {
+      "id": 11,
+      "name": "Biological oxidation",
+      "section": "Physiological Biochemistry",
+      "pages": "221–240"
+    },
+    {
+      "id": 12,
+      "name": "Introduction to metabolism",
+      "section": "Metabolisms",
+      "pages": "241–243"
+    },
+    {
+      "id": 13,
+      "name": "Metabolism of carbohydrates",
+      "section": "Metabolisms",
+      "pages": "244–284"
+    },
+    {
+      "id": 14,
+      "name": "Metabolism of lipids",
+      "section": "Metabolisms",
+      "pages": "285–329"
+    },
+    {
+      "id": 15,
+      "name": "Metabolism of amino acids",
+      "section": "Metabolisms",
+      "pages": "330–379"
+    },
+    {
+      "id": 16,
+      "name": "Integration of metabolism",
+      "section": "Metabolisms",
+      "pages": "380–386"
+    },
+    {
+      "id": 17,
+      "name": "Metabolism of nucleotides",
+      "section": "Metabolisms",
+      "pages": "387–402"
+    },
+    {
+      "id": 18,
+      "name": "Mineral metabolism",
+      "section": "Metabolisms",
+      "pages": "403–426"
+    },
+    {
+      "id": 19,
+      "name": "Hormones",
+      "section": "Clinical Biochemistry and Nutrition",
+      "pages": "427–452"
+    },
+    {
+      "id": 20,
+      "name": "Organ function tests",
+      "section": "Clinical Biochemistry and Nutrition",
+      "pages": "453–467"
+    },
+    {
+      "id": 21,
+      "name": "Water, electrolyte and acid-base balance",
+      "section": "Clinical Biochemistry and Nutrition",
+      "pages": "468–486"
+    },
+    {
+      "id": 22,
+      "name": "Tissue proteins and body fluids",
+      "section": "Clinical Biochemistry and Nutrition",
+      "pages": "487–501"
+    },
+    {
+      "id": 23,
+      "name": "Nutrition",
+      "section": "Clinical Biochemistry and Nutrition",
+      "pages": "502–522"
+    },
+    {
+      "id": 24,
+      "name": "DNA-replication, recombination and repair",
+      "section": "Molecular Biology and Biotechnology",
+      "pages": "523–541"
+    },
+    {
+      "id": 25,
+      "name": "Transcription and translation",
+      "section": "Molecular Biology and Biotechnology",
+      "pages": "542–565"
+    },
+    {
+      "id": 26,
+      "name": "Regulation of gene expression",
+      "section": "Molecular Biology and Biotechnology",
+      "pages": "566–577"
+    },
+    {
+      "id": 27,
+      "name": "Recombinant DNA and biotechnology",
+      "section": "Molecular Biology and Biotechnology",
+      "pages": "578–618"
+    },
+    {
+      "id": 28,
+      "name": "Human genome project",
+      "section": "Current Topics",
+      "pages": "619–624"
+    },
+    {
+      "id": 29,
+      "name": "Gene therapy",
+      "section": "Current Topics",
+      "pages": "625–633"
+    },
+    {
+      "id": 30,
+      "name": "Bioinformatics",
+      "section": "Current Topics",
+      "pages": "634–637"
+    },
+    {
+      "id": 31,
+      "name": "Metabolism of xenobiotics (detoxification)",
+      "section": "Current Topics",
+      "pages": "638–643"
+    },
+    {
+      "id": 32,
+      "name": "Prostaglandins and related compounds",
+      "section": "Current Topics",
+      "pages": "644–649"
+    },
+    {
+      "id": 33,
+      "name": "Biological membranes and transport",
+      "section": "Current Topics",
+      "pages": "650–654"
+    },
+    {
+      "id": 34,
+      "name": "Free radicals and antioxidants",
+      "section": "Current Topics",
+      "pages": "655–661"
+    },
+    {
+      "id": 35,
+      "name": "Environmental biochemistry",
+      "section": "Current Topics",
+      "pages": "662–668"
+    },
+    {
+      "id": 36,
+      "name": "Insulin, glucose homeostasis, and diabetes mellitus",
+      "section": "Current Topics",
+      "pages": "669–684"
+    },
+    {
+      "id": 37,
+      "name": "Cancer",
+      "section": "Current Topics",
+      "pages": "685–694"
+    },
+    {
+      "id": 38,
+      "name": "Acquired immunodeficiency syndrome (AIDS)",
+      "section": "Current Topics",
+      "pages": "695–702"
+    },
+    {
+      "id": 39,
+      "name": "Introduction to bioorganic chemistry",
+      "section": "Basics to Learn Biochemistry",
+      "pages": "703–707"
+    },
+    {
+      "id": 40,
+      "name": "Overview of biophysical chemistry",
+      "section": "Basics to Learn Biochemistry",
+      "pages": "708–718"
+    },
+    {
+      "id": 41,
+      "name": "Tools of biochemistry",
+      "section": "Basics to Learn Biochemistry",
+      "pages": "719–731"
+    },
+    {
+      "id": 42,
+      "name": "Immunology",
+      "section": "Basics to Learn Biochemistry",
+      "pages": "732–736"
+    },
+    {
+      "id": 43,
+      "name": "Genetics",
+      "section": "Basics to Learn Biochemistry",
+      "pages": "737–744"
+    }
+  ],
+  "cards": [
+    {
+      "id": "1-001",
+      "chapter": 1,
+      "type": "Flashcard",
+      "q": "Which organelle contains the electron transport chain?",
+      "a": "Inner mitochondrial membrane.",
+      "topic": "Cell",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 1, pp. 3–8"
+    },
+    {
+      "id": "1-002",
+      "chapter": 1,
+      "type": "Flashcard",
+      "q": "Which organelle contains catalase?",
+      "a": "Peroxisome.",
+      "topic": "Cell",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 1, pp. 3–8"
+    },
+    {
+      "id": "1-003",
+      "chapter": 1,
+      "type": "Flashcard",
+      "q": "What is the major function of rough ER?",
+      "a": "Protein synthesis by attached ribosomes.",
+      "topic": "Cell",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 1, pp. 3–8"
+    },
+    {
+      "id": "1-004",
+      "chapter": 1,
+      "type": "Flashcard",
+      "q": "Which organelle contains acid hydrolases?",
+      "a": "Lysosome.",
+      "topic": "Cell",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 1, pp. 3–8"
+    },
+    {
+      "id": "2-005",
+      "chapter": 2,
+      "type": "Flashcard",
+      "q": "What distinguishes an aldose from a ketose?",
+      "a": "An aldose contains an aldehyde group; a ketose contains a ketone group.",
+      "topic": "Carbohydrates",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 2, pp. 9–27"
+    },
+    {
+      "id": "2-006",
+      "chapter": 2,
+      "type": "Flashcard",
+      "q": "What are the components of lactose?",
+      "a": "Glucose and galactose.",
+      "topic": "Carbohydrates",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 2, pp. 9–27"
+    },
+    {
+      "id": "2-007",
+      "chapter": 2,
+      "type": "Flashcard",
+      "q": "Which polysaccharide is the animal carbohydrate reserve?",
+      "a": "Glycogen.",
+      "topic": "Carbohydrates",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 2, pp. 9–27"
+    },
+    {
+      "id": "3-008",
+      "chapter": 3,
+      "type": "Flashcard",
+      "q": "What are the four lipid classes in this textbook?",
+      "a": "Simple, complex, derived and miscellaneous lipids.",
+      "topic": "Classification",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 3, pp. 28–42"
+    },
+    {
+      "id": "3-009",
+      "chapter": 3,
+      "type": "Flashcard",
+      "q": "Which two fatty acids are essential in the diet?",
+      "a": "Linoleic acid (ω-6) and α-linolenic acid (ω-3).",
+      "topic": "Fatty acids",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 3, pp. 28–42"
+    },
+    {
+      "id": "3-010",
+      "chapter": 3,
+      "type": "Flashcard",
+      "q": "What does 18:2 mean in fatty acid notation?",
+      "a": "18 carbon atoms and two double bonds.",
+      "topic": "Fatty acids",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 3, pp. 28–42"
+    },
+    {
+      "id": "3-011",
+      "chapter": 3,
+      "type": "Flashcard",
+      "q": "What makes a fatty acid polyunsaturated?",
+      "a": "At least two carbon–carbon double bonds.",
+      "topic": "Fatty acids",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 3, pp. 28–42"
+    },
+    {
+      "id": "3-012",
+      "chapter": 3,
+      "type": "Flashcard",
+      "q": "What is the carbon count of palmitate and stearate?",
+      "a": "Palmitate: 16; stearate: 18.",
+      "topic": "Fatty acids",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 3, pp. 28–42"
+    },
+    {
+      "id": "3-013",
+      "chapter": 3,
+      "type": "Flashcard",
+      "q": "What forms a triacylglycerol?",
+      "a": "Glycerol esterified to three fatty acids.",
+      "topic": "Triacylglycerols",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 3, pp. 28–42"
+    },
+    {
+      "id": "3-014",
+      "chapter": 3,
+      "type": "Flashcard",
+      "q": "What does iodine number reflect?",
+      "a": "Degree of unsaturation of a fat or oil.",
+      "topic": "Lipid chemistry",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 3, pp. 28–42"
+    },
+    {
+      "id": "3-015",
+      "chapter": 3,
+      "type": "Flashcard",
+      "q": "What does saponification number measure?",
+      "a": "Milligrams of KOH needed to saponify one gram of fat or oil.",
+      "topic": "Lipid chemistry",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 3, pp. 28–42"
+    },
+    {
+      "id": "3-016",
+      "chapter": 3,
+      "type": "Flashcard",
+      "q": "What is the backbone of sphingomyelin?",
+      "a": "Sphingosine, rather than glycerol.",
+      "topic": "Phospholipids",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 3, pp. 28–42"
+    },
+    {
+      "id": "3-017",
+      "chapter": 3,
+      "type": "Flashcard",
+      "q": "Which lipid acts as the major surface-active phospholipid in lung surfactant?",
+      "a": "Dipalmitoyl phosphatidylcholine (DPPC; dipalmitoyl lecithin).",
+      "topic": "Phospholipids",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 3, pp. 28–42"
+    },
+    {
+      "id": "3-018",
+      "chapter": 3,
+      "type": "Flashcard",
+      "q": "What distinguishes gangliosides from cerebrosides?",
+      "a": "Gangliosides contain at least one sialic acid residue.",
+      "topic": "Glycolipids",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 3, pp. 28–42"
+    },
+    {
+      "id": "3-019",
+      "chapter": 3,
+      "type": "Flashcard",
+      "q": "Name three major classes of compounds derived from cholesterol.",
+      "a": "Bile acids, steroid hormones and vitamin D.",
+      "topic": "Cholesterol",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 3, pp. 28–42"
+    },
+    {
+      "id": "3-020",
+      "chapter": 3,
+      "type": "Flashcard",
+      "q": "What is the position of the hydroxyl group of cholesterol?",
+      "a": "Carbon 3.",
+      "topic": "Cholesterol",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 3, pp. 28–42"
+    },
+    {
+      "id": "3-021",
+      "chapter": 3,
+      "type": "Flashcard",
+      "q": "Why do phospholipids spontaneously form bilayers in water?",
+      "a": "Hydrophilic heads face water; hydrophobic tails cluster inward.",
+      "topic": "Membranes",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 3, pp. 28–42"
+    },
+    {
+      "id": "3-022",
+      "chapter": 3,
+      "type": "Flashcard",
+      "q": "Which phospholipid participates in hormone second-messenger signaling?",
+      "a": "Phosphatidylinositol and its phosphorylated derivatives.",
+      "topic": "Phospholipids",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 3, pp. 28–42"
+    },
+    {
+      "id": "3-023",
+      "chapter": 3,
+      "type": "MCQ",
+      "q": "A premature infant has respiratory distress due to insufficient surfactant. Which lipid is deficient?",
+      "a": "DPPC lowers alveolar surface tension; its deficiency predisposes to alveolar collapse.",
+      "topic": "Clinical",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 3, pp. 28–42",
+      "options": [
+        "DPPC",
+        "Cholesteryl ester",
+        "Triacylglycerol",
+        "Ganglioside GM1"
+      ]
+    },
+    {
+      "id": "3-024",
+      "chapter": 3,
+      "type": "MCQ",
+      "q": "Which fatty acid is essential in humans?",
+      "a": "Linoleic acid must be supplied by the diet.",
+      "topic": "Fatty acids",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 3, pp. 28–42",
+      "options": [
+        "Linoleic acid",
+        "Palmitic acid",
+        "Stearic acid",
+        "Oleic acid"
+      ]
+    },
+    {
+      "id": "3-025",
+      "chapter": 3,
+      "type": "MCQ",
+      "q": "Which measurement increases with the number of double bonds in a comparable fat sample?",
+      "a": "Iodine is added at unsaturated bonds.",
+      "topic": "Lipid chemistry",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 3, pp. 28–42",
+      "options": [
+        "Iodine number",
+        "Saponification number",
+        "Acid number",
+        "Reichert–Meissl number"
+      ]
+    },
+    {
+      "id": "3-026",
+      "chapter": 3,
+      "type": "MCQ",
+      "q": "Which class contains sialic acid?",
+      "a": "Sialic acid is a distinguishing feature of gangliosides.",
+      "topic": "Glycolipids",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 3, pp. 28–42",
+      "options": [
+        "Gangliosides",
+        "Waxes",
+        "Triacylglycerols",
+        "Cholesteryl esters"
+      ]
+    },
+    {
+      "id": "3-027",
+      "chapter": 3,
+      "type": "Flowchart",
+      "q": "Recall the major lipid classes and examples.",
+      "a": "The classification separates simple esters, complex lipids, derivatives and miscellaneous compounds.",
+      "topic": "Classification",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 3, pp. 28–42",
+      "steps": [
+        "Simple → triacylglycerols, waxes",
+        "Complex → phospholipids, glycolipids, lipoproteins",
+        "Derived → fatty acids, steroid hormones",
+        "Miscellaneous → carotenoids, squalene"
+      ]
+    },
+    {
+      "id": "14-028",
+      "chapter": 14,
+      "type": "Flashcard",
+      "q": "Where does mitochondrial β-oxidation occur?",
+      "a": "Mitochondrial matrix.",
+      "topic": "β-oxidation",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 14, pp. 285–329"
+    },
+    {
+      "id": "14-029",
+      "chapter": 14,
+      "type": "Flashcard",
+      "q": "Which carrier transfers long-chain fatty acyl groups into mitochondria?",
+      "a": "Carnitine.",
+      "topic": "β-oxidation",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 14, pp. 285–329"
+    },
+    {
+      "id": "14-030",
+      "chapter": 14,
+      "type": "Flashcard",
+      "q": "What inhibits carnitine palmitoyltransferase I (CPT I)?",
+      "a": "Malonyl-CoA.",
+      "topic": "Regulation",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 14, pp. 285–329"
+    },
+    {
+      "id": "14-031",
+      "chapter": 14,
+      "type": "Flashcard",
+      "q": "What products arise in each standard β-oxidation round?",
+      "a": "One FADH₂, one NADH, one acetyl-CoA and an acyl-CoA shortened by two carbons.",
+      "topic": "β-oxidation",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 14, pp. 285–329"
+    },
+    {
+      "id": "14-032",
+      "chapter": 14,
+      "type": "Flashcard",
+      "q": "How many rounds are needed to oxidize palmitoyl-CoA?",
+      "a": "Seven rounds, producing eight acetyl-CoA.",
+      "topic": "β-oxidation",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 14, pp. 285–329"
+    },
+    {
+      "id": "14-033",
+      "chapter": 14,
+      "type": "Flashcard",
+      "q": "What is the final three-carbon product of odd-chain fatty acid oxidation?",
+      "a": "Propionyl-CoA.",
+      "topic": "Odd-chain oxidation",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 14, pp. 285–329"
+    },
+    {
+      "id": "14-034",
+      "chapter": 14,
+      "type": "Flashcard",
+      "q": "Name the three ketone bodies.",
+      "a": "Acetoacetate, β-hydroxybutyrate and acetone.",
+      "topic": "Ketones",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 14, pp. 285–329"
+    },
+    {
+      "id": "14-035",
+      "chapter": 14,
+      "type": "Flashcard",
+      "q": "Which organ produces ketone bodies?",
+      "a": "Liver, in mitochondria.",
+      "topic": "Ketones",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 14, pp. 285–329"
+    },
+    {
+      "id": "14-036",
+      "chapter": 14,
+      "type": "Flashcard",
+      "q": "Why can liver not use ketone bodies as fuel?",
+      "a": "It lacks succinyl-CoA:acetoacetate CoA transferase (thiophorase).",
+      "topic": "Ketones",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 14, pp. 285–329"
+    },
+    {
+      "id": "14-037",
+      "chapter": 14,
+      "type": "Flashcard",
+      "q": "Where does de novo fatty acid synthesis take place?",
+      "a": "Cytosol.",
+      "topic": "Synthesis",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 14, pp. 285–329"
+    },
+    {
+      "id": "14-038",
+      "chapter": 14,
+      "type": "Flashcard",
+      "q": "Which cofactor supplies reducing power for fatty acid synthesis?",
+      "a": "NADPH.",
+      "topic": "Synthesis",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 14, pp. 285–329"
+    },
+    {
+      "id": "14-039",
+      "chapter": 14,
+      "type": "Flashcard",
+      "q": "What is the committed enzyme of fatty acid synthesis?",
+      "a": "Acetyl-CoA carboxylase.",
+      "topic": "Synthesis",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 14, pp. 285–329"
+    },
+    {
+      "id": "14-040",
+      "chapter": 14,
+      "type": "Flashcard",
+      "q": "What is the rate-controlling enzyme of cholesterol synthesis?",
+      "a": "HMG-CoA reductase.",
+      "topic": "Cholesterol",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 14, pp. 285–329"
+    },
+    {
+      "id": "14-041",
+      "chapter": 14,
+      "type": "Flashcard",
+      "q": "Which lipoprotein transports dietary triacylglycerol?",
+      "a": "Chylomicrons.",
+      "topic": "Lipoproteins",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 14, pp. 285–329"
+    },
+    {
+      "id": "14-042",
+      "chapter": 14,
+      "type": "Flashcard",
+      "q": "Which lipoprotein carries endogenous hepatic triacylglycerol?",
+      "a": "VLDL.",
+      "topic": "Lipoproteins",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 14, pp. 285–329"
+    },
+    {
+      "id": "14-043",
+      "chapter": 14,
+      "type": "Flashcard",
+      "q": "Which lipoprotein participates in reverse cholesterol transport?",
+      "a": "HDL.",
+      "topic": "Lipoproteins",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 14, pp. 285–329"
+    },
+    {
+      "id": "14-044",
+      "chapter": 14,
+      "type": "Flashcard",
+      "q": "What activates lipoprotein lipase?",
+      "a": "ApoC-II.",
+      "topic": "Lipoproteins",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 14, pp. 285–329"
+    },
+    {
+      "id": "14-045",
+      "chapter": 14,
+      "type": "Flashcard",
+      "q": "Which enzyme is deficient in classic Niemann–Pick types A and B?",
+      "a": "Acid sphingomyelinase.",
+      "topic": "Clinical",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 14, pp. 285–329"
+    },
+    {
+      "id": "14-046",
+      "chapter": 14,
+      "type": "Cycle",
+      "q": "Reconstruct one complete β-oxidation round.",
+      "a": "Repeat with the shortened fatty acyl-CoA. The final C4 cleavage produces two acetyl-CoA.",
+      "topic": "β-oxidation",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 14, pp. 285–329",
+      "steps": [
+        "Fatty acyl-CoA",
+        "↓ Acyl-CoA dehydrogenase • FAD → FADH₂",
+        "trans-Δ²-enoyl-CoA",
+        "↓ Enoyl-CoA hydratase • + H₂O",
+        "L-3-hydroxyacyl-CoA",
+        "↓ Hydroxyacyl-CoA dehydrogenase • NAD⁺ → NADH",
+        "3-ketoacyl-CoA",
+        "↓ Thiolase • + CoA-SH",
+        "Acetyl-CoA + acyl-CoA (n−2)"
+      ]
+    },
+    {
+      "id": "14-047",
+      "chapter": 14,
+      "type": "Flowchart",
+      "q": "Recall the pathway from acetyl-CoA to ketone bodies.",
+      "a": "Occurs in liver mitochondria; acetoacetate can be reduced or decarboxylated.",
+      "topic": "Ketones",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 14, pp. 285–329",
+      "steps": [
+        "2 acetyl-CoA",
+        "↓ Thiolase",
+        "Acetoacetyl-CoA",
+        "↓ HMG-CoA synthase (+ acetyl-CoA)",
+        "HMG-CoA",
+        "↓ HMG-CoA lyase",
+        "Acetoacetate",
+        "↳ β-hydroxybutyrate (NADH) / acetone (CO₂ loss)"
+      ]
+    },
+    {
+      "id": "14-048",
+      "chapter": 14,
+      "type": "Flowchart",
+      "q": "Recall the main intermediates of cholesterol biosynthesis.",
+      "a": "HMG-CoA reductase is the regulatory target of statins.",
+      "topic": "Cholesterol",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 14, pp. 285–329",
+      "steps": [
+        "Acetyl-CoA",
+        "↓",
+        "Acetoacetyl-CoA → HMG-CoA",
+        "↓ HMG-CoA reductase (NADPH)",
+        "Mevalonate",
+        "↓",
+        "Activated isoprenoid units",
+        "↓",
+        "Squalene → lanosterol → cholesterol"
+      ]
+    },
+    {
+      "id": "14-049",
+      "chapter": 14,
+      "type": "Flowchart",
+      "q": "Reconstruct the carnitine shuttle.",
+      "a": "Transfers long-chain acyl groups across the inner mitochondrial membrane.",
+      "topic": "Transport",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 14, pp. 285–329",
+      "steps": [
+        "Cytosolic fatty acyl-CoA",
+        "↓ CPT I",
+        "Acylcarnitine",
+        "↓ Carnitine–acylcarnitine translocase",
+        "Matrix-side acylcarnitine",
+        "↓ CPT II",
+        "Matrix fatty acyl-CoA + carnitine"
+      ]
+    },
+    {
+      "id": "14-050",
+      "chapter": 14,
+      "type": "Reaction",
+      "q": "Write the acetyl-CoA carboxylase reaction.",
+      "a": "Biotin-dependent, ATP-requiring reaction.",
+      "topic": "Synthesis",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 14, pp. 285–329",
+      "steps": [
+        "Acetyl-CoA + HCO₃⁻ + ATP",
+        "↓ Acetyl-CoA carboxylase (biotin)",
+        "Malonyl-CoA + ADP + Pi"
+      ]
+    },
+    {
+      "id": "14-051",
+      "chapter": 14,
+      "type": "Reaction",
+      "q": "Write the HMG-CoA reductase reaction.",
+      "a": "Two NADPH supply reducing equivalents.",
+      "topic": "Cholesterol",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 14, pp. 285–329",
+      "steps": [
+        "HMG-CoA + 2 NADPH + 2 H⁺",
+        "↓ HMG-CoA reductase",
+        "Mevalonate + CoA-SH + 2 NADP⁺"
+      ]
+    },
+    {
+      "id": "14-052",
+      "chapter": 14,
+      "type": "MCQ",
+      "q": "During prolonged fasting, which process increases hepatic ketone production?",
+      "a": "Fatty acid oxidation supplies acetyl-CoA for ketogenesis.",
+      "topic": "Clinical",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 14, pp. 285–329",
+      "options": [
+        "Fatty acid β-oxidation",
+        "Glycogenesis",
+        "Cholesterol esterification",
+        "Protein translation"
+      ]
+    },
+    {
+      "id": "14-053",
+      "chapter": 14,
+      "type": "MCQ",
+      "q": "A rise in malonyl-CoA directly inhibits which enzyme?",
+      "a": "Malonyl-CoA prevents simultaneous fatty acid synthesis and mitochondrial long-chain oxidation.",
+      "topic": "Regulation",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 14, pp. 285–329",
+      "options": [
+        "CPT I",
+        "HMG-CoA lyase",
+        "Thiolase",
+        "Lipoprotein lipase"
+      ]
+    },
+    {
+      "id": "14-054",
+      "chapter": 14,
+      "type": "MCQ",
+      "q": "A patient receives a statin. Which biosynthetic enzyme is inhibited?",
+      "a": "Statins inhibit the conversion of HMG-CoA to mevalonate.",
+      "topic": "Clinical",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 14, pp. 285–329",
+      "options": [
+        "HMG-CoA reductase",
+        "Acetyl-CoA carboxylase",
+        "HMG-CoA lyase",
+        "LCAT"
+      ]
+    },
+    {
+      "id": "14-055",
+      "chapter": 14,
+      "type": "MCQ",
+      "q": "A child has hepatosplenomegaly and sphingomyelin accumulation. Which enzyme deficiency fits classic Niemann–Pick disease?",
+      "a": "Classic acid sphingomyelinase deficiency causes sphingomyelin storage.",
+      "topic": "Clinical",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 14, pp. 285–329",
+      "options": [
+        "Acid sphingomyelinase",
+        "Glucocerebrosidase",
+        "Hexosaminidase A",
+        "Galactocerebrosidase"
+      ]
+    },
+    {
+      "id": "14-056",
+      "chapter": 14,
+      "type": "MCQ",
+      "q": "Which lipoprotein delivers most dietary triglyceride from the intestine?",
+      "a": "Chylomicrons transport dietary lipid to peripheral tissues.",
+      "topic": "Lipoproteins",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 14, pp. 285–329",
+      "options": [
+        "Chylomicron",
+        "HDL",
+        "LDL",
+        "VLDL"
+      ]
+    },
+    {
+      "id": "13-057",
+      "chapter": 13,
+      "type": "Flashcard",
+      "q": "Where does glycolysis occur?",
+      "a": "Cytosol.",
+      "topic": "Glycolysis",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 13, pp. 244–284"
+    },
+    {
+      "id": "13-058",
+      "chapter": 13,
+      "type": "Flashcard",
+      "q": "Name the three irreversible enzymes of glycolysis.",
+      "a": "Hexokinase/glucokinase, PFK-1 and pyruvate kinase.",
+      "topic": "Glycolysis",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 13, pp. 244–284"
+    },
+    {
+      "id": "13-059",
+      "chapter": 13,
+      "type": "Flashcard",
+      "q": "What is the net ATP yield of anaerobic glycolysis per glucose?",
+      "a": "Two ATP.",
+      "topic": "Glycolysis",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 13, pp. 244–284"
+    },
+    {
+      "id": "13-060",
+      "chapter": 13,
+      "type": "Flashcard",
+      "q": "Which TCA cycle enzyme is associated with the inner mitochondrial membrane?",
+      "a": "Succinate dehydrogenase.",
+      "topic": "TCA",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 13, pp. 244–284"
+    },
+    {
+      "id": "13-061",
+      "chapter": 13,
+      "type": "Flashcard",
+      "q": "Which enzyme catalyzes the first step of the oxidative HMP shunt?",
+      "a": "Glucose-6-phosphate dehydrogenase.",
+      "topic": "HMP shunt",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 13, pp. 244–284"
+    },
+    {
+      "id": "13-062",
+      "chapter": 13,
+      "type": "Cycle",
+      "q": "Reconstruct the citric acid cycle in order.",
+      "a": "One turn yields 3 NADH, 1 FADH₂, 1 GTP (or ATP) and 2 CO₂. Oxaloacetate is regenerated.",
+      "topic": "TCA",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 13, pp. 244–284",
+      "steps": [
+        "Oxaloacetate + acetyl-CoA",
+        "↓ Citrate synthase",
+        "Citrate",
+        "↓ Aconitase",
+        "Isocitrate",
+        "↓ Isocitrate dehydrogenase",
+        "α-Ketoglutarate",
+        "↓ α-Ketoglutarate dehydrogenase",
+        "Succinyl-CoA",
+        "↓ Succinyl-CoA synthetase",
+        "Succinate",
+        "↓ Succinate dehydrogenase",
+        "Fumarate",
+        "↓ Fumarase",
+        "Malate",
+        "↓ Malate dehydrogenase",
+        "Oxaloacetate ↺"
+      ]
+    },
+    {
+      "id": "13-063",
+      "chapter": 13,
+      "type": "Flowchart",
+      "q": "Recall all ten steps of glycolysis.",
+      "a": "Two triose phosphates proceed through the payoff phase for each glucose.",
+      "topic": "Glycolysis",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 13, pp. 244–284",
+      "steps": [
+        "Glucose → glucose-6-phosphate (hexokinase)",
+        "→ fructose-6-phosphate (isomerase)",
+        "→ fructose-1,6-bisphosphate (PFK-1)",
+        "→ GAP + DHAP (aldolase)",
+        "DHAP ↔ GAP (triose phosphate isomerase)",
+        "2 GAP → 2 1,3-BPG (GAP dehydrogenase)",
+        "→ 2 3-PG (phosphoglycerate kinase)",
+        "→ 2 2-PG (phosphoglycerate mutase)",
+        "→ 2 PEP (enolase)",
+        "→ 2 pyruvate (pyruvate kinase)"
+      ]
+    },
+    {
+      "id": "13-064",
+      "chapter": 13,
+      "type": "MCQ",
+      "q": "Which enzyme catalyzes fructose-6-phosphate to fructose-1,6-bisphosphate?",
+      "a": "PFK-1 is a major regulatory enzyme of glycolysis.",
+      "topic": "Glycolysis",
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 13, pp. 244–284",
+      "options": [
+        "PFK-1",
+        "Hexokinase",
+        "Aldolase",
+        "Pyruvate kinase"
+      ]
+    }
+  ]
+}

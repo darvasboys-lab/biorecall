@@ -1,0 +1,1 @@
+{"name":"biorecall","private":true,"type":"module","scripts":{"test":"node --test scheduler.test.mjs"},"dependencies":{"web-push":"^3.6.7"}}
