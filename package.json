@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test scheduler.test.mjs review.test.mjs progress.test.mjs"
+    "test": "node --test scheduler.test.mjs review.test.mjs progress.test.mjs study-tools.test.mjs"
   },
   "dependencies": {
     "web-push": "^3.6.7"

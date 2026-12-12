@@ -2,17 +2,19 @@
  const {grade,queue}=await import('./scheduler.mjs');
  const {nextReview,swipeDirection}=await import('./review.mjs');
  const {cardNumber,coverage,sessionCoverage}=await import('./progress.mjs');
+ const {formatSearchText,searchURL,pathwayCandidates}=await import('./study-tools.mjs');
+ const {drawDiagram}=await import('./diagrams.mjs');
  const $=s=>document.querySelector(s),el=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!=null)n.textContent=txt;if(cls)n.className=cls;return n};
  const load=(key,fallback)=>{try{return JSON.parse(localStorage.getItem(key))??fallback}catch{return fallback}};
  const save=(key,value)=>localStorage.setItem(key,JSON.stringify(value));
  const {chapters,cards}=await fetch('./data.json').then(r=>{if(!r.ok)throw Error('Study bank unavailable');return r.json()});
  let progress=load('br-progress',{}),selected=new Set(load('br-chapters',[3,14,13])),history=load('br-sessions',{}),size=load('br-size',10);
- let run=[],initialTotal=0,revealed=false,correct=false,runCount=0,retries=0;
+ let run=[],initialTotal=0,revealed=false,correct=false,runCount=0,retries=0,sessionIds=new Set();
  let notes=load('br-notes',{});if(!notes||typeof notes!=='object'||Array.isArray(notes))notes={};
  const date=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
  const eligible=()=>cards.filter(c=>selected.has(c.chapter));const counts=ch=>cards.filter(c=>c.chapter===ch).length;
- const modes=[['Flashcard','▤','Core concepts'],['MCQ','◉','Clinical and factual'],['Cycle','↻','Full metabolic cycles'],['Flowchart','⇣','Stepwise pathways'],['Reaction','⇄','Enzymes and cofactors'],['Weak','◎','Previously missed']];
- function pool(mode){return eligible().filter(c=>mode==='Mixed'||(mode==='Weak'?['Again','Hard'].includes(progress[c.id]?.lastRating):c.type===mode))}
+ const modes=[['Flashcard','▤','Core concepts'],['MCQ','◉','All multiple choice'],['Diagram MCQ','▧','Visual questions'],['Cycle','↻','Full metabolic cycles'],['Pathway MCQ','⇢','Enzymes, steps and regulation'],['Flowchart','⇣','Stepwise pathways'],['Reaction','⇄','Enzymes and cofactors'],['Weak','◎','Previously missed']];
+ function pool(mode){return eligible().filter(c=>mode==='Mixed'||(mode==='Weak'?['Again','Hard'].includes(progress[c.id]?.lastRating):mode==='Diagram MCQ'?c.type==='MCQ'&&c.kind==='diagram':mode==='Pathway MCQ'?c.type==='MCQ'&&!!c.pathway:c.type===mode))}
  function stat(n,label){const d=el('div',null,'stat');d.append(el('strong',n),el('small',label));return d}
  function progressMeter(title,done,total,extra=''){
   const p=total?Math.round(100*done/total):0,wrap=el('div',null,'meter'),header=el('div',null,'meterhead'),bar=el('progress');bar.max=Math.max(total,1);bar.value=done;bar.setAttribute('aria-label',title);header.append(el('span',title),el('strong',`${done}/${total} · ${p}%`));wrap.append(header,bar);if(extra)wrap.append(el('small',extra));return wrap
@@ -24,12 +26,15 @@
  function tab(name){for(const n of ['home','chapters','practice','progress']){$('#'+n+'Page').hidden=n!==name;const b=document.querySelector(`.tabbar [data-tab="${n}"]`);if(n===name)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')}window.scrollTo(0,0);if(name==='progress')renderProgress()}
  document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>tab(b.dataset.tab));
  function renderChapters(){const term=$('#search').value.toLowerCase();const d=$('#chapters');d.replaceChildren();for(const group of new Set(chapters.map(c=>c.section))){const matches=chapters.filter(c=>c.section===group&&`${c.id} ${c.name}`.toLowerCase().includes(term));if(!matches.length)continue;let det=el('details');det.open=!!term||matches.some(c=>selected.has(c.id));det.append(el('summary',group));for(const c of matches){let label=el('label',null,'chapter'),cb=el('input');cb.type='checkbox';cb.checked=selected.has(c.id);cb.disabled=!counts(c.id);cb.onchange=()=>{cb.checked?selected.add(c.id):selected.delete(c.id);save('br-chapters',[...selected]);dashboard()};label.append(cb,el('span',`${c.id}. ${c.name}`,'name'),el('span',counts(c.id)?`${counts(c.id)} cards`:'Pending','count'));det.append(label)}d.append(det)}}
- function start(mode){run=queue(pool(mode),progress,size,Date.now(),mode!=='Mixed');if(!run.length){alert('No new or due cards. Choose a practice mode to review ahead.');return}initialTotal=run.length;runCount=0;retries=0;$('#study').showModal();show()}
+ function start(mode){run=queue(pool(mode),progress,size,Date.now(),mode!=='Mixed');if(!run.length){alert('No new or due cards. Choose a practice mode to review ahead.');return}initialTotal=run.length;runCount=0;retries=0;sessionIds=new Set(run.map(c=>c.id));$('#study').showModal();show()}
+ function copyFallback(text){const box=el('textarea');box.value=text;box.setAttribute('readonly','');box.style.cssText='position:fixed;left:0;top:0;opacity:0;pointer-events:none';$('#study').append(box);box.select();box.setSelectionRange(0,text.length);let copied=false;try{copied=document.execCommand('copy')}catch{}box.remove();return copied}
+ const google=$('#googleSearch');google.addEventListener('click',()=>{const c=run[0];if(!c)return;const text=formatSearchText(c);if(navigator.clipboard?.writeText){navigator.clipboard.writeText(text).then(()=>{$('#swipeHint').textContent='Question + answer copied · Google search opened'}).catch(()=>{$('#swipeHint').textContent=copyFallback(text)?'Question + answer copied':'Google search opened · clipboard unavailable'})}else{$('#swipeHint').textContent=copyFallback(text)?'Question + answer copied':'Google search opened · clipboard unavailable'}});
+ function addPathwayButton(c){if(!c.pathway||c.type==='MCQ')return;const extras=pathwayCandidates(cards,c,sessionIds);if(!extras.length)return;const b=el('button',`Practice this pathway · ${extras.length} MCQs`,'pathpractice');b.onclick=()=>{const pending=pathwayCandidates(cards,c,sessionIds);if(!pending.length)return;const chosen=queue(pending,progress,pending.length,Date.now(),true);for(const item of chosen)sessionIds.add(item.id);run=[run[0],...chosen,...run.slice(1)];initialTotal+=chosen.length;updateSessionMeter();b.textContent=`✓ ${chosen.length} pathway MCQs added`;b.disabled=true;$('#swipeHint').textContent='Pathway questions added after this card'};$('#answers').append(b)}
  function show(){
-  const c=run[0];revealed=false;correct=false;
+  const c=run[0];revealed=false;correct=false;google.hidden=false;google.href=searchURL(c);
   $('#studyBody').scrollTop=0;updateSessionMeter();
   $('#counter').textContent=`Card #${cardNumber(c)} · ${c.type} · Ch ${c.chapter}`;const cov=coverage(cards.filter(x=>x.chapter===c.chapter),progress);$('#studyChapter').replaceChildren(progressMeter('Chapter progress',cov.known,cov.total));
-  $('#question').replaceChildren(el('div',c.topic,'eyebrow'),el('h2',c.q));
+  $('#question').replaceChildren(el('div',c.topic+(c.kind==='diagram'?' · VISUAL MCQ':''),'eyebrow'),el('h2',c.q));if(c.options&&c.diagram)$('#question').append(drawDiagram(c.diagram));
   $('#question').classList.toggle('tapcard',!c.options);$('#question').removeAttribute('aria-label');$('#question').removeAttribute('role');$('#question').removeAttribute('tabindex');
   $('#answers').replaceChildren();$('#ratings').replaceChildren();
   $('#swipeHint').textContent=c.options?'Choose an answer first':'Tap the card to reveal';
@@ -59,8 +64,9 @@
   if(revealed||!run.length)return;revealed=true;const c=run[0];
   $('#question').classList.remove('tapcard');$('#question').removeAttribute('role');$('#question').removeAttribute('tabindex');$('#question').removeAttribute('aria-label');$('#question .taphint')?.remove();
   $('#ratings').replaceChildren();
+  if(c.diagram){if(c.options){const old=$('#question .pathdiagram');if(old)old.replaceWith(drawDiagram(c.diagram,true))}else $('#answers').append(drawDiagram(c.diagram,true))}
   if(c.steps){let box=el('div');for(const step of c.steps)box.append(el('div',step,step.startsWith('↓')?'step enzyme':'step'));$('#answers').append(box)}
-  const a=el('div',null,'answer');if(c.options)a.append(el('strong',c.options[0]),el('p',c.a));else a.append(el('div',c.a));const pageRef=String(c.source||'').match(/(?:pp?\.|Page(?:s| No\.)?)\s*(\d+(?:\s*[–—-]\s*\d+)?)/i);if(pageRef){const pages=pageRef[1];a.append(el('small',( /[–—-]/.test(pages)?'Pages ':'Page No. ')+pages))}$('#answers').append(a,renderNote(c));
+  const a=el('div',null,'answer');if(c.options)a.append(el('strong',c.options[0]),el('p',c.a));else a.append(el('div',c.a));const pageRef=String(c.source||'').match(/(?:pp?\.|Page(?:s| No\.)?)\s*(\d+(?:\s*[–—-]\s*\d+)?)/i);if(pageRef){const pages=pageRef[1];a.append(el('small',( /[–—-]/.test(pages)?'Pages ':'Page No. ')+pages))}$('#answers').append(a);addPathwayButton(c);$('#answers').append(renderNote(c));
   const wrap=el('div',null,'swipechoices');for(const [r,label,desc] of [['Again','← Revise more','Repeat this session'],['Good','Okay →','Spaced revision']]){
    const b=el('button',label,r==='Again'?'reviseleft':'okayright');b.append(el('small',desc));b.disabled=r==='Good'&&!!c.options&&!correct;b.onclick=()=>rate(r);wrap.append(b)
   }
@@ -71,7 +77,7 @@
   progress[c.id]=grade(progress[c.id],r);save('br-progress',progress);runCount++;if(r==='Again')retries++;
   run=nextReview(run,r);
   if(run.length){show();if(r==='Again')$('#swipeHint').textContent='Card queued to repeat · '+$('#swipeHint').textContent}
-  else{history[date()]=(history[date()]||0)+1;save('br-sessions',history);updateSessionMeter();$('#studyChapter').replaceChildren();$('#counter').textContent='Session complete';$('#swipeHint').textContent='All cards cleared';$('#question').replaceChildren(el('h2','Session complete!'),el('p',`${initialTotal} cards learned · ${retries} retries · ${runCount} reviews saved.`));$('#answers').replaceChildren();$('#ratings').replaceChildren();const done=el('button','Back to today','primary');done.onclick=()=>{$('#study').close();tab('home')};$('#ratings').append(done);$('#studyBody').scrollTop=0;dashboard()}
+  else{history[date()]=(history[date()]||0)+1;save('br-sessions',history);updateSessionMeter();$('#studyChapter').replaceChildren();$('#counter').textContent='Session complete';google.hidden=true;google.removeAttribute('href');$('#swipeHint').textContent='All cards cleared';$('#question').replaceChildren(el('h2','Session complete!'),el('p',`${initialTotal} cards learned · ${retries} retries · ${runCount} reviews saved.`));$('#answers').replaceChildren();$('#ratings').replaceChildren();const done=el('button','Back to today','primary');done.onclick=()=>{$('#study').close();tab('home')};$('#ratings').append(done);$('#studyBody').scrollTop=0;dashboard()}
  }
  let gesture=null,suppressClickUntil=0;
  const studyBody=$('#studyBody'),ignoreGesture=t=>!!t.closest('button,input,textarea,select,a,label,.personalnote');

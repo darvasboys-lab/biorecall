@@ -17,3 +17,6 @@ Permanent card number comes from the numeric suffix of the existing unique card 
 
 ## v1.3.1
 Overall progress is shown on Today, in every review session and on Progress. The denominator is the whole available card bank, irrespective of selected chapters. The numerator is cards whose latest rating is Good/Easy. The bar updates after each rating, including a later Again. It is read-only.
+
+## v1.4 – Visual and pathway practice
+431 study items, 366 MCQs (113 original SVG diagram/graph questions), and introductory questions in every indexed chapter. Pathway MCQs focus on 17 metabolic topics; this is an expanded starter bank, not comprehensive chapter or examination coverage. New items are original educational prompts with chapter-level references; graphics are schematic, not copied textbook figures. Select Diagram MCQ or Pathway MCQ under Practice. Revealed cycles/flowcharts/reactions can queue linked MCQs without duplicating session IDs. The Google link opens a query containing the question, answer, choices and explanation (plus relevant diagram/pathway text) and attempts to copy the same text. Personal notes are excluded from search and clipboard. Clipboard access depends on browser permissions; Google may truncate long search terms. Existing card IDs and local keys are unchanged. Verify educational content independently before using for clinical decisions.
