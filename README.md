@@ -32,3 +32,6 @@ Each non-overlapping block of 100 distinct learned cards offers an optional exac
 
 ## v1.7 – Carbon dark mode
 The sun/moon switch on Today and the study toolbar toggles light/carbon black. Choice is stored locally before the first paint; SVG diagrams, graphs, forms, popups and green/red feedback adapt to the theme. No learning data changes.
+
+## v1.7.1 – Mobile theme reliability
+The appearance button is independent of study modules and works before the bank loads. Touch targets have non-interactive SVG children and a Settings fallback. Versioned app/CSS URLs and a fresh service-worker update check reduce stale mobile assets. No user storage is cleared; old study progress stays on the device. Online reload is required to obtain the release.

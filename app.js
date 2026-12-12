@@ -9,8 +9,6 @@
  const $=s=>document.querySelector(s),el=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!=null)n.textContent=txt;if(cls)n.className=cls;return n};
  const load=(key,fallback)=>{try{return JSON.parse(localStorage.getItem(key))??fallback}catch{return fallback}};
  const save=(key,value)=>localStorage.setItem(key,JSON.stringify(value));
- function applyTheme(theme){const dark=theme==='dark';document.documentElement.dataset.theme=dark?'dark':'light';document.querySelector('meta[name="theme-color"]').content=dark?'#101010':'#f4f7f5';for(const b of document.querySelectorAll('.theme-toggle')){const label=dark?'Switch to light mode':'Switch to dark mode';b.setAttribute('aria-label',label);b.setAttribute('title',label);b.setAttribute('aria-pressed',String(dark))}}
- applyTheme(document.documentElement.dataset.theme||'light');for(const b of document.querySelectorAll('.theme-toggle'))b.onclick=()=>{const theme=document.documentElement.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('br-theme',theme)}catch{}applyTheme(theme)};
  const {chapters,cards}=await fetch('./data.json').then(r=>{if(!r.ok)throw Error('Study bank unavailable');return r.json()});
  let progress=load('br-progress',{}),selected=new Set(load('br-chapters',[3,14,13])),history=load('br-sessions',{}),size=load('br-size',10);
  let run=[],initialTotal=0,revealed=false,correct=false,runCount=0,retries=0,sessionIds=new Set(),sessionStarted=0,mistakeRecorded=false;
@@ -128,7 +126,7 @@
  $('#import').onchange=async()=>{try{const x=JSON.parse(await $('#import').files[0].text());if(!x.progress||!Array.isArray(x.selected)||!x.history)throw Error('Invalid backup');const cleaned={};for(const c of cards){const v=x.progress[c.id];if(v&&Number.isFinite(v.due)&&Number.isInteger(v.stage)&&v.stage>=0&&v.stage<=7&&Number.isInteger(v.reviews)&&v.reviews>=0&&Number.isInteger(v.lapses)&&v.lapses>=0&&['Again','Hard','Good','Easy'].includes(v.lastRating))cleaned[c.id]=v}if(!confirm('Replace current progress with this backup?'))return;if(x.notes&&typeof x.notes==='object'&&!Array.isArray(x.notes)){notes=Object.fromEntries(cards.filter(c=>typeof x.notes[c.id]==='string'&&x.notes[c.id].trim()).map(c=>[c.id,x.notes[c.id].slice(0,5000)]));save('br-notes',notes)}progress=cleaned;checkpoint=milestones(cards,progress,x.milestones||{});save('br-milestones',checkpoint);selected=new Set(x.selected.filter(id=>chapters.some(c=>c.id===id&&counts(id))));history=Object.fromEntries(Object.entries(x.history).filter(([k,v])=>typeof k==='string'&&Number.isInteger(v)&&v>=0));size=Math.max(3,Math.min(30,Number(x.size)||10));save('br-progress',progress);save('br-chapters',[...selected]);save('br-sessions',history);save('br-size',size);renderChapters();dashboard();$('#prefs').close()}catch(e){alert(e.message)}};
  const status=t=>$('#pushstatus').textContent=t;
  let workerReady=null;
- if('serviceWorker'in navigator)workerReady=navigator.serviceWorker.register('./sw.js').catch(()=>null);
+ if('serviceWorker'in navigator)workerReady=window.bioWorkerReady||navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).catch(()=>null);
  async function refreshNotificationStatus(){
   if(!('Notification'in window)){status('On iPhone, add BioRecall to your Home Screen first.');return}
   if(Notification.permission==='denied'){status('Allow notifications in phone settings, or use calendar reminders.');return}

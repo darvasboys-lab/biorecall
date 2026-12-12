@@ -77,3 +77,6 @@
 [data-theme=dark] .studybody.drag-left{box-shadow:inset 4px 0 #a76460}
 [data-theme=dark] .studybody.drag-right{box-shadow:inset -4px 0 #699776}
 @media(max-width:380px){.studytools .theme-toggle{width:40px;min-width:40px}.studytools .google-search span{display:none}.studytools .google-search{min-width:44px}.header-actions{gap:5px}}
+
+/* v1.7.1: reliable mobile touch and independent appearance switch */
+.theme-toggle{position:relative;z-index:1;touch-action:manipulation;-webkit-tap-highlight-color:transparent;pointer-events:auto;user-select:none;-webkit-user-select:none}.theme-toggle svg,.theme-toggle svg *,.theme-toggle .theme-label{pointer-events:none}.studytools .theme-toggle{min-width:44px;width:44px;min-height:46px}.theme-setting{width:100%;height:auto;min-height:52px}.theme-setting .theme-label{font-size:15px}.theme-toggle:focus-visible{outline:2px solid var(--green);outline-offset:2px}
