@@ -54,7 +54,7 @@
   $('#question').classList.remove('tapcard');$('#question').removeAttribute('role');$('#question').removeAttribute('tabindex');$('#question').removeAttribute('aria-label');$('#question .taphint')?.remove();
   $('#ratings').replaceChildren();
   if(c.steps){let box=el('div');for(const step of c.steps)box.append(el('div',step,step.startsWith('↓')?'step enzyme':'step'));$('#answers').append(box)}
-  const a=el('div',null,'answer');if(c.options)a.append(el('strong',c.options[0]),el('p',c.a));else a.append(el('div',c.a));a.append(el('small',c.source));$('#answers').append(a,renderNote(c));
+  const a=el('div',null,'answer');if(c.options)a.append(el('strong',c.options[0]),el('p',c.a));else a.append(el('div',c.a));const pageRef=String(c.source||'').match(/(?:pp?\.|Page(?:s| No\.)?)\s*(\d+(?:\s*[–—-]\s*\d+)?)/i);if(pageRef){const pages=pageRef[1];a.append(el('small',( /[–—-]/.test(pages)?'Pages ':'Page No. ')+pages))}$('#answers').append(a,renderNote(c));
   const wrap=el('div',null,'swipechoices');for(const [r,label,desc] of [['Again','← Revise more','Repeat this session'],['Good','Okay →','Spaced revision']]){
    const b=el('button',label,r==='Again'?'reviseleft':'okayright');b.append(el('small',desc));b.disabled=r==='Good'&&!!c.options&&!correct;b.onclick=()=>rate(r);wrap.append(b)
   }
