@@ -4,6 +4,7 @@
  const {cardNumber,coverage,sessionCoverage}=await import('./progress.mjs');
  const {formatSearchText,searchURL,pathwayCandidates}=await import('./study-tools.mjs');
  const {drawDiagram}=await import('./diagrams.mjs');
+ const {answerState,hapticFeedback}=await import('./feedback.mjs');
  const $=s=>document.querySelector(s),el=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!=null)n.textContent=txt;if(cls)n.className=cls;return n};
  const load=(key,fallback)=>{try{return JSON.parse(localStorage.getItem(key))??fallback}catch{return fallback}};
  const save=(key,value)=>localStorage.setItem(key,JSON.stringify(value));
@@ -36,11 +37,20 @@
   $('#counter').textContent=`Card #${cardNumber(c)} · ${c.type} · Ch ${c.chapter}`;const cov=coverage(cards.filter(x=>x.chapter===c.chapter),progress);$('#studyChapter').replaceChildren(progressMeter('Chapter progress',cov.known,cov.total));
   $('#question').replaceChildren(el('div',c.topic+(c.kind==='diagram'?' · VISUAL MCQ':''),'eyebrow'),el('h2',c.q));if(c.options&&c.diagram)$('#question').append(drawDiagram(c.diagram));
   $('#question').classList.toggle('tapcard',!c.options);$('#question').removeAttribute('aria-label');$('#question').removeAttribute('role');$('#question').removeAttribute('tabindex');
-  $('#answers').replaceChildren();$('#ratings').replaceChildren();
+  $('#answers').replaceChildren();$('#ratings').replaceChildren();$('#study').classList.remove('feedback-good','feedback-bad');
   $('#swipeHint').textContent=c.options?'Choose an answer first':'Tap the card to reveal';
   if(c.options){
    const shuffled=c.options.map((v,i)=>({v,i,r:Math.random()})).sort((a,b)=>a.r-b.r);
-   for(const opt of shuffled){let b=el('button',opt.v);b.onclick=()=>{if(revealed)return;correct=opt.i===0;for(const x of $('#answers').querySelectorAll('button')){x.disabled=true;if(x.textContent===c.options[0])x.classList.add('correct')}if(!correct)b.classList.add('incorrect');reveal()};$('#answers').append(b)}
+   const group=el('div',null,'mcq-options');group.setAttribute('role','group');group.setAttribute('aria-label','Answer choices');
+   for(const [position,opt] of shuffled.entries()){
+    const b=el('button',null,'mcq-choice');b.type='button';b.dataset.index=String(opt.i);
+    const letter=el('span',String.fromCharCode(65+position),'choice-letter'),label=el('span',opt.v,'choice-label'),result=el('span','','choice-result');letter.setAttribute('aria-hidden','true');result.setAttribute('aria-hidden','true');b.append(letter,label,result);b.setAttribute('aria-label',String.fromCharCode(65+position)+'. '+opt.v);
+    b.onclick=()=>{if(revealed)return;correct=opt.i===0;hapticFeedback(navigator,correct);
+     for(const x of group.querySelectorAll('.mcq-choice')){const state=answerState(Number(x.dataset.index),opt.i);x.disabled=true;x.classList.add(state.state);if(state.selected)x.classList.add('chosen');const marker=x.querySelector('.choice-result');marker.textContent=state.state==='correct'?'✓':state.state==='incorrect'?'✕':'';x.setAttribute('aria-label',x.getAttribute('aria-label')+(state.state==='correct'?' — correct answer':state.state==='incorrect'?' — your answer, incorrect':''))}
+     $('#study').classList.add(correct?'feedback-good':'feedback-bad');
+     const feedback=el('div',correct?'✓ Correct!':'✕ Incorrect — correct answer highlighted in green.',correct?'answer-feedback feedback-success':'answer-feedback feedback-error');feedback.setAttribute('role','status');group.after(feedback);reveal();
+    };group.append(b)
+   }$('#answers').append(group)
   }else{
    $('#question').setAttribute('role','button');$('#question').setAttribute('tabindex','0');$('#question').setAttribute('aria-label',c.q+' — tap to reveal answer');
    $('#question').append(el('div','Tap to reveal answer','taphint'));
@@ -70,14 +80,14 @@
   const wrap=el('div',null,'swipechoices');for(const [r,label,desc] of [['Again','← Revise more','Repeat this session'],['Good','Okay →','Spaced revision']]){
    const b=el('button',label,r==='Again'?'reviseleft':'okayright');b.append(el('small',desc));b.disabled=r==='Good'&&!!c.options&&!correct;b.onclick=()=>rate(r);wrap.append(b)
   }
-  $('#ratings').append(wrap);$('#swipeHint').textContent=c.options&&!correct?'Incorrect — swipe left to repeat':'← Revise more  ·  Okay →';
+  $('#ratings').append(wrap);$('#swipeHint').textContent=c.options?(correct?'Correct! · Swipe right when ready':'Incorrect · Swipe left to repeat'):'← Revise more  ·  Okay →';
  }
  function rate(r){
   if(!run.length||!revealed)return;const c=run[0];if(r==='Good'&&c.options&&!correct){$('#swipeHint').textContent='Incorrect answer — swipe left to retry';return}
-  progress[c.id]=grade(progress[c.id],r);save('br-progress',progress);runCount++;if(r==='Again')retries++;
+  if(!c.options)hapticFeedback(navigator,r==='Good');progress[c.id]=grade(progress[c.id],r);save('br-progress',progress);runCount++;if(r==='Again')retries++;
   run=nextReview(run,r);
   if(run.length){show();if(r==='Again')$('#swipeHint').textContent='Card queued to repeat · '+$('#swipeHint').textContent}
-  else{history[date()]=(history[date()]||0)+1;save('br-sessions',history);updateSessionMeter();$('#studyChapter').replaceChildren();$('#counter').textContent='Session complete';google.hidden=true;google.removeAttribute('href');$('#swipeHint').textContent='All cards cleared';$('#question').replaceChildren(el('h2','Session complete!'),el('p',`${initialTotal} cards learned · ${retries} retries · ${runCount} reviews saved.`));$('#answers').replaceChildren();$('#ratings').replaceChildren();const done=el('button','Back to today','primary');done.onclick=()=>{$('#study').close();tab('home')};$('#ratings').append(done);$('#studyBody').scrollTop=0;dashboard()}
+  else{$('#study').classList.remove('feedback-good','feedback-bad');history[date()]=(history[date()]||0)+1;save('br-sessions',history);updateSessionMeter();$('#studyChapter').replaceChildren();$('#counter').textContent='Session complete';google.hidden=true;google.removeAttribute('href');$('#swipeHint').textContent='All cards cleared';$('#question').replaceChildren(el('h2','Session complete!'),el('p',`${initialTotal} cards learned · ${retries} retries · ${runCount} reviews saved.`));$('#answers').replaceChildren();$('#ratings').replaceChildren();const done=el('button','Back to today','primary');done.onclick=()=>{$('#study').close();tab('home')};$('#ratings').append(done);$('#studyBody').scrollTop=0;dashboard()}
  }
  let gesture=null,suppressClickUntil=0;
  const studyBody=$('#studyBody'),ignoreGesture=t=>!!t.closest('button,input,textarea,select,a,label,.personalnote');
