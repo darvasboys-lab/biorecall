@@ -559,7 +559,8 @@
       "q": "What inhibits carnitine palmitoyltransferase I (CPT I)?",
       "a": "Malonyl-CoA.",
       "topic": "Regulation",
-      "source": "Satyanarayana & Chakrapani, 4e, Ch. 14, pp. 285–329"
+      "source": "Satyanarayana & Chakrapani, 4e, Ch. 14, pp. 285–329",
+      "concept": "cpt1"
     },
     {
       "id": "14-031",
@@ -835,7 +836,8 @@
         "HMG-CoA lyase",
         "Thiolase",
         "Lipoprotein lipase"
-      ]
+      ],
+      "concept": "cpt1"
     },
     {
       "id": "14-054",
@@ -1004,7 +1006,8 @@
         "Hexokinase",
         "Aldolase",
         "Pyruvate kinase"
-      ]
+      ],
+      "concept": "pfk1"
     },
     {
       "id": "13-065",
@@ -1111,7 +1114,8 @@
       ],
       "source": "Chapter 13, pp. 244–284",
       "pathway": "glycolysis",
-      "kind": "pathway"
+      "kind": "pathway",
+      "concept": "pfk1"
     },
     {
       "id": "13-070",
@@ -1567,7 +1571,8 @@
       ],
       "source": "Chapter 13, pp. 244–284",
       "pathway": "glycolysis",
-      "kind": "pathway"
+      "kind": "pathway",
+      "concept": "pfk1"
     },
     {
       "id": "13-091",
@@ -3254,7 +3259,8 @@
       ],
       "source": "Chapter 13, pp. 244–284",
       "pathway": "ppp",
-      "kind": "pathway"
+      "kind": "pathway",
+      "concept": "g6pd"
     },
     {
       "id": "14-171",
@@ -3536,7 +3542,8 @@
       ],
       "source": "Chapter 14, pp. 285–329",
       "pathway": "carnitine",
-      "kind": "pathway"
+      "kind": "pathway",
+      "concept": "cpt1"
     },
     {
       "id": "14-185",
@@ -3688,7 +3695,8 @@
       ],
       "source": "Chapter 14, pp. 285–329",
       "pathway": "carnitine",
-      "kind": "pathway"
+      "kind": "pathway",
+      "concept": "cpt1"
     },
     {
       "id": "14-192",
@@ -3930,7 +3938,8 @@
       ],
       "source": "Chapter 14, pp. 285–329",
       "pathway": "ketogenesis",
-      "kind": "pathway"
+      "kind": "pathway",
+      "concept": "scot"
     },
     {
       "id": "14-203",
@@ -4781,7 +4790,8 @@
       ],
       "source": "Chapter 15, pp. 330–379",
       "pathway": "urea",
-      "kind": "pathway"
+      "kind": "pathway",
+      "concept": "otc"
     },
     {
       "id": "15-244",
@@ -5012,7 +5022,8 @@
       ],
       "source": "Chapter 15, pp. 330–379",
       "pathway": "urea",
-      "kind": "pathway"
+      "kind": "pathway",
+      "concept": "otc"
     },
     {
       "id": "15-255",
@@ -6082,7 +6093,8 @@
       ],
       "source": "Chapter 17, pp. 387–402",
       "pathway": "purines",
-      "kind": "pathway"
+      "kind": "pathway",
+      "concept": "hgprt"
     },
     {
       "id": "17-304",
@@ -6172,7 +6184,8 @@
       ],
       "source": "Chapter 17, pp. 387–402",
       "pathway": "purines",
-      "kind": "pathway"
+      "kind": "pathway",
+      "concept": "hgprt"
     },
     {
       "id": "17-308",
@@ -6572,7 +6585,8 @@
       ],
       "source": "Chapter 15, pp. 330–379",
       "pathway": "tyrosine",
-      "kind": "pathway"
+      "kind": "pathway",
+      "concept": "pah"
     },
     {
       "id": "15-327",
@@ -6842,7 +6856,8 @@
       ],
       "source": "Chapter 15, pp. 330–379",
       "pathway": "tyrosine",
-      "kind": "pathway"
+      "kind": "pathway",
+      "concept": "pah"
     },
     {
       "id": "15-339",
@@ -7099,7 +7114,8 @@
         "Unchanged Km, lower Vmax",
         "Higher Vmax only"
       ],
-      "source": "Chapter 6, pp. 85–115"
+      "source": "Chapter 6, pp. 85–115",
+      "concept": "competitive"
     },
     {
       "id": "6-355",
@@ -7114,7 +7130,8 @@
         "Parallel lines",
         "Identical slopes and intercepts"
       ],
-      "source": "Chapter 6, pp. 85–115"
+      "source": "Chapter 6, pp. 85–115",
+      "concept": "competitive"
     },
     {
       "id": "7-356",
@@ -7834,7 +7851,8 @@
         "Insulin concentration only",
         "Urine ketones only"
       ],
-      "source": "Chapter 36, pp. 669–684"
+      "source": "Chapter 36, pp. 669–684",
+      "concept": "hba1c"
     },
     {
       "id": "36-404",
@@ -7924,7 +7942,8 @@
         "Only wavelength",
         "Inverse concentration"
       ],
-      "source": "Chapter 41, pp. 719–731"
+      "source": "Chapter 41, pp. 719–731",
+      "concept": "beer"
     },
     {
       "id": "41-410",
@@ -8254,7 +8273,8 @@
           "A",
           "B"
         ]
-      }
+      },
+      "concept": "competitive"
     },
     {
       "id": "6-428",
@@ -8343,6 +8363,1342 @@
         "layout": "plot",
         "plot": "beer"
       }
+    },
+    {
+      "id": "13-432",
+      "chapter": 13,
+      "type": "Reconstruction",
+      "topic": "Glycolysis",
+      "q": "Reconstruct Glycolysis: missing intermediates.",
+      "a": "Aldolase also produces DHAP; triose phosphate isomerase converts it to GAP.",
+      "source": "Chapter 13, pp. 244–284",
+      "kind": "reconstruction",
+      "pathway": "glycolysis",
+      "reconstruction": {
+        "nodes": [
+          "Glucose",
+          "Glucose-6-phosphate",
+          "Fructose-6-phosphate",
+          "Fructose-1,6-bisphosphate",
+          "Glyceraldehyde-3-phosphate",
+          "1,3-Bisphosphoglycerate",
+          "3-Phosphoglycerate",
+          "2-Phosphoglycerate",
+          "Phosphoenolpyruvate",
+          "Pyruvate"
+        ],
+        "enzymes": [
+          "Hexokinase / glucokinase",
+          "Phosphoglucose isomerase",
+          "Phosphofructokinase-1",
+          "Aldolase (via triose phosphate isomerase for DHAP)",
+          "GAP dehydrogenase",
+          "Phosphoglycerate kinase",
+          "Phosphoglycerate mutase",
+          "Enolase",
+          "Pyruvate kinase"
+        ],
+        "mode": "intermediates",
+        "indices": [
+          1,
+          3,
+          5,
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "13-433",
+      "chapter": 13,
+      "type": "Reconstruction",
+      "topic": "Glycolysis",
+      "q": "Reconstruct Glycolysis: missing enzymes.",
+      "a": "Aldolase also produces DHAP; triose phosphate isomerase converts it to GAP.",
+      "source": "Chapter 13, pp. 244–284",
+      "kind": "reconstruction",
+      "pathway": "glycolysis",
+      "reconstruction": {
+        "nodes": [
+          "Glucose",
+          "Glucose-6-phosphate",
+          "Fructose-6-phosphate",
+          "Fructose-1,6-bisphosphate",
+          "Glyceraldehyde-3-phosphate",
+          "1,3-Bisphosphoglycerate",
+          "3-Phosphoglycerate",
+          "2-Phosphoglycerate",
+          "Phosphoenolpyruvate",
+          "Pyruvate"
+        ],
+        "enzymes": [
+          "Hexokinase / glucokinase",
+          "Phosphoglucose isomerase",
+          "Phosphofructokinase-1",
+          "Aldolase (via triose phosphate isomerase for DHAP)",
+          "GAP dehydrogenase",
+          "Phosphoglycerate kinase",
+          "Phosphoglycerate mutase",
+          "Enolase",
+          "Pyruvate kinase"
+        ],
+        "mode": "enzymes",
+        "indices": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ]
+      }
+    },
+    {
+      "id": "13-434",
+      "chapter": 13,
+      "type": "Reconstruction",
+      "topic": "TCA",
+      "q": "Reconstruct TCA: missing intermediates.",
+      "a": "Three NADH, one FADH₂, one GTP equivalent and two CO₂ per turn.",
+      "source": "Chapter 13, pp. 244–284",
+      "kind": "reconstruction",
+      "pathway": "tca",
+      "reconstruction": {
+        "nodes": [
+          "Oxaloacetate + acetyl-CoA",
+          "Citrate",
+          "Isocitrate",
+          "α-Ketoglutarate",
+          "Succinyl-CoA",
+          "Succinate",
+          "Fumarate",
+          "Malate",
+          "Oxaloacetate"
+        ],
+        "enzymes": [
+          "Citrate synthase",
+          "Aconitase",
+          "Isocitrate dehydrogenase",
+          "α-Ketoglutarate dehydrogenase",
+          "Succinyl-CoA synthetase",
+          "Succinate dehydrogenase",
+          "Fumarase",
+          "Malate dehydrogenase"
+        ],
+        "mode": "intermediates",
+        "indices": [
+          1,
+          3,
+          5,
+          7
+        ]
+      }
+    },
+    {
+      "id": "13-435",
+      "chapter": 13,
+      "type": "Reconstruction",
+      "topic": "TCA",
+      "q": "Reconstruct TCA: missing enzymes.",
+      "a": "Three NADH, one FADH₂, one GTP equivalent and two CO₂ per turn.",
+      "source": "Chapter 13, pp. 244–284",
+      "kind": "reconstruction",
+      "pathway": "tca",
+      "reconstruction": {
+        "nodes": [
+          "Oxaloacetate + acetyl-CoA",
+          "Citrate",
+          "Isocitrate",
+          "α-Ketoglutarate",
+          "Succinyl-CoA",
+          "Succinate",
+          "Fumarate",
+          "Malate",
+          "Oxaloacetate"
+        ],
+        "enzymes": [
+          "Citrate synthase",
+          "Aconitase",
+          "Isocitrate dehydrogenase",
+          "α-Ketoglutarate dehydrogenase",
+          "Succinyl-CoA synthetase",
+          "Succinate dehydrogenase",
+          "Fumarase",
+          "Malate dehydrogenase"
+        ],
+        "mode": "enzymes",
+        "indices": [
+          0,
+          2,
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "14-436",
+      "chapter": 14,
+      "type": "Reconstruction",
+      "topic": "β-oxidation",
+      "q": "Reconstruct β-oxidation: missing intermediates.",
+      "a": "FAD, water, NAD+ and CoA act in sequence.",
+      "source": "Chapter 14, pp. 285–329",
+      "kind": "reconstruction",
+      "pathway": "beta",
+      "reconstruction": {
+        "nodes": [
+          "Fatty acyl-CoA",
+          "trans-Δ²-Enoyl-CoA",
+          "L-3-Hydroxyacyl-CoA",
+          "3-Ketoacyl-CoA",
+          "Acetyl-CoA + shortened acyl-CoA"
+        ],
+        "enzymes": [
+          "Acyl-CoA dehydrogenase",
+          "Enoyl-CoA hydratase",
+          "3-Hydroxyacyl-CoA dehydrogenase",
+          "β-Ketothiolase"
+        ],
+        "mode": "intermediates",
+        "indices": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "id": "14-437",
+      "chapter": 14,
+      "type": "Reconstruction",
+      "topic": "β-oxidation",
+      "q": "Reconstruct β-oxidation: missing enzymes.",
+      "a": "FAD, water, NAD+ and CoA act in sequence.",
+      "source": "Chapter 14, pp. 285–329",
+      "kind": "reconstruction",
+      "pathway": "beta",
+      "reconstruction": {
+        "nodes": [
+          "Fatty acyl-CoA",
+          "trans-Δ²-Enoyl-CoA",
+          "L-3-Hydroxyacyl-CoA",
+          "3-Ketoacyl-CoA",
+          "Acetyl-CoA + shortened acyl-CoA"
+        ],
+        "enzymes": [
+          "Acyl-CoA dehydrogenase",
+          "Enoyl-CoA hydratase",
+          "3-Hydroxyacyl-CoA dehydrogenase",
+          "β-Ketothiolase"
+        ],
+        "mode": "enzymes",
+        "indices": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "id": "14-438",
+      "chapter": 14,
+      "type": "Reconstruction",
+      "topic": "Ketones",
+      "q": "Reconstruct Ketones: missing intermediates.",
+      "a": "Acetoacetate may also decarboxylate to acetone.",
+      "source": "Chapter 14, pp. 285–329",
+      "kind": "reconstruction",
+      "pathway": "ketogenesis",
+      "reconstruction": {
+        "nodes": [
+          "2 acetyl-CoA",
+          "Acetoacetyl-CoA",
+          "HMG-CoA",
+          "Acetoacetate",
+          "β-Hydroxybutyrate"
+        ],
+        "enzymes": [
+          "Thiolase",
+          "Mitochondrial HMG-CoA synthase",
+          "HMG-CoA lyase",
+          "β-Hydroxybutyrate dehydrogenase"
+        ],
+        "mode": "intermediates",
+        "indices": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "id": "14-439",
+      "chapter": 14,
+      "type": "Reconstruction",
+      "topic": "Ketones",
+      "q": "Reconstruct Ketones: missing enzymes.",
+      "a": "Acetoacetate may also decarboxylate to acetone.",
+      "source": "Chapter 14, pp. 285–329",
+      "kind": "reconstruction",
+      "pathway": "ketogenesis",
+      "reconstruction": {
+        "nodes": [
+          "2 acetyl-CoA",
+          "Acetoacetyl-CoA",
+          "HMG-CoA",
+          "Acetoacetate",
+          "β-Hydroxybutyrate"
+        ],
+        "enzymes": [
+          "Thiolase",
+          "Mitochondrial HMG-CoA synthase",
+          "HMG-CoA lyase",
+          "β-Hydroxybutyrate dehydrogenase"
+        ],
+        "mode": "enzymes",
+        "indices": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "id": "14-440",
+      "chapter": 14,
+      "type": "Reconstruction",
+      "topic": "Transport",
+      "q": "Reconstruct Transport: missing intermediates.",
+      "a": "CPT I is inhibited by malonyl-CoA.",
+      "source": "Chapter 14, pp. 285–329",
+      "kind": "reconstruction",
+      "pathway": "carnitine",
+      "reconstruction": {
+        "nodes": [
+          "Cytosolic long-chain acyl-CoA",
+          "Acylcarnitine",
+          "Matrix-side acylcarnitine",
+          "Matrix acyl-CoA"
+        ],
+        "enzymes": [
+          "CPT I",
+          "Carnitine-acylcarnitine translocase",
+          "CPT II"
+        ],
+        "mode": "intermediates",
+        "indices": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "id": "14-441",
+      "chapter": 14,
+      "type": "Reconstruction",
+      "topic": "Transport",
+      "q": "Reconstruct Transport: missing enzymes.",
+      "a": "CPT I is inhibited by malonyl-CoA.",
+      "source": "Chapter 14, pp. 285–329",
+      "kind": "reconstruction",
+      "pathway": "carnitine",
+      "reconstruction": {
+        "nodes": [
+          "Cytosolic long-chain acyl-CoA",
+          "Acylcarnitine",
+          "Matrix-side acylcarnitine",
+          "Matrix acyl-CoA"
+        ],
+        "enzymes": [
+          "CPT I",
+          "Carnitine-acylcarnitine translocase",
+          "CPT II"
+        ],
+        "mode": "enzymes",
+        "indices": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "id": "15-442",
+      "chapter": 15,
+      "type": "Reconstruction",
+      "topic": "Urea cycle",
+      "q": "Reconstruct Urea cycle: missing intermediates.",
+      "a": "CPS I forms carbamoyl phosphate before OTC; aspartate supplies the second nitrogen.",
+      "source": "Chapter 15, pp. 330–379",
+      "kind": "reconstruction",
+      "pathway": "urea",
+      "reconstruction": {
+        "nodes": [
+          "Ornithine + carbamoyl phosphate",
+          "Citrulline",
+          "Argininosuccinate",
+          "Arginine",
+          "Urea + ornithine"
+        ],
+        "enzymes": [
+          "Ornithine transcarbamylase",
+          "Argininosuccinate synthetase",
+          "Argininosuccinate lyase",
+          "Arginase"
+        ],
+        "mode": "intermediates",
+        "indices": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "id": "15-443",
+      "chapter": 15,
+      "type": "Reconstruction",
+      "topic": "Urea cycle",
+      "q": "Reconstruct Urea cycle: missing enzymes.",
+      "a": "CPS I forms carbamoyl phosphate before OTC; aspartate supplies the second nitrogen.",
+      "source": "Chapter 15, pp. 330–379",
+      "kind": "reconstruction",
+      "pathway": "urea",
+      "reconstruction": {
+        "nodes": [
+          "Ornithine + carbamoyl phosphate",
+          "Citrulline",
+          "Argininosuccinate",
+          "Arginine",
+          "Urea + ornithine"
+        ],
+        "enzymes": [
+          "Ornithine transcarbamylase",
+          "Argininosuccinate synthetase",
+          "Argininosuccinate lyase",
+          "Arginase"
+        ],
+        "mode": "enzymes",
+        "indices": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "id": "10-444",
+      "chapter": 10,
+      "type": "Reconstruction",
+      "topic": "Heme synthesis",
+      "q": "Reconstruct Heme synthesis: missing intermediates.",
+      "a": "The first and final three reactions are mitochondrial.",
+      "source": "Chapter 10, pp. 196–220",
+      "kind": "reconstruction",
+      "pathway": "heme",
+      "reconstruction": {
+        "nodes": [
+          "Glycine + succinyl-CoA",
+          "δ-Aminolevulinate",
+          "Porphobilinogen",
+          "Hydroxymethylbilane",
+          "Uroporphyrinogen III",
+          "Coproporphyrinogen III",
+          "Protoporphyrinogen IX",
+          "Protoporphyrin IX",
+          "Heme"
+        ],
+        "enzymes": [
+          "ALA synthase",
+          "ALA dehydratase",
+          "Hydroxymethylbilane synthase",
+          "Uroporphyrinogen III synthase",
+          "Uroporphyrinogen decarboxylase",
+          "Coproporphyrinogen oxidase",
+          "Protoporphyrinogen oxidase",
+          "Ferrochelatase"
+        ],
+        "mode": "intermediates",
+        "indices": [
+          1,
+          3,
+          5,
+          7
+        ]
+      }
+    },
+    {
+      "id": "10-445",
+      "chapter": 10,
+      "type": "Reconstruction",
+      "topic": "Heme synthesis",
+      "q": "Reconstruct Heme synthesis: missing enzymes.",
+      "a": "The first and final three reactions are mitochondrial.",
+      "source": "Chapter 10, pp. 196–220",
+      "kind": "reconstruction",
+      "pathway": "heme",
+      "reconstruction": {
+        "nodes": [
+          "Glycine + succinyl-CoA",
+          "δ-Aminolevulinate",
+          "Porphobilinogen",
+          "Hydroxymethylbilane",
+          "Uroporphyrinogen III",
+          "Coproporphyrinogen III",
+          "Protoporphyrinogen IX",
+          "Protoporphyrin IX",
+          "Heme"
+        ],
+        "enzymes": [
+          "ALA synthase",
+          "ALA dehydratase",
+          "Hydroxymethylbilane synthase",
+          "Uroporphyrinogen III synthase",
+          "Uroporphyrinogen decarboxylase",
+          "Coproporphyrinogen oxidase",
+          "Protoporphyrinogen oxidase",
+          "Ferrochelatase"
+        ],
+        "mode": "enzymes",
+        "indices": [
+          0,
+          2,
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "17-446",
+      "chapter": 17,
+      "type": "Reconstruction",
+      "topic": "Pyrimidine metabolism",
+      "q": "Reconstruct Pyrimidine metabolism: missing intermediates.",
+      "a": "The pyrimidine ring is formed before attachment to PRPP.",
+      "source": "Chapter 17, pp. 387–402",
+      "kind": "reconstruction",
+      "pathway": "pyrimidines",
+      "reconstruction": {
+        "nodes": [
+          "Glutamine + bicarbonate",
+          "Carbamoyl phosphate",
+          "Carbamoyl aspartate",
+          "Dihydroorotate",
+          "Orotate",
+          "OMP",
+          "UMP"
+        ],
+        "enzymes": [
+          "Carbamoyl phosphate synthetase II",
+          "Aspartate transcarbamylase",
+          "Dihydroorotase",
+          "Dihydroorotate dehydrogenase",
+          "Orotate phosphoribosyltransferase",
+          "OMP decarboxylase"
+        ],
+        "mode": "intermediates",
+        "indices": [
+          1,
+          3,
+          5
+        ]
+      }
+    },
+    {
+      "id": "17-447",
+      "chapter": 17,
+      "type": "Reconstruction",
+      "topic": "Pyrimidine metabolism",
+      "q": "Reconstruct Pyrimidine metabolism: missing enzymes.",
+      "a": "The pyrimidine ring is formed before attachment to PRPP.",
+      "source": "Chapter 17, pp. 387–402",
+      "kind": "reconstruction",
+      "pathway": "pyrimidines",
+      "reconstruction": {
+        "nodes": [
+          "Glutamine + bicarbonate",
+          "Carbamoyl phosphate",
+          "Carbamoyl aspartate",
+          "Dihydroorotate",
+          "Orotate",
+          "OMP",
+          "UMP"
+        ],
+        "enzymes": [
+          "Carbamoyl phosphate synthetase II",
+          "Aspartate transcarbamylase",
+          "Dihydroorotase",
+          "Dihydroorotate dehydrogenase",
+          "Orotate phosphoribosyltransferase",
+          "OMP decarboxylase"
+        ],
+        "mode": "enzymes",
+        "indices": [
+          0,
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "id": "15-448",
+      "chapter": 15,
+      "type": "Reconstruction",
+      "topic": "Phenylalanine and tyrosine",
+      "q": "Reconstruct Phenylalanine and tyrosine: missing intermediates.",
+      "a": "Tyrosine is both glucogenic and ketogenic.",
+      "source": "Chapter 15, pp. 330–379",
+      "kind": "reconstruction",
+      "pathway": "tyrosine",
+      "reconstruction": {
+        "nodes": [
+          "Phenylalanine",
+          "Tyrosine",
+          "p-Hydroxyphenylpyruvate",
+          "Homogentisate",
+          "Maleylacetoacetate",
+          "Fumarylacetoacetate",
+          "Fumarate + acetoacetate"
+        ],
+        "enzymes": [
+          "Phenylalanine hydroxylase",
+          "Tyrosine aminotransferase",
+          "4-Hydroxyphenylpyruvate dioxygenase",
+          "Homogentisate dioxygenase",
+          "Maleylacetoacetate isomerase",
+          "Fumarylacetoacetate hydrolase"
+        ],
+        "mode": "intermediates",
+        "indices": [
+          1,
+          3,
+          5
+        ]
+      }
+    },
+    {
+      "id": "15-449",
+      "chapter": 15,
+      "type": "Reconstruction",
+      "topic": "Phenylalanine and tyrosine",
+      "q": "Reconstruct Phenylalanine and tyrosine: missing enzymes.",
+      "a": "Tyrosine is both glucogenic and ketogenic.",
+      "source": "Chapter 15, pp. 330–379",
+      "kind": "reconstruction",
+      "pathway": "tyrosine",
+      "reconstruction": {
+        "nodes": [
+          "Phenylalanine",
+          "Tyrosine",
+          "p-Hydroxyphenylpyruvate",
+          "Homogentisate",
+          "Maleylacetoacetate",
+          "Fumarylacetoacetate",
+          "Fumarate + acetoacetate"
+        ],
+        "enzymes": [
+          "Phenylalanine hydroxylase",
+          "Tyrosine aminotransferase",
+          "4-Hydroxyphenylpyruvate dioxygenase",
+          "Homogentisate dioxygenase",
+          "Maleylacetoacetate isomerase",
+          "Fumarylacetoacetate hydrolase"
+        ],
+        "mode": "enzymes",
+        "indices": [
+          0,
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "id": "13-450",
+      "chapter": 13,
+      "type": "Reconstruction",
+      "topic": "HMP shunt",
+      "q": "Reconstruct HMP shunt: missing intermediates.",
+      "a": "Oxidative phase produces two NADPH and CO₂.",
+      "source": "Chapter 13, pp. 244–284",
+      "kind": "reconstruction",
+      "pathway": "ppp",
+      "reconstruction": {
+        "nodes": [
+          "Glucose-6-phosphate",
+          "6-Phosphoglucono-δ-lactone",
+          "6-Phosphogluconate",
+          "Ribulose-5-phosphate"
+        ],
+        "enzymes": [
+          "Glucose-6-phosphate dehydrogenase",
+          "6-Phosphogluconolactonase",
+          "6-Phosphogluconate dehydrogenase"
+        ],
+        "mode": "intermediates",
+        "indices": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "id": "13-451",
+      "chapter": 13,
+      "type": "Reconstruction",
+      "topic": "HMP shunt",
+      "q": "Reconstruct HMP shunt: missing enzymes.",
+      "a": "Oxidative phase produces two NADPH and CO₂.",
+      "source": "Chapter 13, pp. 244–284",
+      "kind": "reconstruction",
+      "pathway": "ppp",
+      "reconstruction": {
+        "nodes": [
+          "Glucose-6-phosphate",
+          "6-Phosphoglucono-δ-lactone",
+          "6-Phosphogluconate",
+          "Ribulose-5-phosphate"
+        ],
+        "enzymes": [
+          "Glucose-6-phosphate dehydrogenase",
+          "6-Phosphogluconolactonase",
+          "6-Phosphogluconate dehydrogenase"
+        ],
+        "mode": "enzymes",
+        "indices": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "id": "14-452",
+      "chapter": 14,
+      "type": "Reconstruction",
+      "topic": "Fatty acid synthesis",
+      "q": "Reconstruct Fatty acid synthesis: missing intermediates.",
+      "a": "Two reductions use NADPH; this elongation round adds two carbons.",
+      "source": "Chapter 14, pp. 285–329",
+      "kind": "reconstruction",
+      "pathway": "fas",
+      "reconstruction": {
+        "nodes": [
+          "Acetyl-ACP + malonyl-ACP",
+          "β-Ketoacyl-ACP",
+          "β-Hydroxyacyl-ACP",
+          "Enoyl-ACP",
+          "Saturated acyl-ACP"
+        ],
+        "enzymes": [
+          "β-Ketoacyl-ACP synthase",
+          "β-Ketoacyl-ACP reductase",
+          "β-Hydroxyacyl-ACP dehydratase",
+          "Enoyl-ACP reductase"
+        ],
+        "mode": "intermediates",
+        "indices": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "id": "14-453",
+      "chapter": 14,
+      "type": "Reconstruction",
+      "topic": "Fatty acid synthesis",
+      "q": "Reconstruct Fatty acid synthesis: missing enzymes.",
+      "a": "Two reductions use NADPH; this elongation round adds two carbons.",
+      "source": "Chapter 14, pp. 285–329",
+      "kind": "reconstruction",
+      "pathway": "fas",
+      "reconstruction": {
+        "nodes": [
+          "Acetyl-ACP + malonyl-ACP",
+          "β-Ketoacyl-ACP",
+          "β-Hydroxyacyl-ACP",
+          "Enoyl-ACP",
+          "Saturated acyl-ACP"
+        ],
+        "enzymes": [
+          "β-Ketoacyl-ACP synthase",
+          "β-Ketoacyl-ACP reductase",
+          "β-Hydroxyacyl-ACP dehydratase",
+          "Enoyl-ACP reductase"
+        ],
+        "mode": "enzymes",
+        "indices": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "id": "13-454",
+      "chapter": 13,
+      "type": "MCQ",
+      "topic": "HMP shunt",
+      "q": "A child with a history of oxidant-triggered hemolysis has reduced ability to regenerate GSH. Which product of G6PD is limiting?",
+      "a": "NADPH supports glutathione reductase; RBCs lack mitochondria.",
+      "source": "Chapter 13, pp. 244–284",
+      "options": [
+        "NADPH",
+        "NADH",
+        "FADH₂",
+        "GTP"
+      ],
+      "concept": "g6pd",
+      "pathway": "ppp",
+      "kind": "clinical",
+      "contrast": "G6PD uses NADP+, not NAD+; FADH₂ and GTP are not products."
+    },
+    {
+      "id": "13-455",
+      "chapter": 13,
+      "type": "MCQ",
+      "topic": "HMP shunt",
+      "q": "Which reaction initiates the oxidative pentose phosphate pathway?",
+      "a": "G6PD generates NADPH at the first oxidative step.",
+      "source": "Chapter 13, pp. 244–284",
+      "options": [
+        "Glucose-6-phosphate + NADP+ → 6-phosphogluconolactone + NADPH",
+        "Glucose → glucose-6-phosphate",
+        "Ribulose-5-phosphate → ribose-5-phosphate",
+        "Pyruvate → lactate"
+      ],
+      "concept": "g6pd",
+      "pathway": "ppp",
+      "kind": "clinical",
+      "contrast": "Hexokinase traps glucose; ribose isomerization is nonoxidative; LDH regenerates NAD+."
+    },
+    {
+      "id": "13-456",
+      "chapter": 13,
+      "type": "MCQ",
+      "topic": "Glycolysis",
+      "q": "A hepatocyte has high ATP and citrate. Which glycolytic control step is inhibited?",
+      "a": "ATP and citrate signal abundant energy and inhibit PFK-1.",
+      "source": "Chapter 13, pp. 244–284",
+      "options": [
+        "Phosphofructokinase-1",
+        "Aldolase",
+        "Triose phosphate isomerase",
+        "Phosphoglycerate mutase"
+      ],
+      "concept": "pfk1",
+      "pathway": "glycolysis",
+      "kind": "clinical",
+      "contrast": "The other enzymes do not serve as this committed allosteric control point."
+    },
+    {
+      "id": "13-457",
+      "chapter": 13,
+      "type": "MCQ",
+      "topic": "Glycolysis",
+      "q": "Which substrate-product pair is directly controlled by PFK-1?",
+      "a": "PFK-1 consumes ATP to form fructose-1,6-bisphosphate.",
+      "source": "Chapter 13, pp. 244–284",
+      "options": [
+        "Fructose-6-phosphate → fructose-1,6-bisphosphate",
+        "Glucose → glucose-6-phosphate",
+        "PEP → pyruvate",
+        "Fructose-6-phosphate → fructose-2,6-bisphosphate"
+      ],
+      "concept": "pfk1",
+      "pathway": "glycolysis",
+      "kind": "clinical",
+      "contrast": "The last reaction is catalyzed by PFK-2, not PFK-1."
+    },
+    {
+      "id": "14-458",
+      "chapter": 14,
+      "type": "MCQ",
+      "topic": "Regulation",
+      "q": "After a carbohydrate-rich meal, increased malonyl-CoA limits which flux?",
+      "a": "Malonyl-CoA inhibits CPT I.",
+      "source": "Chapter 14, pp. 285–329",
+      "options": [
+        "Long-chain fatty acid entry into mitochondria",
+        "Glycogen synthesis",
+        "Glucose uptake into muscle",
+        "Cytosolic fatty acid synthesis"
+      ],
+      "concept": "cpt1",
+      "pathway": "carnitine",
+      "kind": "clinical",
+      "contrast": "Insulin promotes glycogen synthesis, GLUT4 translocation and lipid synthesis."
+    },
+    {
+      "id": "14-459",
+      "chapter": 14,
+      "type": "MCQ",
+      "topic": "Ketones",
+      "q": "Why can heart muscle oxidize acetoacetate but liver cannot?",
+      "a": "SCOT activates acetoacetate for ketolysis.",
+      "source": "Chapter 14, pp. 285–329",
+      "options": [
+        "Heart expresses SCOT, unlike hepatocytes",
+        "Heart lacks mitochondria",
+        "Liver cannot form acetyl-CoA",
+        "Heart has no TCA cycle"
+      ],
+      "concept": "scot",
+      "pathway": "ketogenesis",
+      "kind": "clinical",
+      "contrast": "Both tissues possess mitochondria and TCA enzymes."
+    },
+    {
+      "id": "15-460",
+      "chapter": 15,
+      "type": "MCQ",
+      "topic": "Urea cycle",
+      "q": "A neonate has marked hyperammonemia and increased urinary orotate. Which pathway reaction is impaired?",
+      "a": "OTC deficiency diverts excess carbamoyl phosphate to pyrimidine synthesis.",
+      "source": "Chapter 15, pp. 330–379",
+      "options": [
+        "Carbamoyl phosphate + ornithine → citrulline",
+        "Arginine → urea + ornithine",
+        "Orotate → UMP",
+        "Glucose → glucose-6-phosphate"
+      ],
+      "concept": "otc",
+      "pathway": "urea",
+      "kind": "clinical",
+      "contrast": "UMP synthase deficiency causes orotic aciduria without characteristic hyperammonemia."
+    },
+    {
+      "id": "15-461",
+      "chapter": 15,
+      "type": "MCQ",
+      "topic": "Phenylalanine and tyrosine",
+      "q": "Which amino acid becomes conditionally essential when phenylalanine hydroxylation is severely impaired?",
+      "a": "Endogenous tyrosine synthesis from phenylalanine is reduced.",
+      "source": "Chapter 15, pp. 330–379",
+      "options": [
+        "Tyrosine",
+        "Alanine",
+        "Glycine",
+        "Aspartate"
+      ],
+      "concept": "pah",
+      "pathway": "tyrosine",
+      "kind": "clinical",
+      "contrast": "The other listed amino acids do not directly depend on PAH."
+    },
+    {
+      "id": "10-462",
+      "chapter": 10,
+      "type": "MCQ",
+      "topic": "Heme synthesis",
+      "q": "A patient with lead exposure has impaired heme formation. Which final reaction is inhibited?",
+      "a": "Lead inhibits ferrochelatase as well as ALA dehydratase.",
+      "source": "Chapter 10, pp. 196–220",
+      "options": [
+        "Insertion of Fe²⁺ into protoporphyrin IX",
+        "Formation of ALA by ALA synthase",
+        "Reduction of bilirubin in gut",
+        "Conjugation of bilirubin"
+      ],
+      "concept": "lead",
+      "pathway": "heme",
+      "kind": "clinical",
+      "contrast": "The other reactions are not the final heme insertion step."
+    },
+    {
+      "id": "20-463",
+      "chapter": 20,
+      "type": "MCQ",
+      "topic": "Organ function tests",
+      "q": "A patient has predominantly unconjugated hyperbilirubinemia and no urine bilirubin. Why is urine bilirubin absent?",
+      "a": "Unconjugated bilirubin is not readily filtered into urine.",
+      "source": "Chapter 20, pp. 453–467",
+      "options": [
+        "Unconjugated bilirubin is albumin-bound and poorly water-soluble",
+        "Conjugated bilirubin cannot enter urine",
+        "Bilirubin is always freely filtered",
+        "Albumin is normally freely filtered"
+      ],
+      "concept": "bilirubin",
+      "kind": "clinical",
+      "contrast": "Conjugated bilirubin is water-soluble and may appear in urine."
+    },
+    {
+      "id": "20-464",
+      "chapter": 20,
+      "type": "MCQ",
+      "topic": "Organ function tests",
+      "q": "ALP and GGT are both elevated disproportionately to ALT. Which pattern is suggested?",
+      "a": "GGT supports hepatobiliary origin of an elevated ALP; context is required.",
+      "source": "Chapter 20, pp. 453–467",
+      "options": [
+        "Cholestatic liver injury",
+        "Isolated skeletal muscle injury",
+        "Isolated hemolysis",
+        "Pure bone ALP elevation"
+      ],
+      "concept": "cholestasis",
+      "kind": "clinical",
+      "contrast": "Bone ALP elevations alone do not usually raise GGT."
+    },
+    {
+      "id": "21-465",
+      "chapter": 21,
+      "type": "MCQ",
+      "topic": "Acid-base",
+      "q": "Na⁺ 140, Cl⁻ 102, HCO₃⁻ 12 mmol/L. Calculate the anion gap excluding potassium.",
+      "a": "AG = 140 − (102 + 12) = 26. Interpret using local reference and albumin.",
+      "source": "Chapter 21, pp. 468–486",
+      "options": [
+        "26 mmol/L",
+        "14 mmol/L",
+        "38 mmol/L",
+        "12 mmol/L"
+      ],
+      "concept": "aniongap",
+      "kind": "clinical",
+      "contrast": "The other results do not follow the stated formula."
+    },
+    {
+      "id": "21-466",
+      "chapter": 21,
+      "type": "MCQ",
+      "topic": "Acid-base",
+      "q": "In metabolic acidosis with HCO₃⁻ 12 mmol/L, what is the approximate expected PaCO₂ by Winter's formula?",
+      "a": "Expected PaCO₂ = 1.5 × 12 + 8 = 26 ± 2.",
+      "source": "Chapter 21, pp. 468–486",
+      "options": [
+        "26 ± 2 mmHg",
+        "40 ± 2 mmHg",
+        "12 ± 2 mmHg",
+        "60 ± 2 mmHg"
+      ],
+      "concept": "winter",
+      "kind": "clinical",
+      "contrast": "Compare measured PaCO₂ with expected compensation."
+    },
+    {
+      "id": "41-467",
+      "chapter": 41,
+      "type": "MCQ",
+      "topic": "Laboratory methods",
+      "q": "A sample absorbance of 0.4 corresponds to 80 mg/dL. Within the linear range, what concentration corresponds to absorbance 0.6?",
+      "a": "Concentration scales with absorbance: 80 × 0.6/0.4 = 120.",
+      "source": "Chapter 41, pp. 719–731",
+      "options": [
+        "120 mg/dL",
+        "53 mg/dL",
+        "80 mg/dL",
+        "160 mg/dL"
+      ],
+      "concept": "beer",
+      "kind": "clinical",
+      "contrast": "Assumes identical path length, blank correction and linear calibration."
+    },
+    {
+      "id": "41-468",
+      "chapter": 41,
+      "type": "MCQ",
+      "topic": "Laboratory methods",
+      "q": "A narrow monoclonal peak in the gamma region on serum protein electrophoresis suggests what?",
+      "a": "A discrete band/peak suggests a monoclonal protein; confirmation requires appropriate testing.",
+      "source": "Chapter 41, pp. 719–731",
+      "options": [
+        "Monoclonal immunoglobulin production",
+        "Uniform polyclonal response",
+        "Isolated low albumin only",
+        "Hemolysis is established"
+      ],
+      "concept": "electrophoresis",
+      "kind": "clinical",
+      "contrast": "A polyclonal response usually produces a broader increase."
+    },
+    {
+      "id": "36-469",
+      "chapter": 36,
+      "type": "MCQ",
+      "topic": "Diabetes",
+      "q": "Why can shortened erythrocyte survival make HbA1c falsely low relative to glycemia?",
+      "a": "HbA1c depends on both glycemic exposure and RBC lifespan.",
+      "source": "Chapter 36, pp. 669–684",
+      "options": [
+        "Hemoglobin has less time to undergo glycation",
+        "Glucose cannot enter RBCs",
+        "Glycation is enzyme-catalyzed only",
+        "Insulin destroys HbA1c"
+      ],
+      "concept": "hba1c",
+      "kind": "clinical",
+      "contrast": "Hemoglobin glycation is nonenzymatic."
+    },
+    {
+      "id": "16-470",
+      "chapter": 16,
+      "type": "MCQ",
+      "topic": "Integration",
+      "q": "During fasting, why does hepatic β-oxidation support gluconeogenesis?",
+      "a": "Fat oxidation supplies energy and acetyl-CoA signals pyruvate carboxylase activation.",
+      "source": "Chapter 16, pp. 380–386",
+      "options": [
+        "It provides ATP and acetyl-CoA, which activates pyruvate carboxylase",
+        "Even-chain fatty acids yield net glucose directly",
+        "It inhibits all gluconeogenic enzymes",
+        "It supplies insulin"
+      ],
+      "concept": "fasting",
+      "kind": "clinical",
+      "contrast": "Even-chain acetyl-CoA does not provide net glucose in humans."
+    },
+    {
+      "id": "16-471",
+      "chapter": 16,
+      "type": "MCQ",
+      "topic": "Integration",
+      "q": "Excess ethanol metabolism raises hepatic NADH. Why may gluconeogenesis from lactate be impaired?",
+      "a": "Alcohol oxidation shifts redox equilibria, limiting pyruvate availability.",
+      "source": "Chapter 16, pp. 380–386",
+      "options": [
+        "High NADH favors pyruvate reduction to lactate",
+        "High NADH activates glucose-6-phosphatase directly",
+        "Lactate cannot enter hepatocytes",
+        "Ethanol directly supplies net glucose"
+      ],
+      "concept": "ethanol",
+      "kind": "clinical",
+      "contrast": "This contributes to fasting hypoglycemia in susceptible circumstances."
+    },
+    {
+      "id": "11-472",
+      "chapter": 11,
+      "type": "MCQ",
+      "topic": "Respiratory chain",
+      "q": "An uncoupler increases proton leak. What happens to ATP synthesis per oxygen consumed?",
+      "a": "Proton motive force dissipates without producing ATP.",
+      "source": "Chapter 11, pp. 221–240",
+      "options": [
+        "Decreases",
+        "Increases",
+        "Remains fixed",
+        "Oxygen is no longer reduced"
+      ],
+      "concept": "uncoupling",
+      "pathway": "etc",
+      "kind": "clinical",
+      "contrast": "Electron transport can continue; ATP production is less efficient."
+    },
+    {
+      "id": "6-473",
+      "chapter": 6,
+      "type": "MCQ",
+      "topic": "Enzymes",
+      "q": "With ideal reversible competitive inhibition, what happens if substrate becomes very high?",
+      "a": "Substrate competes with inhibitor for enzyme binding.",
+      "source": "Chapter 6, pp. 85–115",
+      "options": [
+        "Velocity approaches the same Vmax as without inhibitor",
+        "Velocity remains zero",
+        "Vmax doubles",
+        "Km becomes zero"
+      ],
+      "concept": "competitive",
+      "kind": "clinical",
+      "contrast": "Apparent Km increases; Vmax is unchanged."
+    },
+    {
+      "id": "7-474",
+      "chapter": 7,
+      "type": "MCQ",
+      "topic": "Vitamins",
+      "q": "A patient has macrocytosis and elevated methylmalonic acid. Which biochemical reaction may be impaired?",
+      "a": "Methylmalonyl-CoA mutase requires adenosylcobalamin.",
+      "source": "Chapter 7, pp. 116–164",
+      "options": [
+        "Methylmalonyl-CoA → succinyl-CoA",
+        "Pyruvate → oxaloacetate",
+        "Glucose → glucose-6-phosphate",
+        "Proline hydroxylation"
+      ],
+      "concept": "b12",
+      "kind": "clinical",
+      "contrast": "Pyruvate carboxylase uses biotin; proline hydroxylation requires ascorbate."
+    },
+    {
+      "id": "14-475",
+      "chapter": 14,
+      "type": "MCQ",
+      "topic": "Lipoproteins",
+      "q": "ApoC-II deficiency impairs which extracellular lipid-processing reaction?",
+      "a": "ApoC-II activates lipoprotein lipase.",
+      "source": "Chapter 14, pp. 285–329",
+      "options": [
+        "Hydrolysis of triglycerides in circulating chylomicrons and VLDL",
+        "LCAT esterification of cholesterol",
+        "LDL receptor binding to ApoB-100",
+        "Hepatic ketone formation"
+      ],
+      "concept": "lpl",
+      "kind": "clinical",
+      "contrast": "LCAT is activated by ApoA-I."
+    },
+    {
+      "id": "17-476",
+      "chapter": 17,
+      "type": "MCQ",
+      "topic": "Purine metabolism",
+      "q": "Why does HGPRT deficiency increase uric acid production?",
+      "a": "Loss of salvage favors purine synthesis and degradation.",
+      "source": "Chapter 17, pp. 387–402",
+      "options": [
+        "Reduced purine salvage increases PRPP and de novo purine synthesis",
+        "It directly inhibits xanthine oxidase",
+        "It blocks pyrimidine ring synthesis",
+        "It increases urate excretion only"
+      ],
+      "concept": "hgprt",
+      "pathway": "purines",
+      "kind": "clinical",
+      "contrast": "Xanthine oxidase remains available to generate uric acid."
+    },
+    {
+      "id": "24-477",
+      "chapter": 24,
+      "type": "MCQ",
+      "topic": "DNA",
+      "q": "Which repair pathway is particularly important for UV-induced bulky pyrimidine dimers?",
+      "a": "NER removes bulky helix-distorting lesions.",
+      "source": "Chapter 24, pp. 523–541",
+      "options": [
+        "Nucleotide excision repair",
+        "Mismatch repair only",
+        "Base excision repair only",
+        "Translation termination"
+      ],
+      "concept": "repair",
+      "kind": "clinical",
+      "contrast": "BER generally handles small damaged bases; MMR handles replication mismatches."
+    },
+    {
+      "id": "34-478",
+      "chapter": 34,
+      "type": "MCQ",
+      "topic": "Antioxidants",
+      "q": "Which enzyme regenerates reduced glutathione from GSSG?",
+      "a": "Glutathione reductase uses NADPH to reduce GSSG.",
+      "source": "Chapter 34, pp. 655–661",
+      "options": [
+        "Glutathione reductase",
+        "Glutathione peroxidase",
+        "Superoxide dismutase",
+        "Catalase"
+      ],
+      "concept": "gsh",
+      "kind": "clinical",
+      "contrast": "Peroxidase consumes GSH; SOD and catalase act on reactive oxygen species."
+    },
+    {
+      "id": "13-479",
+      "chapter": 13,
+      "type": "Flashcard",
+      "topic": "HMP shunt",
+      "q": "Explain why G6PD deficiency predisposes RBCs to oxidative injury.",
+      "a": "RBCs rely on the pentose phosphate pathway for NADPH, which sustains reduced glutathione. Oxidative stress damages hemoglobin and membranes.",
+      "source": "Chapter 13, pp. 244–284",
+      "kind": "reasoning",
+      "pathway": "ppp",
+      "concept": "g6pd"
+    },
+    {
+      "id": "13-480",
+      "chapter": 13,
+      "type": "Flashcard",
+      "topic": "Glycolysis",
+      "q": "Explain how fructose-2,6-bisphosphate regulates glycolysis and gluconeogenesis.",
+      "a": "It activates PFK-1 and inhibits fructose-1,6-bisphosphatase, favoring glycolysis.",
+      "source": "Chapter 13, pp. 244–284",
+      "kind": "reasoning",
+      "pathway": "glycolysis",
+      "concept": "pfk1"
+    },
+    {
+      "id": "14-481",
+      "chapter": 14,
+      "type": "Flashcard",
+      "topic": "Transport",
+      "q": "Explain the reciprocal regulation of fatty acid synthesis and β-oxidation.",
+      "a": "Malonyl-CoA produced by ACC inhibits CPT I, limiting long-chain fatty acid entry into mitochondria during synthesis.",
+      "source": "Chapter 14, pp. 285–329",
+      "kind": "reasoning",
+      "pathway": "carnitine",
+      "concept": "cpt1"
+    },
+    {
+      "id": "15-482",
+      "chapter": 15,
+      "type": "Flashcard",
+      "topic": "Urea cycle",
+      "q": "Explain why OTC deficiency produces both hyperammonemia and orotic aciduria.",
+      "a": "Impaired citrulline synthesis limits ammonia disposal; excess mitochondrial carbamoyl phosphate enters cytosolic pyrimidine synthesis.",
+      "source": "Chapter 15, pp. 330–379",
+      "kind": "reasoning",
+      "pathway": "urea",
+      "concept": "otc"
+    },
+    {
+      "id": "16-483",
+      "chapter": 16,
+      "type": "Flashcard",
+      "topic": "Integration",
+      "q": "Trace carbon and energy flux in early fasting.",
+      "a": "Low insulin and increased glucagon promote hepatic glycogenolysis and gluconeogenesis; adipose lipolysis provides fatty acids and glycerol; hepatic oxidation supplies energy.",
+      "source": "Chapter 16, pp. 380–386",
+      "kind": "reasoning",
+      "concept": "fasting"
+    },
+    {
+      "id": "6-484",
+      "chapter": 6,
+      "type": "Flashcard",
+      "topic": "Enzymes",
+      "q": "Compare competitive and pure noncompetitive enzyme inhibition.",
+      "a": "Competitive: apparent Km rises, Vmax unchanged. Pure noncompetitive: Vmax falls, Km unchanged.",
+      "source": "Chapter 6, pp. 85–115",
+      "kind": "reasoning",
+      "concept": "competitive"
+    },
+    {
+      "id": "41-485",
+      "chapter": 41,
+      "type": "Flashcard",
+      "topic": "Laboratory methods",
+      "q": "State Beer–Lambert law and explain limitations.",
+      "a": "A = εlc. Linear response assumes stable absorbing species, suitable wavelength and minimal stray light; high concentrations and turbidity may cause deviations.",
+      "source": "Chapter 41, pp. 719–731",
+      "kind": "reasoning",
+      "concept": "beer"
+    },
+    {
+      "id": "20-486",
+      "chapter": 20,
+      "type": "Flashcard",
+      "topic": "Organ function tests",
+      "q": "Contrast conjugated and unconjugated hyperbilirubinemia.",
+      "a": "Unconjugated bilirubin is albumin-bound and not normally filtered; conjugated bilirubin is water-soluble and may appear in urine. Causes differ and mixed patterns occur.",
+      "source": "Chapter 20, pp. 453–467",
+      "kind": "reasoning",
+      "concept": "bilirubin"
+    },
+    {
+      "id": "36-487",
+      "chapter": 36,
+      "type": "Flashcard",
+      "topic": "Diabetes",
+      "q": "Explain two reasons HbA1c may disagree with measured glucose.",
+      "a": "Altered RBC lifespan changes glycation exposure; hemoglobin variants or assay interference may affect some methods.",
+      "source": "Chapter 36, pp. 669–684",
+      "kind": "reasoning",
+      "concept": "hba1c"
+    },
+    {
+      "id": "11-488",
+      "chapter": 11,
+      "type": "Flashcard",
+      "topic": "Respiratory chain",
+      "q": "Distinguish ETC inhibition from uncoupling.",
+      "a": "ETC inhibitors impede electron transfer; uncouplers dissipate the proton gradient so oxygen consumption may persist or rise while ATP yield falls.",
+      "source": "Chapter 11, pp. 221–240",
+      "kind": "reasoning",
+      "pathway": "etc",
+      "concept": "uncoupling"
     }
   ]
 }

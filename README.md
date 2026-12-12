@@ -35,3 +35,6 @@ The sun/moon switch on Today and the study toolbar toggles light/carbon black. C
 
 ## v1.7.1 – Mobile theme reliability
 The appearance button is independent of study modules and works before the bank loads. Touch targets have non-interactive SVG children and a Settings fallback. Versioned app/CSS URLs and a fresh service-worker update check reduce stale mobile assets. No user storage is cleared; old study progress stays on the device. Online reload is required to obtain the release.
+
+## v1.8 – Mastery and active reconstruction
+488 built-in items, including 22 interactive reconstruction cards across 11 pathways, 25 clinical/lab MCQs and 10 reasoning cards. Selected related cards share concept IDs; fresh variants of weak concepts are prioritized after all due reviews. Mastery is a stage-based heuristic with overdue penalty, not FSRS. Optional confidence before answering: guesses/uncertainty schedule checks in 10/60 minutes and do not count as newly learned; confident misses are recorded. Reconstruction checks all selected intermediates/enzymes and participates in standard revision and 100-card tests. Personal text/photo flashcards and question flags are device-local and included in export/import. Photographs are resized and limited by local storage. Question bank requires independent academic review. No automatic sync or new push backend activated.
