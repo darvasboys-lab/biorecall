@@ -11,3 +11,6 @@ Edit data.json with stable unique IDs; options put the correct answer first (shu
 
 ## v1.2 – Swipe learning
 Tap a non-MCQ question to reveal it. After revealing, swipe left (Again: repeat at the back of the current queue, also due in 10 minutes if the session is closed) or right (Good: normal spaced review). Wrong MCQs require left/Again; choose an option before rating. Vertical scrolling remains enabled for long answers. Sessions end when all selected cards have been rated Okay; close anytime to retain recorded ratings. Personal mnemonics/notes are editable below the revealed answer, saved locally per card and included in progress backups. No notes are published to GitHub.
+
+## v1.3 – Progress indicators
+Permanent card number comes from the numeric suffix of the existing unique card ID; never reuse or renumber existing IDs. Session progress counts only cards cleared with Okay, so repeats do not inflate completion. Chapter and whole-bank bars show the share whose latest rating is Good/Easy (not a guarantee of long-term mastery); reviewed counts are separate. A later Again may reduce coverage. Progress bars are read-only, not seeking controls. Existing local notes and review history retain the same IDs and keys.
