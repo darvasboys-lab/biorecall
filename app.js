@@ -1,11 +1,13 @@
 (async function app(){
  const {grade,queue}=await import('./scheduler.mjs');
+ const {nextReview,swipeDirection}=await import('./review.mjs');
  const $=s=>document.querySelector(s),el=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!=null)n.textContent=txt;if(cls)n.className=cls;return n};
  const load=(key,fallback)=>{try{return JSON.parse(localStorage.getItem(key))??fallback}catch{return fallback}};
  const save=(key,value)=>localStorage.setItem(key,JSON.stringify(value));
  const {chapters,cards}=await fetch('./data.json').then(r=>{if(!r.ok)throw Error('Study bank unavailable');return r.json()});
  let progress=load('br-progress',{}),selected=new Set(load('br-chapters',[3,14,13])),history=load('br-sessions',{}),size=load('br-size',10);
- let run=[],index=0,revealed=false,correct=false,runCount=0;
+ let run=[],initialTotal=0,revealed=false,correct=false,runCount=0,retries=0;
+ let notes=load('br-notes',{});if(!notes||typeof notes!=='object'||Array.isArray(notes))notes={};
  const date=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
  const eligible=()=>cards.filter(c=>selected.has(c.chapter));const counts=ch=>cards.filter(c=>c.chapter===ch).length;
  const modes=[['Flashcard','▤','Core concepts'],['MCQ','◉','Clinical and factual'],['Cycle','↻','Full metabolic cycles'],['Flowchart','⇣','Stepwise pathways'],['Reaction','⇄','Enzymes and cofactors'],['Weak','◎','Previously missed']];
@@ -16,14 +18,72 @@
  function tab(name){for(const n of ['home','chapters','practice','progress']){$('#'+n+'Page').hidden=n!==name;const b=document.querySelector(`.tabbar [data-tab="${n}"]`);if(n===name)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')}window.scrollTo(0,0);if(name==='progress')renderProgress()}
  document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>tab(b.dataset.tab));
  function renderChapters(){const term=$('#search').value.toLowerCase();const d=$('#chapters');d.replaceChildren();for(const group of new Set(chapters.map(c=>c.section))){const matches=chapters.filter(c=>c.section===group&&`${c.id} ${c.name}`.toLowerCase().includes(term));if(!matches.length)continue;let det=el('details');det.open=!!term||matches.some(c=>selected.has(c.id));det.append(el('summary',group));for(const c of matches){let label=el('label',null,'chapter'),cb=el('input');cb.type='checkbox';cb.checked=selected.has(c.id);cb.disabled=!counts(c.id);cb.onchange=()=>{cb.checked?selected.add(c.id):selected.delete(c.id);save('br-chapters',[...selected]);dashboard()};label.append(cb,el('span',`${c.id}. ${c.name}`,'name'),el('span',counts(c.id)?`${counts(c.id)} cards`:'Pending','count'));det.append(label)}d.append(det)}}
- function start(mode){run=queue(pool(mode),progress,size,Date.now(),mode!=='Mixed');if(!run.length){alert('No new or due cards. Choose a practice mode to review ahead.');return}index=0;runCount=0;$('#study').showModal();show()}
- function show(){let c=run[index];revealed=false;correct=false;$('#studyBody').scrollTop=0;$('#studyProgress').style.width=`${100*index/run.length}%`;$('#counter').textContent=`${index+1} / ${run.length} · ${c.type} · Ch ${c.chapter}`;$('#question').replaceChildren(el('div',c.topic,'eyebrow'),el('h2',c.q));$('#answers').replaceChildren();$('#ratings').replaceChildren();if(c.options){const shuffled=c.options.map((v,i)=>({v,i,r:Math.random()})).sort((a,b)=>a.r-b.r);for(const opt of shuffled){let b=el('button',opt.v);b.onclick=()=>{correct=opt.i===0;for(const x of $('#answers').querySelectorAll('button')){x.disabled=true;if(x.textContent===c.options[0])x.classList.add('correct')}if(!correct)b.classList.add('incorrect');reveal()};$('#answers').append(b)}}else{let b=el('button','Reveal answer','primary');b.onclick=()=>{b.remove();reveal()};$('#ratings').append(b)}}
- function reveal(){if(revealed)return;revealed=true;const c=run[index];if(c.steps){let box=el('div');for(const step of c.steps)box.append(el('div',step,step.startsWith('↓')?'step enzyme':'step'));$('#answers').append(box)}const a=el('div',null,'answer');if(c.options)a.append(el('strong',c.options[0]),el('p',c.a));else a.append(el('div',c.a));a.append(el('small',c.source));$('#answers').append(a);let wrap=el('div',null,'ratings');for(const r of ['Again','Hard','Good','Easy']){const next=grade(progress[c.id],r);const days=(next.due-next.last)/86400000;let b=el('button',r);b.append(el('small',days<1?'10 min':`${Math.round(days)} day${days===1?'':'s'}`));if(c.options&&!correct&&r!=='Again')b.disabled=true;b.onclick=()=>rate(r);wrap.append(b)}$('#ratings').append(wrap)}
- function rate(r){const c=run[index];progress[c.id]=grade(progress[c.id],r);save('br-progress',progress);runCount++;index++;if(index<run.length){show()}else{history[date()]=(history[date()]||0)+1;save('br-sessions',history);$('#studyProgress').style.width='100%';$('#counter').textContent='Session complete';$('#question').replaceChildren(el('h2','Session complete!'),el('p',`${runCount} reviews saved. Your next review dates are scheduled.`));$('#answers').replaceChildren();$('#ratings').replaceChildren();const done=el('button','Back to today','primary');done.onclick=()=>{$('#study').close();tab('home')};$('#ratings').append(done);$('#studyBody').scrollTop=0;dashboard()}}
+ function start(mode){run=queue(pool(mode),progress,size,Date.now(),mode!=='Mixed');if(!run.length){alert('No new or due cards. Choose a practice mode to review ahead.');return}initialTotal=run.length;runCount=0;retries=0;$('#study').showModal();show()}
+ function show(){
+  const c=run[0];revealed=false;correct=false;
+  $('#studyBody').scrollTop=0;$('#studyProgress').style.width=`${100*(initialTotal-run.length)/initialTotal}%`;
+  $('#counter').textContent=`${initialTotal-run.length}/${initialTotal} learned · ${c.type} · Ch ${c.chapter}`;
+  $('#question').replaceChildren(el('div',c.topic,'eyebrow'),el('h2',c.q));
+  $('#question').classList.toggle('tapcard',!c.options);$('#question').removeAttribute('aria-label');$('#question').removeAttribute('role');$('#question').removeAttribute('tabindex');
+  $('#answers').replaceChildren();$('#ratings').replaceChildren();
+  $('#swipeHint').textContent=c.options?'Choose an answer first':'Tap the card to reveal';
+  if(c.options){
+   const shuffled=c.options.map((v,i)=>({v,i,r:Math.random()})).sort((a,b)=>a.r-b.r);
+   for(const opt of shuffled){let b=el('button',opt.v);b.onclick=()=>{if(revealed)return;correct=opt.i===0;for(const x of $('#answers').querySelectorAll('button')){x.disabled=true;if(x.textContent===c.options[0])x.classList.add('correct')}if(!correct)b.classList.add('incorrect');reveal()};$('#answers').append(b)}
+  }else{
+   $('#question').setAttribute('role','button');$('#question').setAttribute('tabindex','0');$('#question').setAttribute('aria-label',c.q+' — tap to reveal answer');
+   $('#question').append(el('div','Tap to reveal answer','taphint'));
+   let b=el('button','Reveal answer','primary');b.onclick=reveal;$('#ratings').append(b)
+  }
+ }
+ function renderNote(c){
+  const wrap=el('section',null,'personalnote'),head=el('div',null,'notehead'),body=el('div');
+  const title=el('strong','My mnemonic / notes'),toggle=el('button',notes[c.id]?'Edit':'＋ Add','noteedit');
+  const display=el('p',notes[c.id]||'Add your own memory trick or explanation.','notedisplay');
+  head.append(title,toggle);body.append(display);wrap.append(head,body);
+  toggle.onclick=()=>{
+   if(body.querySelector('textarea')){body.replaceChildren(display);toggle.textContent=notes[c.id]?'Edit':'＋ Add';return}
+   const input=el('textarea');input.rows=4;input.maxLength=5000;input.placeholder='Write your own mnemonic or text…';input.value=notes[c.id]||'';input.setAttribute('aria-label','Personal mnemonic or notes');const msg=el('small','Changes save automatically','notestatus');
+   input.oninput=()=>{const v=input.value;if(v.trim())notes[c.id]=v;else delete notes[c.id];try{save('br-notes',notes);msg.textContent='Saved on this device'}catch{msg.textContent='Storage unavailable — not saved'}display.textContent=notes[c.id]||'Add your own memory trick or explanation.'};
+   body.replaceChildren(input,msg);toggle.textContent='Done';input.focus();
+  };
+  return wrap
+ }
+ function reveal(){
+  if(revealed||!run.length)return;revealed=true;const c=run[0];
+  $('#question').classList.remove('tapcard');$('#question').removeAttribute('role');$('#question').removeAttribute('tabindex');$('#question').removeAttribute('aria-label');$('#question .taphint')?.remove();
+  $('#ratings').replaceChildren();
+  if(c.steps){let box=el('div');for(const step of c.steps)box.append(el('div',step,step.startsWith('↓')?'step enzyme':'step'));$('#answers').append(box)}
+  const a=el('div',null,'answer');if(c.options)a.append(el('strong',c.options[0]),el('p',c.a));else a.append(el('div',c.a));a.append(el('small',c.source));$('#answers').append(a,renderNote(c));
+  const wrap=el('div',null,'swipechoices');for(const [r,label,desc] of [['Again','← Revise more','Repeat this session'],['Good','Okay →','Spaced revision']]){
+   const b=el('button',label,r==='Again'?'reviseleft':'okayright');b.append(el('small',desc));b.disabled=r==='Good'&&!!c.options&&!correct;b.onclick=()=>rate(r);wrap.append(b)
+  }
+  $('#ratings').append(wrap);$('#swipeHint').textContent=c.options&&!correct?'Incorrect — swipe left to repeat':'← Revise more  ·  Okay →';
+ }
+ function rate(r){
+  if(!run.length||!revealed)return;const c=run[0];if(r==='Good'&&c.options&&!correct){$('#swipeHint').textContent='Incorrect answer — swipe left to retry';return}
+  progress[c.id]=grade(progress[c.id],r);save('br-progress',progress);runCount++;if(r==='Again')retries++;
+  run=nextReview(run,r);
+  if(run.length){show();if(r==='Again')$('#swipeHint').textContent='Card queued to repeat · '+$('#swipeHint').textContent}
+  else{history[date()]=(history[date()]||0)+1;save('br-sessions',history);$('#studyProgress').style.width='100%';$('#counter').textContent='Session complete';$('#swipeHint').textContent='All cards cleared';$('#question').replaceChildren(el('h2','Session complete!'),el('p',`${initialTotal} cards learned · ${retries} retries · ${runCount} reviews saved.`));$('#answers').replaceChildren();$('#ratings').replaceChildren();const done=el('button','Back to today','primary');done.onclick=()=>{$('#study').close();tab('home')};$('#ratings').append(done);$('#studyBody').scrollTop=0;dashboard()}
+ }
+ let gesture=null,suppressClickUntil=0;
+ const studyBody=$('#studyBody'),ignoreGesture=t=>!!t.closest('button,input,textarea,select,a,label,.personalnote');
+ function clearGesture(){gesture=null;studyBody.style.removeProperty('--drag-x');studyBody.classList.remove('dragging','drag-left','drag-right')}
+ studyBody.addEventListener('pointerdown',e=>{if(!e.isPrimary||e.button!==0||!run.length||ignoreGesture(e.target))return;gesture={id:e.pointerId,x:e.clientX,y:e.clientY,drag:false,blocked:false}});
+ studyBody.addEventListener('pointermove',e=>{if(!gesture||e.pointerId!==gesture.id||gesture.blocked)return;const dx=e.clientX-gesture.x,dy=e.clientY-gesture.y;
+  if(!gesture.drag){if(Math.abs(dy)>12&&Math.abs(dy)>Math.abs(dx)){gesture.blocked=true;return}if(Math.abs(dx)>12&&Math.abs(dx)>Math.abs(dy)*1.5){gesture.drag=true;try{studyBody.setPointerCapture(e.pointerId)}catch{}}}
+  if(gesture.drag){studyBody.classList.add('dragging');studyBody.classList.toggle('drag-left',dx<0);studyBody.classList.toggle('drag-right',dx>0);studyBody.style.setProperty('--drag-x',Math.max(-48,Math.min(48,dx*.22))+'px')}
+ });
+ studyBody.addEventListener('pointerup',e=>{if(!gesture||e.pointerId!==gesture.id)return;const dx=e.clientX-gesture.x,dy=e.clientY-gesture.y;const rating=!gesture.blocked&&gesture.drag?swipeDirection(dx,dy):null;const moved=gesture.drag;clearGesture();if(moved)suppressClickUntil=Date.now()+350;if(!rating||!run.length)return;if(!revealed){if(!run[0].options)reveal();else $('#swipeHint').textContent='Choose an answer before swiping';return}rate(rating)});
+ studyBody.addEventListener('pointercancel',clearGesture);studyBody.addEventListener('lostpointercapture',clearGesture);
+ studyBody.addEventListener('click',e=>{if(Date.now()<suppressClickUntil){e.preventDefault();e.stopImmediatePropagation();return}if(!run.length||revealed||run[0].options||ignoreGesture(e.target))return;reveal()},true);
+ $('#question').addEventListener('keydown',e=>{if(!revealed&&run.length&&!run[0].options&&['Enter',' '].includes(e.key)){e.preventDefault();reveal()}});
+ $('#study').addEventListener('close',clearGesture);
  $('#start').onclick=()=>start('Mixed');$('#all').onclick=()=>{selected=new Set(chapters.filter(c=>counts(c.id)).map(c=>c.id));save('br-chapters',[...selected]);renderChapters();dashboard()};$('#search').oninput=renderChapters;$('#closeStudy').onclick=()=>{$('#study').close();dashboard()};$('#study').addEventListener('close',dashboard);$('#settings').onclick=()=>{$('#size').value=size;$('#vapid').value=load('br-key','');$('#prefs').showModal()};$('#closePrefs').onclick=()=>$('#prefs').close();$('#size').onchange=()=>{size=Math.max(3,Math.min(30,Number($('#size').value)||10));$('#size').value=size;save('br-size',size)};
  function download(name,data,type='application/json'){const u=URL.createObjectURL(new Blob([data],{type}));let a=el('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}
- $('#export').onclick=()=>download('biorecall-progress.json',JSON.stringify({progress,selected:[...selected],history,size},null,2));
- $('#import').onchange=async()=>{try{const x=JSON.parse(await $('#import').files[0].text());if(!x.progress||!Array.isArray(x.selected)||!x.history)throw Error('Invalid backup');const cleaned={};for(const c of cards){const v=x.progress[c.id];if(v&&Number.isFinite(v.due)&&Number.isInteger(v.stage)&&v.stage>=0&&v.stage<=7&&Number.isInteger(v.reviews)&&v.reviews>=0&&Number.isInteger(v.lapses)&&v.lapses>=0&&['Again','Hard','Good','Easy'].includes(v.lastRating))cleaned[c.id]=v}if(!confirm('Replace current progress with this backup?'))return;progress=cleaned;selected=new Set(x.selected.filter(id=>chapters.some(c=>c.id===id&&counts(id))));history=Object.fromEntries(Object.entries(x.history).filter(([k,v])=>typeof k==='string'&&Number.isInteger(v)&&v>=0));size=Math.max(3,Math.min(30,Number(x.size)||10));save('br-progress',progress);save('br-chapters',[...selected]);save('br-sessions',history);save('br-size',size);renderChapters();dashboard();$('#prefs').close()}catch(e){alert(e.message)}};
+ $('#export').onclick=()=>download('biorecall-progress.json',JSON.stringify({progress,selected:[...selected],history,size,notes},null,2));
+ $('#import').onchange=async()=>{try{const x=JSON.parse(await $('#import').files[0].text());if(!x.progress||!Array.isArray(x.selected)||!x.history)throw Error('Invalid backup');const cleaned={};for(const c of cards){const v=x.progress[c.id];if(v&&Number.isFinite(v.due)&&Number.isInteger(v.stage)&&v.stage>=0&&v.stage<=7&&Number.isInteger(v.reviews)&&v.reviews>=0&&Number.isInteger(v.lapses)&&v.lapses>=0&&['Again','Hard','Good','Easy'].includes(v.lastRating))cleaned[c.id]=v}if(!confirm('Replace current progress with this backup?'))return;if(x.notes&&typeof x.notes==='object'&&!Array.isArray(x.notes)){notes=Object.fromEntries(cards.filter(c=>typeof x.notes[c.id]==='string'&&x.notes[c.id].trim()).map(c=>[c.id,x.notes[c.id].slice(0,5000)]));save('br-notes',notes)}progress=cleaned;selected=new Set(x.selected.filter(id=>chapters.some(c=>c.id===id&&counts(id))));history=Object.fromEntries(Object.entries(x.history).filter(([k,v])=>typeof k==='string'&&Number.isInteger(v)&&v>=0));size=Math.max(3,Math.min(30,Number(x.size)||10));save('br-progress',progress);save('br-chapters',[...selected]);save('br-sessions',history);save('br-size',size);renderChapters();dashboard();$('#prefs').close()}catch(e){alert(e.message)}};
  const status=t=>$('#pushstatus').textContent=t;if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js').catch(e=>status(e.message));
  $('#subscribe').onclick=async()=>{try{let key=$('#vapid').value.trim();if(!key)throw Error('Enter the VAPID public key from README setup.');if(!('PushManager'in window)||!('Notification'in window))throw Error('Web Push unavailable. On iPhone, add this app to your Home Screen first.');if(await Notification.requestPermission()!=='granted')throw Error('Notification permission not granted.');let r=await navigator.serviceWorker.ready;let sub=await r.pushManager.getSubscription();const bytes=Uint8Array.from(atob((key+'='.repeat((4-key.length%4)%4)).replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));if(sub&&JSON.stringify(Array.from(new Uint8Array(sub.options.applicationServerKey)))!==JSON.stringify(Array.from(bytes))){await sub.unsubscribe();sub=null}if(!sub)sub=await r.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:bytes});save('br-key',key);download('push-subscription.json',JSON.stringify(sub));status('Subscription exported. Save its contents as GitHub secret PUSH_SUBSCRIPTION; then run the workflow to test.')}catch(e){status(e.message)}};
  $('#unsubscribe').onclick=async()=>{try{let r=await navigator.serviceWorker.ready;let sub=await r.pushManager.getSubscription();if(sub)await sub.unsubscribe();status('Unsubscribed. Remove PUSH_SUBSCRIPTION from GitHub secrets as well.')}catch(e){status(e.message)}};
