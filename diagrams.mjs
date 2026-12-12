@@ -3,7 +3,6 @@ export function drawDiagram(d,solved=false){
  const NS="http://www.w3.org/2000/svg";
  const make=(tag,attrs={},str)=>{const x=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))x.setAttribute(k,String(v));if(str!=null)x.textContent=str;return x};
  const fig=document.createElement("figure");fig.className="pathdiagram";const svg=make("svg",{viewBox:"0 0 368 240",role:"img",preserveAspectRatio:"xMidYMid meet","aria-label":"Biochemistry schematic"});fig.append(svg);
- const caption=document.createElement("figcaption");caption.textContent="Original schematic · not a textbook image";fig.append(caption);
  const ink="#20473a",green="#22845c",blue="#286bb0",soft="#eff6f0",line="#bad4c4",orange="#a76217";
  const append=(tag,attr,txt)=>{const x=make(tag,attr,txt);svg.append(x);return x};
  const text=(x,y,str,attrs={})=>append("text",{x,y,fill:ink,"font-size":12,"text-anchor":"middle","font-family":"system-ui,sans-serif",...attrs},str);

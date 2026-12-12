@@ -9,7 +9,7 @@ export function grade(old,r,now=Date.now()){
   else if(old&&["Good","Easy"].includes(old.lastRating)&&Number.isFinite(old.due)&&old.due>now){nextStage=stage;due=old.due}
   else{nextStage=Math.min(stage+(r==="Easy"?2:1),stages.length);delay=stages[nextStage-1]}
  }else throw Error("Unknown rating");
- return {...old,stage:nextStage,due:due??now+delay*day,reviews:(old?.reviews||0)+1,lapses:(old?.lapses||0)+(r==="Again"?1:0),lastRating:r,last:now}
+ return {...old,...(['Good','Easy'].includes(r)&&!Number.isFinite(old?.firstLearned)?{firstLearned:now}:{}),stage:nextStage,due:due??now+delay*day,reviews:(old?.reviews||0)+1,lapses:(old?.lapses||0)+(r==="Again"?1:0),lastRating:r,last:now}
 }
 export function recordMistake(old,wrongChoice,now=Date.now()){return {...grade(old,"Again",now),lastMistake:now,lastWrong:typeof wrongChoice==="string"?wrongChoice.slice(0,1000):"",mistakeKind:wrongChoice?"MCQ":"Recall"}}
 export function isMistake(p){return !!p&&((p.lapses||0)>0||["Again","Hard"].includes(p.lastRating))}
