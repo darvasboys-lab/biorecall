@@ -14,3 +14,6 @@ Tap a non-MCQ question to reveal it. After revealing, swipe left (Again: repeat 
 
 ## v1.3 – Progress indicators
 Permanent card number comes from the numeric suffix of the existing unique card ID; never reuse or renumber existing IDs. Session progress counts only cards cleared with Okay, so repeats do not inflate completion. Chapter and whole-bank bars show the share whose latest rating is Good/Easy (not a guarantee of long-term mastery); reviewed counts are separate. A later Again may reduce coverage. Progress bars are read-only, not seeking controls. Existing local notes and review history retain the same IDs and keys.
+
+## v1.3.1
+Overall progress is shown on Today, in every review session and on Progress. The denominator is the whole available card bank, irrespective of selected chapters. The numerator is cards whose latest rating is Good/Easy. The bar updates after each rating, including a later Again. It is read-only.
