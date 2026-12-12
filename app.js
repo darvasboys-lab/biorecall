@@ -9,6 +9,8 @@
  const $=s=>document.querySelector(s),el=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!=null)n.textContent=txt;if(cls)n.className=cls;return n};
  const load=(key,fallback)=>{try{return JSON.parse(localStorage.getItem(key))??fallback}catch{return fallback}};
  const save=(key,value)=>localStorage.setItem(key,JSON.stringify(value));
+ function applyTheme(theme){const dark=theme==='dark';document.documentElement.dataset.theme=dark?'dark':'light';document.querySelector('meta[name="theme-color"]').content=dark?'#101010':'#f4f7f5';for(const b of document.querySelectorAll('.theme-toggle')){const label=dark?'Switch to light mode':'Switch to dark mode';b.setAttribute('aria-label',label);b.setAttribute('title',label);b.setAttribute('aria-pressed',String(dark))}}
+ applyTheme(document.documentElement.dataset.theme||'light');for(const b of document.querySelectorAll('.theme-toggle'))b.onclick=()=>{const theme=document.documentElement.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('br-theme',theme)}catch{}applyTheme(theme)};
  const {chapters,cards}=await fetch('./data.json').then(r=>{if(!r.ok)throw Error('Study bank unavailable');return r.json()});
  let progress=load('br-progress',{}),selected=new Set(load('br-chapters',[3,14,13])),history=load('br-sessions',{}),size=load('br-size',10);
  let run=[],initialTotal=0,revealed=false,correct=false,runCount=0,retries=0,sessionIds=new Set(),sessionStarted=0,mistakeRecorded=false;

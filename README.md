@@ -29,3 +29,6 @@ All modes prioritize due reviews across chapters (old mistakes interleaved with 
 
 ## v1.6 – 100-card retention tests and simpler reminders
 Each non-overlapping block of 100 distinct learned cards offers an optional exact-card test. Older learning order is estimated from available history; new first-learning timestamps are preserved. Deferred or unfinished tests are available on Today. First-pass results are persisted per ID; tests never add unrelated cards and mistakes feed spaced revision. Backups include test state. Empty mnemonic placeholders and diagram captions removed. Technical push setup removed from app UI. Phone notification permission and a local test do not activate scheduled background delivery; a secure sender and subscription are required. Calendar import is available for recurring alerts without keys. Existing subscriptions are retained unless disabled.
+
+## v1.7 – Carbon dark mode
+The sun/moon switch on Today and the study toolbar toggles light/carbon black. Choice is stored locally before the first paint; SVG diagrams, graphs, forms, popups and green/red feedback adapt to the theme. No learning data changes.
