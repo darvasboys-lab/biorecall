@@ -9699,6 +9699,248 @@
       "kind": "reasoning",
       "pathway": "etc",
       "concept": "uncoupling"
+    },
+    {
+      "id": "13-489",
+      "chapter": 13,
+      "topic": "Introduction",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What central monosaccharide connects the major pathways of carbohydrate metabolism?",
+      "options": [
+        "Glucose",
+        "Fructose",
+        "Galactose",
+        "Ribose"
+      ],
+      "a": "Glucose can be oxidized, synthesized from non-carbohydrate precursors, or stored as glycogen.",
+      "source": "p. 244"
+    },
+    {
+      "id": "13-490",
+      "chapter": 13,
+      "topic": "Introduction",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which organ plays the principal role in stabilizing blood glucose between meals?",
+      "options": [
+        "Liver",
+        "Skeletal muscle",
+        "Adipose tissue",
+        "Erythrocytes"
+      ],
+      "a": "The liver stores glucose as glycogen and releases glucose through glycogenolysis and gluconeogenesis.",
+      "source": "p. 244"
+    },
+    {
+      "id": "14-491",
+      "chapter": 14,
+      "topic": "Introduction",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which lipid is the principal storage form of fatty acids in adipose tissue?",
+      "options": [
+        "Triacylglycerol",
+        "Phosphatidylcholine",
+        "Cholesterol",
+        "Sphingomyelin"
+      ],
+      "a": "Triacylglycerols are neutral storage lipids and form a concentrated energy reserve.",
+      "source": "p. 285"
+    },
+    {
+      "id": "14-492",
+      "chapter": 14,
+      "topic": "Introduction",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Why is triacylglycerol an efficient energy reserve compared with glycogen?",
+      "options": [
+        "It is highly reduced and stored with little associated water",
+        "It is already fully oxidized",
+        "It is stored with more water",
+        "It releases energy without oxidation"
+      ],
+      "a": "Fatty acyl chains are reduced and hydrophobic; triacylglycerol stores energy in a relatively anhydrous form.",
+      "source": "p. 285"
+    },
+    {
+      "id": "15-493",
+      "chapter": 15,
+      "topic": "Amino acid pool",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which statement distinguishes amino acid reserves from glycogen or triacylglycerol reserves?",
+      "options": [
+        "There is no dedicated amino acid storage polymer",
+        "Amino acids are stored as glycogen",
+        "Amino acids are stored in adipose droplets",
+        "Free amino acids are stored as a special nucleic acid"
+      ],
+      "a": "Body proteins undergo turnover; excess amino acids are metabolized rather than stored in a dedicated reserve.",
+      "source": "p. 331"
+    },
+    {
+      "id": "15-494",
+      "chapter": 15,
+      "topic": "Amino acid pool",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which small protein tags many proteins for degradation?",
+      "options": [
+        "Ubiquitin",
+        "Albumin",
+        "Myoglobin",
+        "Transferrin"
+      ],
+      "a": "Ubiquitin tagging participates in regulated protein degradation.",
+      "source": "p. 331"
+    },
+    {
+      "id": "15-495",
+      "chapter": 15,
+      "topic": "Transamination",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What is transferred during transamination?",
+      "options": [
+        "An amino group from an amino acid to a keto acid",
+        "A phosphate group to a sugar",
+        "An acetyl group to CoA",
+        "A methyl group to a nucleotide"
+      ],
+      "a": "Transamination produces a new amino acid and keto acid without liberating free ammonia.",
+      "source": "p. 332"
+    },
+    {
+      "id": "15-496",
+      "chapter": 15,
+      "topic": "Transamination",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which form of vitamin B6 is the coenzyme of aminotransferases?",
+      "options": [
+        "Pyridoxal phosphate",
+        "Thiamine pyrophosphate",
+        "Flavin mononucleotide",
+        "Tetrahydrofolate"
+      ],
+      "a": "PLP accepts the amino group during the first half-reaction and is regenerated in the second.",
+      "source": "pp. 332–333"
+    },
+    {
+      "id": "15-497",
+      "chapter": 15,
+      "topic": "Transamination",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which keto acid accepts amino groups from many amino acids to produce glutamate?",
+      "options": [
+        "α-Ketoglutarate",
+        "Acetoacetate",
+        "Fumarate",
+        "Succinate"
+      ],
+      "a": "Amino nitrogen is collected in glutamate, which can subsequently release ammonia.",
+      "source": "pp. 332–334"
+    },
+    {
+      "id": "15-498",
+      "chapter": 15,
+      "topic": "Deamination",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which enzyme releases ammonia by oxidative deamination of glutamate?",
+      "options": [
+        "Glutamate dehydrogenase",
+        "Glutamine synthetase",
+        "Alanine aminotransferase",
+        "Aspartate aminotransferase"
+      ],
+      "a": "GDH catalyzes oxidative deamination of glutamate to α-ketoglutarate and ammonia.",
+      "source": "p. 334"
+    },
+    {
+      "id": "15-499",
+      "chapter": 15,
+      "topic": "Deamination",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which coenzymes can glutamate dehydrogenase use for oxidative deamination?",
+      "options": [
+        "NAD⁺ or NADP⁺",
+        "FAD or FMN only",
+        "TPP or biotin",
+        "CoA or lipoamide"
+      ],
+      "a": "GDH can use either of the two nicotinamide nucleotide coenzymes.",
+      "source": "p. 334"
+    },
+    {
+      "id": "15-500",
+      "chapter": 15,
+      "topic": "Deamination",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which nucleotide pair inhibits glutamate dehydrogenase in the textbook regulation scheme?",
+      "options": [
+        "ATP and GTP",
+        "ADP and GDP",
+        "AMP and GMP",
+        "ADP and AMP"
+      ],
+      "a": "High-energy nucleotides inhibit GDH; ADP and GDP activate it.",
+      "source": "p. 334"
+    },
+    {
+      "id": "15-501",
+      "chapter": 15,
+      "topic": "Ammonia metabolism",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Why must ammonia released during amino acid breakdown be detoxified?",
+      "options": [
+        "Ammonia is toxic, especially to the nervous system",
+        "Ammonia is the major stored carbohydrate",
+        "Ammonia cannot contain nitrogen",
+        "Ammonia is a required structural lipid"
+      ],
+      "a": "Amino nitrogen is converted to urea in the liver for excretion.",
+      "source": "pp. 335–337"
+    },
+    {
+      "id": "15-502",
+      "chapter": 15,
+      "topic": "Urea cycle",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What is the principal physiological purpose of the urea cycle?",
+      "options": [
+        "Conversion of toxic ammonia into excretable urea",
+        "Storage of nitrogen as glycogen",
+        "Production of ketone bodies",
+        "Synthesis of purine nucleotides"
+      ],
+      "a": "Urea synthesis in the liver provides a route for disposal of amino nitrogen.",
+      "source": "p. 337",
+      "pathway": "urea"
+    },
+    {
+      "id": "15-503",
+      "chapter": 15,
+      "topic": "Urea cycle",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Where is urea synthesized and where is it excreted?",
+      "options": [
+        "Synthesized in liver; excreted by kidneys",
+        "Synthesized in kidneys; excreted by liver",
+        "Synthesized in muscle; excreted by lungs",
+        "Synthesized in brain; excreted by skin"
+      ],
+      "a": "The liver synthesizes urea, which enters blood and is eliminated in urine.",
+      "source": "p. 337",
+      "pathway": "urea"
     }
   ]
 }
