@@ -41,3 +41,6 @@ The appearance button is independent of study modules and works before the bank 
 
 ## v1.9 – Read topic
 Read topic opens an offline lesson for the current question, with 18 curated topic guides, study-bank explanations and available diagrams/pathways. Other topics use existing card explanations as starter notes, not exhaustive textbook summaries. Assisted correct answers use the 10-minute low-confidence review interval and do not count as newly learned. Recent reading is remembered locally for ten minutes. Topic assistance is unavailable in milestone tests to preserve first-pass scoring. No textbook pages reproduced.
+
+## v1.9.1 – Motivating daily reminders
+Three distinct study notifications at 08:00, 14:00 and 21:00 IST are shared by the scheduled sender, calendar reminders and immediate notification test. The Settings preview displays their text. Calendar import is required for recurring calendar alerts; replace any older imported events if the calendar does not update by UID. GitHub Actions schedules are approximate and require server-side credentials and a registered subscription for background push. No background delivery is claimed until tested.

@@ -2,7 +2,9 @@ name: Biochemistry revision reminders
 on:
   workflow_dispatch:
   schedule:
-    - cron: '30 2,8,15 * * *'
+    - cron: '30 2 * * *'
+    - cron: '30 8 * * *'
+    - cron: '30 15 * * *'
 permissions:
   contents: read
 jobs:
@@ -19,4 +21,5 @@ jobs:
           VAPID_PUBLIC_KEY: ${{ secrets.VAPID_PUBLIC_KEY }}
           VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
           VAPID_SUBJECT: ${{ secrets.VAPID_SUBJECT }}
+          REMINDER_SCHEDULE: ${{ github.event.schedule }}
           PUSH_SUBSCRIPTION: ${{ secrets.PUSH_SUBSCRIPTION }}
