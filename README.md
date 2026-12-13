@@ -74,3 +74,6 @@ Auto (default) selects laptop layout on viewports at least 900 CSS pixels wide a
 
 ## v2.6 – Quiet Glass
 Visual-only update: soft mint/ice glass surfaces in light mode and charcoal/sage glass in dark mode, subtle borders, inset highlights, lightweight shadows and frosted navigation. Both device layouts remain unchanged; correct/incorrect colors, mnemonic and assistance states stay distinct. No new remote fonts, images or dependencies. Blur limited to navigation for mobile performance. Existing learning logic and data untouched. CSS structural checks passed; actual device rendering not yet verified.
+
+## v2.6.1 – Charcoal navy explanation glass
+Selected design option 3: explanation cards use a neutral charcoal-navy gradient, cool blue-gray border, subtle inner sheen and neutral text in dark mode. Light mode uses a pale cool slate glass equivalent. Only explanation styling and cache/version identifiers changed; answer feedback colors, layout and learning behavior remain unchanged.

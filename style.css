@@ -183,7 +183,8 @@
  --glass-chrome:rgba(247,251,248,.91);
  --glass-choice:linear-gradient(145deg,rgba(255,255,255,.96),rgba(246,251,248,.78));
  --glass-green:linear-gradient(150deg,#287c5b,#176348);
- --glass-answer:linear-gradient(145deg,#f1f9f2,#e7f3eb);
+ --glass-answer:linear-gradient(145deg,#f5f8fc,#e6edf5);
+ --glass-answer-edge:#b7c7d9;--glass-answer-ink:#293747;--glass-answer-muted:#526477;--glass-answer-sheen:rgba(255,255,255,.95);
  --glass-hover:#b0cebb;
 }
 :root[data-theme=dark]{
@@ -197,7 +198,8 @@
  --glass-chrome:rgba(22,26,23,.94);
  --glass-choice:linear-gradient(145deg,#2c312e,#222623);
  --glass-green:linear-gradient(145deg,#37634a,#284b38);
- --glass-answer:linear-gradient(145deg,#26382d,#1e2b23);
+ --glass-answer:linear-gradient(145deg,#2b3441 0%,#1c222b 54%,#222a34 100%);
+ --glass-answer-edge:#7089a5;--glass-answer-ink:#edf0f5;--glass-answer-muted:#b5c0cd;--glass-answer-sheen:rgba(190,211,236,.12);
  --glass-hover:#6d8975;
 }
 :root, :root[data-theme=dark]{background:var(--glass-bg)}
@@ -234,7 +236,8 @@ dialog,[data-theme=dark] dialog{background:var(--glass-canvas);border:1px solid 
 #study #answers .mcq-choice.correct{box-shadow:inset 0 1px 0 #ffffff24,0 0 0 1px #259b5930!important}
 #study #answers .mcq-choice.incorrect{box-shadow:inset 0 1px 0 #ffffff24,0 0 0 1px #ce555530!important}
 #study #answers .mcq-choice .choice-letter{font-weight:750}
-#study .answer,[data-theme=dark] #study .answer{background:var(--glass-answer);border:1px solid var(--glass-hover);box-shadow:inset 0 1px 0 var(--glass-highlight)}
+#study .answer,[data-theme=dark] #study .answer{background:var(--glass-answer);border:1px solid var(--glass-answer-edge);color:var(--glass-answer-ink);box-shadow:inset 0 1px 0 var(--glass-answer-sheen),inset 0 0 10px var(--glass-answer-sheen)}
+#study .answer small,[data-theme=dark] #study .answer small{color:var(--glass-answer-muted)}
 #study .context-card{background:var(--glass-card);border:1px solid var(--glass-edge);border-radius:16px;box-shadow:var(--glass-shadow)}
 #study .context-reaction{border-color:var(--glass-edge)}
 #study .card-tools-row button:not([aria-pressed=true]){background:var(--glass-card);border-color:var(--glass-edge);box-shadow:inset 0 1px 0 var(--glass-highlight)}
