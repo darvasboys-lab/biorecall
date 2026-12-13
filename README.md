@@ -65,3 +65,6 @@ Opening in-app Google, mnemonic Google or topic reading before answering records
 
 ## v2.3.2 – Compact correct-answer feedback
 Correct MCQ answers use the existing green option highlight without a redundant success panel or tick. Fully correct pathway reconstructions retain green fields without a separate success count. Incorrect-answer feedback, accessible answer labels, haptics, explanations and assisted-retest scheduling remain intact.
+
+## v2.4 – Bigger picture
+Compact collapsible pathway reaction cards beneath answer options. 251 mapped questions can display masked context before the answer; 554 bank items have a relevant post-answer context. Explicit mapping and repeated-term masking protect tested labels, including aliases and repeated intermediates. Unmapped questions receive context only after answering if a relevant map or unambiguous topic flowchart is available. Scored milestone tests suppress pre-answer context. 24 pathway maps, with condensed multienzyme stages labeled; not a complete set of all biochemical pathways. Existing question bank, spacing and progress unchanged. Structural checks verify masks, repeated terms and test-mode hiding; academic and physical-device review pending.
