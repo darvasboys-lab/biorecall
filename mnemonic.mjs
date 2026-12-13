@@ -1,0 +1,4 @@
+export function hasMnemonic(notes,id){return typeof notes?.[id]==="string"&&notes[id].trim().length>0}
+export function boostMnemonicReview(old,graded,notes,id,now=Date.now()){if(!hasMnemonic(notes,id)||!graded||!Number.isFinite(graded.due)||graded.due<=now||graded.lastRating!=="Good"&&graded.lastRating!=="Easy"||Number.isFinite(old?.due)&&old.due===graded.due)return graded;return {...graded,due:Math.min(graded.due,now+Math.max(600000,Math.round((graded.due-now)/2)))}}
+export function promoteMnemonic(progress,id,now=Date.now()){const p=progress[id];if(!p||!Number.isFinite(p.due)||p.due<=now+86400000)return progress;return {...progress,[id]:{...p,due:now+86400000}}}
+export function prioritizeMnemonicDue(items,progress,notes){return [...items].sort((a,b)=>{const weak=x=>["Again","Hard"].includes(progress[x.id]?.lastRating)?1:0;return weak(b)-weak(a)||Number(hasMnemonic(notes,b.id))-Number(hasMnemonic(notes,a.id))})}

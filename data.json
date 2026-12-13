@@ -9941,6 +9941,3117 @@
       "a": "The liver synthesizes urea, which enters blood and is eliminated in urine.",
       "source": "p. 337",
       "pathway": "urea"
+    },
+    {
+      "id": "1-504",
+      "chapter": 1,
+      "topic": "Cell",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What is the basic structural and functional unit of life?",
+      "options": [
+        "Cell",
+        "Organelle",
+        "Tissue",
+        "Chromosome"
+      ],
+      "a": "Cells contain the molecular machinery for metabolism and reproduction.",
+      "source": "pp. 3–8",
+      "coreExpansion": true
+    },
+    {
+      "id": "1-505",
+      "chapter": 1,
+      "topic": "Cell",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What proteins organize nuclear DNA into nucleosomes?",
+      "options": [
+        "Histones",
+        "Tubulins",
+        "Actins",
+        "Integrins"
+      ],
+      "a": "DNA wraps around histone cores to organize chromatin.",
+      "source": "pp. 3–8",
+      "coreExpansion": true
+    },
+    {
+      "id": "1-506",
+      "chapter": 1,
+      "topic": "Cell",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What is the principal function of smooth endoplasmic reticulum?",
+      "options": [
+        "Lipid synthesis and detoxification",
+        "Ribosomal RNA synthesis",
+        "Chromosome segregation",
+        "Lysosomal protein digestion"
+      ],
+      "a": "Smooth ER participates in lipid metabolism and xenobiotic processing.",
+      "source": "pp. 3–8",
+      "coreExpansion": true
+    },
+    {
+      "id": "1-507",
+      "chapter": 1,
+      "topic": "Cell",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which term describes regulated programmed cell death?",
+      "options": [
+        "Apoptosis",
+        "Necrosis",
+        "Mitosis",
+        "Autophagy"
+      ],
+      "a": "Apoptosis is a regulated cell-death process, distinct from uncontrolled injury-related death.",
+      "source": "pp. 3–8",
+      "coreExpansion": true
+    },
+    {
+      "id": "2-508",
+      "chapter": 2,
+      "topic": "Monosaccharides",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Glucose and galactose differ at which carbon?",
+      "options": [
+        "C4",
+        "C1",
+        "C2",
+        "C6"
+      ],
+      "a": "They are C4 epimers; glucose and mannose are C2 epimers.",
+      "source": "pp. 9–27",
+      "coreExpansion": true
+    },
+    {
+      "id": "2-509",
+      "chapter": 2,
+      "topic": "Monosaccharides",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What distinguishes α- and β-D-glucose?",
+      "options": [
+        "Configuration at the anomeric carbon",
+        "Number of carbon atoms",
+        "Position of carbonyl in open chain",
+        "Absolute configuration at C5"
+      ],
+      "a": "Anomers differ at the hemiacetal carbon created by ring closure.",
+      "source": "pp. 9–27",
+      "coreExpansion": true
+    },
+    {
+      "id": "2-510",
+      "chapter": 2,
+      "topic": "Monosaccharides",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What causes mutarotation of glucose solutions?",
+      "options": [
+        "Interconversion of α and β anomers",
+        "Oxidation to gluconate only",
+        "Hydrolysis of glycosidic bonds",
+        "Conversion to L-glucose"
+      ],
+      "a": "Ring opening and closure allow anomers to equilibrate, changing optical rotation.",
+      "source": "pp. 9–27",
+      "coreExpansion": true
+    },
+    {
+      "id": "2-511",
+      "chapter": 2,
+      "topic": "Monosaccharides",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Why do glucose, fructose and mannose form the same osazone?",
+      "options": [
+        "Osazone formation involves C1 and C2",
+        "They have identical configurations at all carbons",
+        "They are nonreducing",
+        "They contain no carbonyl group"
+      ],
+      "a": "Their configurations at the remaining relevant carbons are the same.",
+      "source": "pp. 9–27",
+      "coreExpansion": true
+    },
+    {
+      "id": "2-512",
+      "chapter": 2,
+      "topic": "Disaccharides",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which linkage occurs in lactose?",
+      "options": [
+        "β(1→4)",
+        "α(1→4)",
+        "α(1→6)",
+        "α(1→2)"
+      ],
+      "a": "Lactose contains galactose linked β(1→4) to glucose.",
+      "source": "pp. 9–27",
+      "coreExpansion": true
+    },
+    {
+      "id": "2-513",
+      "chapter": 2,
+      "topic": "Disaccharides",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which monosaccharides form sucrose?",
+      "options": [
+        "Glucose and fructose",
+        "Glucose and galactose",
+        "Two glucose units",
+        "Galactose and fructose"
+      ],
+      "a": "Both anomeric carbons participate in the sucrose bond, making it nonreducing.",
+      "source": "pp. 9–27",
+      "coreExpansion": true
+    },
+    {
+      "id": "2-514",
+      "chapter": 2,
+      "topic": "Polysaccharides",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which glycosidic bonds form glycogen branches?",
+      "options": [
+        "α(1→6)",
+        "β(1→4)",
+        "β(1→6)",
+        "α(1→2)"
+      ],
+      "a": "Glycogen contains α(1→4) chains with α(1→6) branch points.",
+      "source": "pp. 9–27",
+      "coreExpansion": true
+    },
+    {
+      "id": "2-515",
+      "chapter": 2,
+      "topic": "Glycosaminoglycans",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which glycosaminoglycan is not sulfated?",
+      "options": [
+        "Hyaluronan",
+        "Heparin",
+        "Chondroitin sulfate",
+        "Keratan sulfate"
+      ],
+      "a": "Hyaluronan is an unsulfated extracellular matrix polysaccharide.",
+      "source": "pp. 9–27",
+      "coreExpansion": true
+    },
+    {
+      "id": "3-516",
+      "chapter": 3,
+      "topic": "Lipid chemistry",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Oxidative rancidity primarily attacks which fatty acid structural feature?",
+      "options": [
+        "Carbon–carbon double bonds",
+        "Carboxyl carbon only",
+        "Terminal methyl group only",
+        "Glycerol hydroxyl groups"
+      ],
+      "a": "Unsaturated acyl chains are susceptible to lipid peroxidation.",
+      "source": "pp. 28–42",
+      "coreExpansion": true
+    },
+    {
+      "id": "3-517",
+      "chapter": 3,
+      "topic": "Phospholipids",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which structural feature makes phospholipids amphipathic?",
+      "options": [
+        "Polar head and hydrophobic tails",
+        "Two polar heads only",
+        "Absence of any polar group",
+        "A fully water-soluble sterol ring"
+      ],
+      "a": "Amphipathicity drives bilayer formation.",
+      "source": "pp. 28–42",
+      "coreExpansion": true
+    },
+    {
+      "id": "4-518",
+      "chapter": 4,
+      "topic": "Amino acid classification",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which amino acid lacks a chiral α-carbon?",
+      "options": [
+        "Glycine",
+        "Alanine",
+        "Valine",
+        "Serine"
+      ],
+      "a": "Glycine has two hydrogen atoms attached to its α-carbon.",
+      "source": "pp. 43–68",
+      "coreExpansion": true
+    },
+    {
+      "id": "4-519",
+      "chapter": 4,
+      "topic": "Amino acid classification",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which amino acid is an imino-acid in traditional biochemical terminology?",
+      "options": [
+        "Proline",
+        "Lysine",
+        "Glutamine",
+        "Methionine"
+      ],
+      "a": "Proline has a cyclic secondary amino group.",
+      "source": "pp. 43–68",
+      "coreExpansion": true
+    },
+    {
+      "id": "4-520",
+      "chapter": 4,
+      "topic": "Amino acid classification",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which pair contains sulfur?",
+      "options": [
+        "Cysteine and methionine",
+        "Valine and leucine",
+        "Aspartate and glutamate",
+        "Serine and threonine"
+      ],
+      "a": "Cysteine contains a thiol; methionine contains a thioether.",
+      "source": "pp. 43–68",
+      "coreExpansion": true
+    },
+    {
+      "id": "4-521",
+      "chapter": 4,
+      "topic": "Amino acid properties",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What is a zwitterion?",
+      "options": [
+        "A species bearing both positive and negative charges",
+        "An entirely uncharged nonpolar species",
+        "A molecule without ionizable groups",
+        "A covalent dimer of amino acids"
+      ],
+      "a": "Amino acids can carry both protonated amino and deprotonated carboxyl groups.",
+      "source": "pp. 43–68",
+      "coreExpansion": true
+    },
+    {
+      "id": "4-522",
+      "chapter": 4,
+      "topic": "Protein structure",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What defines primary protein structure?",
+      "options": [
+        "Amino acid sequence",
+        "Arrangement of multiple subunits",
+        "Local helix geometry",
+        "Overall three-dimensional folding"
+      ],
+      "a": "Primary sequence specifies the covalently linked residues.",
+      "source": "pp. 43–68",
+      "coreExpansion": true
+    },
+    {
+      "id": "4-523",
+      "chapter": 4,
+      "topic": "Protein structure",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What stabilizes β-pleated sheets?",
+      "options": [
+        "Hydrogen bonds between peptide backbones",
+        "Glycosidic bonds",
+        "Phosphodiester bonds",
+        "Ester bonds between fatty acids"
+      ],
+      "a": "Adjacent polypeptide segments interact through backbone hydrogen bonds.",
+      "source": "pp. 43–68",
+      "coreExpansion": true
+    },
+    {
+      "id": "4-524",
+      "chapter": 4,
+      "topic": "Protein structure",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which level describes the association of separate polypeptide subunits?",
+      "options": [
+        "Quaternary",
+        "Primary",
+        "Secondary",
+        "Tertiary"
+      ],
+      "a": "Quaternary structure describes the arrangement of multiple chains.",
+      "source": "pp. 43–68",
+      "coreExpansion": true
+    },
+    {
+      "id": "4-525",
+      "chapter": 4,
+      "topic": "Protein structure",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which reagent is used in Edman sequencing?",
+      "options": [
+        "Phenyl isothiocyanate",
+        "Ninhydrin",
+        "Biuret reagent",
+        "Benedict reagent"
+      ],
+      "a": "Edman degradation identifies N-terminal residues sequentially.",
+      "source": "pp. 43–68",
+      "coreExpansion": true
+    },
+    {
+      "id": "4-526",
+      "chapter": 4,
+      "topic": "Protein structure",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What usually remains intact during simple protein denaturation?",
+      "options": [
+        "Peptide bonds of the primary sequence",
+        "Native tertiary folding",
+        "Native quaternary association",
+        "Hydrogen bonds maintaining native structure"
+      ],
+      "a": "Denaturation generally disrupts higher-order structure without hydrolyzing peptide bonds.",
+      "source": "pp. 43–68",
+      "coreExpansion": true
+    },
+    {
+      "id": "4-527",
+      "chapter": 4,
+      "topic": "Biologically active peptides",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which three amino acids make up glutathione?",
+      "options": [
+        "Glutamate, cysteine and glycine",
+        "Glutamate, lysine and alanine",
+        "Aspartate, cysteine and valine",
+        "Glycine, proline and serine"
+      ],
+      "a": "GSH contains a γ-glutamyl linkage and a reactive cysteine thiol.",
+      "source": "pp. 43–68",
+      "coreExpansion": true
+    },
+    {
+      "id": "4-528",
+      "chapter": 4,
+      "topic": "Fibrous proteins",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which amino acid occurs at every third position in the collagen triple helix?",
+      "options": [
+        "Glycine",
+        "Tryptophan",
+        "Methionine",
+        "Histidine"
+      ],
+      "a": "The small glycine side chain fits tightly within the triple helix.",
+      "source": "pp. 43–68",
+      "coreExpansion": true
+    },
+    {
+      "id": "5-529",
+      "chapter": 5,
+      "topic": "Nucleotides",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What distinguishes a nucleotide from a nucleoside?",
+      "options": [
+        "One or more phosphate groups",
+        "A second nitrogenous base",
+        "A peptide linkage",
+        "A second pentose ring"
+      ],
+      "a": "A nucleoside consists of a base and sugar; phosphorylation yields a nucleotide.",
+      "source": "pp. 69–84",
+      "coreExpansion": true
+    },
+    {
+      "id": "5-530",
+      "chapter": 5,
+      "topic": "DNA structure",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "How many hydrogen bonds normally connect guanine and cytosine?",
+      "options": [
+        "Three",
+        "One",
+        "Two",
+        "Four"
+      ],
+      "a": "G–C pairs have three hydrogen bonds; A–T pairs have two.",
+      "source": "pp. 69–84",
+      "coreExpansion": true
+    },
+    {
+      "id": "5-531",
+      "chapter": 5,
+      "topic": "DNA structure",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What does Chargaff's rule predict for double-stranded DNA?",
+      "options": [
+        "A = T and G = C",
+        "A = G and T = C",
+        "A + T always equals G + C",
+        "All four bases occur equally"
+      ],
+      "a": "Complementary pairing requires equal amounts of each paired base.",
+      "source": "pp. 69–84",
+      "coreExpansion": true
+    },
+    {
+      "id": "5-532",
+      "chapter": 5,
+      "topic": "DNA structure",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What is the handedness of Z-DNA?",
+      "options": [
+        "Left-handed",
+        "Right-handed",
+        "Unwound single strand",
+        "Achiral"
+      ],
+      "a": "Z-DNA is a left-handed double helix, unlike common B-DNA.",
+      "source": "pp. 69–84",
+      "coreExpansion": true
+    },
+    {
+      "id": "5-533",
+      "chapter": 5,
+      "topic": "RNA",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which end of mature tRNA carries the amino acid?",
+      "options": [
+        "3′ CCA end",
+        "5′ phosphate end",
+        "Anticodon loop",
+        "D loop"
+      ],
+      "a": "Amino acids attach to the terminal adenosine of the CCA sequence.",
+      "source": "pp. 69–84",
+      "coreExpansion": true
+    },
+    {
+      "id": "6-534",
+      "chapter": 6,
+      "topic": "Enzyme classification",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which class catalyzes hydrolytic bond cleavage?",
+      "options": [
+        "Hydrolases",
+        "Ligases",
+        "Isomerases",
+        "Transferases"
+      ],
+      "a": "Hydrolases use water to cleave chemical bonds.",
+      "source": "pp. 85–115",
+      "coreExpansion": true
+    },
+    {
+      "id": "6-535",
+      "chapter": 6,
+      "topic": "Enzyme classification",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which enzyme class catalyzes group transfer between molecules?",
+      "options": [
+        "Transferases",
+        "Oxidoreductases",
+        "Hydrolases",
+        "Isomerases"
+      ],
+      "a": "Transferases move functional groups such as amino or phosphate groups.",
+      "source": "pp. 85–115",
+      "coreExpansion": true
+    },
+    {
+      "id": "6-536",
+      "chapter": 6,
+      "topic": "Enzyme mechanism",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What happens to activation energy when an enzyme catalyzes a reaction?",
+      "options": [
+        "It decreases",
+        "It increases",
+        "It becomes equal to ΔG",
+        "It changes the equilibrium constant"
+      ],
+      "a": "Enzymes accelerate reactions without changing overall free-energy differences or equilibrium.",
+      "source": "pp. 85–115",
+      "coreExpansion": true
+    },
+    {
+      "id": "6-537",
+      "chapter": 6,
+      "topic": "Cofactors",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What is a holoenzyme?",
+      "options": [
+        "Apoenzyme plus required cofactor",
+        "Apoenzyme alone",
+        "Substrate plus product",
+        "An enzyme inhibitor complex"
+      ],
+      "a": "The holoenzyme is the catalytically functional enzyme-cofactor complex.",
+      "source": "pp. 85–115",
+      "coreExpansion": true
+    },
+    {
+      "id": "6-538",
+      "chapter": 6,
+      "topic": "Enzyme regulation",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What often characterizes allosteric enzyme kinetics?",
+      "options": [
+        "Sigmoidal substrate-response curve",
+        "Always linear response",
+        "No substrate binding",
+        "Obligatory irreversible inhibition"
+      ],
+      "a": "Cooperative binding can generate a sigmoidal response.",
+      "source": "pp. 85–115",
+      "coreExpansion": true
+    },
+    {
+      "id": "6-539",
+      "chapter": 6,
+      "topic": "Enzyme regulation",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What is a zymogen?",
+      "options": [
+        "Inactive enzyme precursor",
+        "A permanent enzyme inhibitor",
+        "A free metal ion",
+        "A product of protein hydrolysis"
+      ],
+      "a": "Proteolytic activation can convert zymogens such as trypsinogen to active enzymes.",
+      "source": "pp. 85–115",
+      "coreExpansion": true
+    },
+    {
+      "id": "6-540",
+      "chapter": 6,
+      "topic": "Enzyme inhibition",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "In ideal uncompetitive inhibition, what happens to apparent Km and Vmax?",
+      "options": [
+        "Both decrease",
+        "Both increase",
+        "Km rises and Vmax falls",
+        "Km unchanged and Vmax rises"
+      ],
+      "a": "Uncompetitive inhibitor binds the enzyme-substrate complex.",
+      "source": "pp. 85–115",
+      "coreExpansion": true
+    },
+    {
+      "id": "6-541",
+      "chapter": 6,
+      "topic": "Diagnostic enzymes",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What are isoenzymes?",
+      "options": [
+        "Distinct molecular forms catalyzing the same reaction",
+        "Different substrates for one enzyme",
+        "Proteins with unrelated reactions",
+        "Inactive enzyme precursors"
+      ],
+      "a": "Isoenzymes may differ in tissue distribution or kinetic properties.",
+      "source": "pp. 85–115",
+      "coreExpansion": true
+    },
+    {
+      "id": "7-542",
+      "chapter": 7,
+      "topic": "Vitamin A",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which vitamin A derivative is the chromophore of rhodopsin?",
+      "options": [
+        "11-cis-retinal",
+        "All-trans-retinoic acid",
+        "Retinyl palmitate",
+        "β-carotene"
+      ],
+      "a": "Light-driven retinal isomerization initiates visual signal transduction.",
+      "source": "pp. 116–164",
+      "coreExpansion": true
+    },
+    {
+      "id": "7-543",
+      "chapter": 7,
+      "topic": "Vitamin A",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which visual symptom is typical of early vitamin A deficiency?",
+      "options": [
+        "Night blindness",
+        "Color blindness from cone mutation",
+        "Photophobia from cataract",
+        "Diplopia from nerve palsy"
+      ],
+      "a": "Vitamin A is necessary for regeneration of visual pigments.",
+      "source": "pp. 116–164",
+      "coreExpansion": true
+    },
+    {
+      "id": "7-544",
+      "chapter": 7,
+      "topic": "Vitamin D",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Where is 25-hydroxyvitamin D converted to calcitriol principally?",
+      "options": [
+        "Kidney",
+        "Skin",
+        "Liver",
+        "Adipose tissue"
+      ],
+      "a": "Renal 1α-hydroxylase generates active 1,25-dihydroxyvitamin D.",
+      "source": "pp. 116–164",
+      "coreExpansion": true
+    },
+    {
+      "id": "7-545",
+      "chapter": 7,
+      "topic": "Vitamin D",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What is a major intestinal effect of calcitriol?",
+      "options": [
+        "Increased calcium absorption",
+        "Decreased calcium absorption",
+        "Blocked phosphate uptake",
+        "Increased iron excretion"
+      ],
+      "a": "Calcitriol promotes calcium and phosphate absorption.",
+      "source": "pp. 116–164",
+      "coreExpansion": true
+    },
+    {
+      "id": "7-546",
+      "chapter": 7,
+      "topic": "Vitamin E",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which vitamin primarily protects membrane lipids against chain-propagating oxidation?",
+      "options": [
+        "Vitamin E",
+        "Vitamin K",
+        "Vitamin B12",
+        "Vitamin D"
+      ],
+      "a": "Tocopherol is a lipid-soluble chain-breaking antioxidant.",
+      "source": "pp. 116–164",
+      "coreExpansion": true
+    },
+    {
+      "id": "7-547",
+      "chapter": 7,
+      "topic": "Vitamin K",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which clotting factors require vitamin K-dependent γ-carboxylation?",
+      "options": [
+        "II, VII, IX and X",
+        "I, V, VIII and XIII",
+        "V, VIII, XI and XII",
+        "I, II, V and XIII"
+      ],
+      "a": "γ-carboxylation supports calcium binding of these clotting proteins.",
+      "source": "pp. 116–164",
+      "coreExpansion": true
+    },
+    {
+      "id": "7-548",
+      "chapter": 7,
+      "topic": "Thiamine B1",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which coenzyme is derived from thiamine?",
+      "options": [
+        "Thiamine pyrophosphate",
+        "Pyridoxal phosphate",
+        "Flavin adenine dinucleotide",
+        "Tetrahydrofolate"
+      ],
+      "a": "TPP supports oxidative decarboxylation and transketolase reactions.",
+      "source": "pp. 116–164",
+      "coreExpansion": true
+    },
+    {
+      "id": "7-549",
+      "chapter": 7,
+      "topic": "Thiamine B1",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which disorder is associated with severe thiamine deficiency?",
+      "options": [
+        "Beriberi",
+        "Pellagra",
+        "Scurvy",
+        "Rickets"
+      ],
+      "a": "Thiamine deficiency impairs energy metabolism and may cause cardiac or neurologic disease.",
+      "source": "pp. 116–164",
+      "coreExpansion": true
+    },
+    {
+      "id": "7-550",
+      "chapter": 7,
+      "topic": "Riboflavin B2",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which coenzymes derive from riboflavin?",
+      "options": [
+        "FMN and FAD",
+        "NAD and NADP",
+        "TPP and PLP",
+        "CoA and biotin"
+      ],
+      "a": "Riboflavin supplies flavin electron carriers.",
+      "source": "pp. 116–164",
+      "coreExpansion": true
+    },
+    {
+      "id": "7-551",
+      "chapter": 7,
+      "topic": "Niacin B3",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which vitamin deficiency causes pellagra?",
+      "options": [
+        "Niacin",
+        "Riboflavin",
+        "Biotin",
+        "Pantothenate"
+      ],
+      "a": "Pellagra classically involves dermatitis, diarrhea and dementia.",
+      "source": "pp. 116–164",
+      "coreExpansion": true
+    },
+    {
+      "id": "7-552",
+      "chapter": 7,
+      "topic": "Pantothenate B5",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which coenzyme contains pantothenic acid?",
+      "options": [
+        "Coenzyme A",
+        "NADP",
+        "FAD",
+        "PLP"
+      ],
+      "a": "Pantothenate contributes to the phosphopantetheine moiety.",
+      "source": "pp. 116–164",
+      "coreExpansion": true
+    },
+    {
+      "id": "7-553",
+      "chapter": 7,
+      "topic": "Pyridoxine B6",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which coenzyme supports amino acid decarboxylation?",
+      "options": [
+        "Pyridoxal phosphate",
+        "Biotin",
+        "Thiamine pyrophosphate",
+        "Methylcobalamin"
+      ],
+      "a": "PLP stabilizes intermediates in amino acid transformations.",
+      "source": "pp. 116–164",
+      "coreExpansion": true
+    },
+    {
+      "id": "7-554",
+      "chapter": 7,
+      "topic": "Biotin",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which reaction class typically requires biotin?",
+      "options": [
+        "ATP-dependent carboxylation",
+        "Oxidative deamination",
+        "Peptide hydrolysis",
+        "Disulfide reduction"
+      ],
+      "a": "Biotin carries activated CO₂ in carboxylase reactions.",
+      "source": "pp. 116–164",
+      "coreExpansion": true
+    },
+    {
+      "id": "7-555",
+      "chapter": 7,
+      "topic": "Folate",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What is the central biochemical role of tetrahydrofolate?",
+      "options": [
+        "Transfer of one-carbon units",
+        "Transfer of long-chain fatty acids",
+        "Transport of molecular oxygen",
+        "Transfer of sulfur atoms only"
+      ],
+      "a": "THF derivatives supply carbon units for nucleotide and amino acid metabolism.",
+      "source": "pp. 116–164",
+      "coreExpansion": true
+    },
+    {
+      "id": "7-556",
+      "chapter": 7,
+      "topic": "Folate",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which nucleotide synthesis reaction depends directly on 5,10-methylene-THF?",
+      "options": [
+        "dUMP to dTMP",
+        "AMP to IMP",
+        "GMP to GDP",
+        "UMP to UDP"
+      ],
+      "a": "Thymidylate synthase uses methylene-THF for dTMP production.",
+      "source": "pp. 116–164",
+      "coreExpansion": true
+    },
+    {
+      "id": "7-557",
+      "chapter": 7,
+      "topic": "Cobalamin B12",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which vitamin is required by methionine synthase?",
+      "options": [
+        "Vitamin B12",
+        "Vitamin C",
+        "Vitamin E",
+        "Vitamin K"
+      ],
+      "a": "Methylcobalamin supports transfer of a methyl group from 5-methyl-THF to homocysteine.",
+      "source": "pp. 116–164",
+      "coreExpansion": true
+    },
+    {
+      "id": "7-558",
+      "chapter": 7,
+      "topic": "Cobalamin B12",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What is the folate trap in vitamin B12 deficiency?",
+      "options": [
+        "Accumulation of 5-methyl-THF with reduced regeneration of THF",
+        "Excess conversion of THF to vitamin C",
+        "Inability to absorb every folate form",
+        "Accumulation of methylmalonate in the folate cycle"
+      ],
+      "a": "Methionine synthase requires B12; its impairment limits folate recycling.",
+      "source": "pp. 116–164",
+      "coreExpansion": true
+    },
+    {
+      "id": "7-559",
+      "chapter": 7,
+      "topic": "Vitamin C",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which collagen modification depends on ascorbate?",
+      "options": [
+        "Hydroxylation of proline and lysine",
+        "Phosphorylation of glycine",
+        "Methylation of alanine",
+        "Deamination of leucine"
+      ],
+      "a": "Ascorbate maintains iron in the reduced state for collagen hydroxylases.",
+      "source": "pp. 116–164",
+      "coreExpansion": true
+    },
+    {
+      "id": "8-560",
+      "chapter": 8,
+      "topic": "Carbohydrate digestion",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which linkage is hydrolyzed by α-amylase?",
+      "options": [
+        "Internal α(1→4) bonds",
+        "β(1→4) bonds",
+        "α(1→6) branch bonds",
+        "Peptide bonds"
+      ],
+      "a": "Salivary and pancreatic amylases digest internal α(1→4) linkages.",
+      "source": "pp. 165–181",
+      "coreExpansion": true
+    },
+    {
+      "id": "8-561",
+      "chapter": 8,
+      "topic": "Carbohydrate absorption",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which transporter absorbs glucose with sodium at the intestinal brush border?",
+      "options": [
+        "SGLT1",
+        "GLUT4",
+        "GLUT2",
+        "Na⁺/K⁺-ATPase"
+      ],
+      "a": "SGLT1 couples glucose uptake to the sodium gradient.",
+      "source": "pp. 165–181",
+      "coreExpansion": true
+    },
+    {
+      "id": "8-562",
+      "chapter": 8,
+      "topic": "Carbohydrate digestion",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which enzyme deficiency causes lactose intolerance?",
+      "options": [
+        "Lactase",
+        "Sucrase",
+        "Maltase",
+        "Pancreatic lipase"
+      ],
+      "a": "Unabsorbed lactose is fermented by intestinal bacteria and retains water.",
+      "source": "pp. 165–181",
+      "coreExpansion": true
+    },
+    {
+      "id": "8-563",
+      "chapter": 8,
+      "topic": "Protein digestion",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which enzyme activates trypsinogen in the intestine?",
+      "options": [
+        "Enteropeptidase",
+        "Pepsin",
+        "Amylase",
+        "Carboxypeptidase"
+      ],
+      "a": "Enteropeptidase initiates activation; trypsin activates additional pancreatic zymogens.",
+      "source": "pp. 165–181",
+      "coreExpansion": true
+    },
+    {
+      "id": "8-564",
+      "chapter": 8,
+      "topic": "Lipid absorption",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which particles export re-esterified dietary long-chain triacylglycerol from enterocytes?",
+      "options": [
+        "Chylomicrons",
+        "LDL",
+        "HDL",
+        "VLDL"
+      ],
+      "a": "Enterocytes assemble chylomicrons for lymphatic transport.",
+      "source": "pp. 165–181",
+      "coreExpansion": true
+    },
+    {
+      "id": "9-565",
+      "chapter": 9,
+      "topic": "Plasma proteins",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which protein binds free hemoglobin in plasma?",
+      "options": [
+        "Haptoglobin",
+        "Transferrin",
+        "Ceruloplasmin",
+        "Fibrinogen"
+      ],
+      "a": "Haptoglobin binds hemoglobin released during intravascular hemolysis.",
+      "source": "pp. 182–195",
+      "coreExpansion": true
+    },
+    {
+      "id": "9-566",
+      "chapter": 9,
+      "topic": "Plasma proteins",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which plasma protease inhibitor is associated with emphysema when deficient?",
+      "options": [
+        "α1-antitrypsin",
+        "Albumin",
+        "Haptoglobin",
+        "Transthyretin"
+      ],
+      "a": "α1-antitrypsin limits neutrophil elastase activity.",
+      "source": "pp. 182–195",
+      "coreExpansion": true
+    },
+    {
+      "id": "9-567",
+      "chapter": 9,
+      "topic": "Acute phase proteins",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which plasma protein is a positive acute-phase reactant?",
+      "options": [
+        "C-reactive protein",
+        "Albumin",
+        "Transferrin",
+        "Transthyretin"
+      ],
+      "a": "CRP increases with inflammatory signaling; albumin is a negative acute-phase reactant.",
+      "source": "pp. 182–195",
+      "coreExpansion": true
+    },
+    {
+      "id": "9-568",
+      "chapter": 9,
+      "topic": "Coagulation",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which enzyme converts fibrinogen to fibrin?",
+      "options": [
+        "Thrombin",
+        "Plasmin",
+        "Trypsin",
+        "Factor XIIIa"
+      ],
+      "a": "Thrombin cleaves fibrinopeptides, allowing fibrin polymerization.",
+      "source": "pp. 182–195",
+      "coreExpansion": true
+    },
+    {
+      "id": "10-569",
+      "chapter": 10,
+      "topic": "Hemoglobin",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which adult hemoglobin is the predominant normal form?",
+      "options": [
+        "HbA (α₂β₂)",
+        "HbF (α₂γ₂)",
+        "HbA₂ (α₂δ₂)",
+        "HbH (β₄)"
+      ],
+      "a": "HbA is the principal adult hemoglobin.",
+      "source": "pp. 196–220",
+      "coreExpansion": true
+    },
+    {
+      "id": "10-570",
+      "chapter": 10,
+      "topic": "Hemoglobin",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What effect does increased H⁺ have on hemoglobin oxygen affinity?",
+      "options": [
+        "Decreases affinity",
+        "Increases affinity",
+        "No effect",
+        "Prevents all oxygen binding"
+      ],
+      "a": "The Bohr effect facilitates oxygen unloading in acidic tissues.",
+      "source": "pp. 196–220",
+      "coreExpansion": true
+    },
+    {
+      "id": "10-571",
+      "chapter": 10,
+      "topic": "Hemoglobin",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What is the effect of 2,3-BPG binding on adult hemoglobin?",
+      "options": [
+        "Stabilizes deoxyhemoglobin and lowers oxygen affinity",
+        "Stabilizes oxyhemoglobin and raises affinity",
+        "Oxidizes heme iron irreversibly",
+        "Replaces globin chains"
+      ],
+      "a": "2,3-BPG favors the T state and shifts the dissociation curve right.",
+      "source": "pp. 196–220",
+      "coreExpansion": true
+    },
+    {
+      "id": "10-572",
+      "chapter": 10,
+      "topic": "Hemoglobinopathies",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which substitution occurs in sickle hemoglobin?",
+      "options": [
+        "β6 glutamate to valine",
+        "β6 valine to glutamate",
+        "α6 glycine to alanine",
+        "β26 glutamate to lysine"
+      ],
+      "a": "HbS polymerizes more readily when deoxygenated.",
+      "source": "pp. 196–220",
+      "coreExpansion": true
+    },
+    {
+      "id": "10-573",
+      "chapter": 10,
+      "topic": "Hemoglobinopathies",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What is the primary molecular defect in thalassemia?",
+      "options": [
+        "Reduced synthesis of a globin chain",
+        "Increased heme oxidation only",
+        "Defective bilirubin conjugation",
+        "Loss of all erythrocyte enzymes"
+      ],
+      "a": "α- or β-globin production is decreased, causing chain imbalance.",
+      "source": "pp. 196–220",
+      "coreExpansion": true
+    },
+    {
+      "id": "10-574",
+      "chapter": 10,
+      "topic": "Heme degradation",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which enzyme converts heme to biliverdin?",
+      "options": [
+        "Heme oxygenase",
+        "Biliverdin reductase",
+        "Ferrochelatase",
+        "ALA synthase"
+      ],
+      "a": "Heme oxygenase opens the porphyrin ring and releases iron and carbon monoxide.",
+      "source": "pp. 196–220",
+      "coreExpansion": true
+    },
+    {
+      "id": "10-575",
+      "chapter": 10,
+      "topic": "Heme degradation",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which enzyme conjugates bilirubin in hepatocytes?",
+      "options": [
+        "UDP-glucuronosyltransferase",
+        "Heme oxygenase",
+        "Biliverdin reductase",
+        "Glutathione reductase"
+      ],
+      "a": "UGT1A1 generates water-soluble bilirubin glucuronides.",
+      "source": "pp. 196–220",
+      "coreExpansion": true
+    },
+    {
+      "id": "10-576",
+      "chapter": 10,
+      "topic": "Hemoglobin",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What is the oxidation state of iron in methemoglobin?",
+      "options": [
+        "Fe³⁺",
+        "Fe²⁺",
+        "Fe⁰",
+        "Fe⁴⁺"
+      ],
+      "a": "Ferric heme cannot bind oxygen normally.",
+      "source": "pp. 196–220",
+      "coreExpansion": true
+    },
+    {
+      "id": "11-577",
+      "chapter": 11,
+      "topic": "Bioenergetics",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What does a negative Gibbs free-energy change indicate under the specified conditions?",
+      "options": [
+        "Thermodynamic favorability",
+        "A necessarily rapid reaction",
+        "An obligatory enzyme inhibitor",
+        "An increase in activation energy"
+      ],
+      "a": "Negative ΔG indicates a spontaneous direction, not reaction rate.",
+      "source": "pp. 221–240",
+      "coreExpansion": true
+    },
+    {
+      "id": "11-578",
+      "chapter": 11,
+      "topic": "Bioenergetics",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which reaction illustrates substrate-level phosphorylation?",
+      "options": [
+        "Phosphoenolpyruvate to pyruvate",
+        "Electron transfer from complex I to Q",
+        "Oxygen reduction at complex IV",
+        "Proton flow through ATP synthase"
+      ],
+      "a": "Pyruvate kinase transfers phosphate directly to ADP.",
+      "source": "pp. 221–240",
+      "coreExpansion": true
+    },
+    {
+      "id": "11-579",
+      "chapter": 11,
+      "topic": "Oxidative phosphorylation",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which ATP synthase component forms the proton-conducting membrane sector?",
+      "options": [
+        "F₀",
+        "F₁",
+        "Complex II",
+        "Cytochrome c"
+      ],
+      "a": "F₀ conducts protons; F₁ catalyzes ATP synthesis.",
+      "source": "pp. 221–240",
+      "coreExpansion": true
+    },
+    {
+      "id": "12-580",
+      "chapter": 12,
+      "topic": "Metabolism",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which term describes energy-yielding breakdown of complex molecules?",
+      "options": [
+        "Catabolism",
+        "Anabolism",
+        "Replication",
+        "Translation"
+      ],
+      "a": "Catabolic pathways degrade substrates and capture energy.",
+      "source": "pp. 241–243",
+      "coreExpansion": true
+    },
+    {
+      "id": "12-581",
+      "chapter": 12,
+      "topic": "Metabolism",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Why can isotope tracers clarify metabolic pathways?",
+      "options": [
+        "They follow atoms through precursor-product relationships",
+        "They always block all enzymes",
+        "They remove the need for enzymes",
+        "They alter every chemical bond"
+      ],
+      "a": "Labelled atoms can be tracked into products.",
+      "source": "pp. 241–243",
+      "coreExpansion": true
+    },
+    {
+      "id": "13-582",
+      "chapter": 13,
+      "topic": "Fructose metabolism",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which enzyme deficiency causes hereditary fructose intolerance?",
+      "options": [
+        "Aldolase B",
+        "Fructokinase",
+        "Hexokinase",
+        "Glucose-6-phosphatase"
+      ],
+      "a": "Fructose-1-phosphate accumulation traps phosphate and impairs glucose production.",
+      "source": "pp. 244–284",
+      "coreExpansion": true
+    },
+    {
+      "id": "13-583",
+      "chapter": 13,
+      "topic": "Fructose metabolism",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which enzyme deficiency causes essential fructosuria?",
+      "options": [
+        "Fructokinase",
+        "Aldolase B",
+        "Galactokinase",
+        "Lactase"
+      ],
+      "a": "Reduced phosphorylation of fructose leads to urinary fructose.",
+      "source": "pp. 244–284",
+      "coreExpansion": true
+    },
+    {
+      "id": "13-584",
+      "chapter": 13,
+      "topic": "Galactose metabolism",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which enzyme is deficient in classic galactosemia?",
+      "options": [
+        "Galactose-1-phosphate uridylyltransferase",
+        "Galactokinase",
+        "UDP-galactose 4-epimerase",
+        "Fructokinase"
+      ],
+      "a": "GALT deficiency impairs conversion of galactose-1-phosphate.",
+      "source": "pp. 244–284",
+      "coreExpansion": true
+    },
+    {
+      "id": "13-585",
+      "chapter": 13,
+      "topic": "Uronic acid pathway",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which activated sugar donates glucuronic acid in conjugation reactions?",
+      "options": [
+        "UDP-glucuronic acid",
+        "UDP-glucose only",
+        "GDP-mannose",
+        "CMP-sialic acid"
+      ],
+      "a": "UDP-glucuronate is used for glucuronidation and glycosaminoglycan synthesis.",
+      "source": "pp. 244–284",
+      "coreExpansion": true
+    },
+    {
+      "id": "13-586",
+      "chapter": 13,
+      "topic": "Glycolysis",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which erythrocyte shunt forms 2,3-BPG?",
+      "options": [
+        "Rapoport–Luebering shunt",
+        "Pentose phosphate pathway",
+        "Cori cycle",
+        "Uronic acid pathway"
+      ],
+      "a": "The shunt bypasses phosphoglycerate kinase and regulates hemoglobin affinity.",
+      "source": "pp. 244–284",
+      "coreExpansion": true
+    },
+    {
+      "id": "14-587",
+      "chapter": 14,
+      "topic": "Phospholipid metabolism",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which activated choline derivative is used in the Kennedy pathway?",
+      "options": [
+        "CDP-choline",
+        "UDP-choline",
+        "GDP-choline",
+        "AMP-choline"
+      ],
+      "a": "CDP-choline reacts with diacylglycerol to form phosphatidylcholine.",
+      "source": "pp. 285–329",
+      "coreExpansion": true
+    },
+    {
+      "id": "14-588",
+      "chapter": 14,
+      "topic": "Phospholipid metabolism",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which enzyme releases arachidonic acid from membrane phospholipids?",
+      "options": [
+        "Phospholipase A₂",
+        "Phospholipase D",
+        "Lipoprotein lipase",
+        "LCAT"
+      ],
+      "a": "PLA₂ cleaves the sn-2 acyl chain.",
+      "source": "pp. 285–329",
+      "coreExpansion": true
+    },
+    {
+      "id": "14-589",
+      "chapter": 14,
+      "topic": "Fatty liver",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which nutrient supplies methyl groups indirectly for phosphatidylcholine synthesis and is lipotropic?",
+      "options": [
+        "Choline",
+        "Glucose",
+        "Sodium chloride",
+        "Ascorbate"
+      ],
+      "a": "Choline supports phosphatidylcholine synthesis and hepatic lipoprotein secretion.",
+      "source": "pp. 285–329",
+      "coreExpansion": true
+    },
+    {
+      "id": "14-590",
+      "chapter": 14,
+      "topic": "Lipoproteins",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which receptor ligand on LDL mediates receptor recognition?",
+      "options": [
+        "ApoB-100",
+        "ApoA-I",
+        "ApoC-II",
+        "ApoB-48"
+      ],
+      "a": "LDL receptor recognizes ApoB-100 and ApoE on appropriate particles.",
+      "source": "pp. 285–329",
+      "coreExpansion": true
+    },
+    {
+      "id": "14-591",
+      "chapter": 14,
+      "topic": "Adipose tissue",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which mitochondrial protein enables thermogenesis in brown fat?",
+      "options": [
+        "UCP1",
+        "GLUT4",
+        "CPT II",
+        "HMG-CoA reductase"
+      ],
+      "a": "UCP1 dissipates proton motive force as heat.",
+      "source": "pp. 285–329",
+      "coreExpansion": true
+    },
+    {
+      "id": "15-592",
+      "chapter": 15,
+      "topic": "Glycine metabolism",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which two substrates initiate heme synthesis?",
+      "options": [
+        "Glycine and succinyl-CoA",
+        "Glycine and malonyl-CoA",
+        "Alanine and acetyl-CoA",
+        "Serine and citrate"
+      ],
+      "a": "ALA synthase condenses glycine with succinyl-CoA.",
+      "source": "pp. 330–379",
+      "coreExpansion": true
+    },
+    {
+      "id": "15-593",
+      "chapter": 15,
+      "topic": "Tryptophan metabolism",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which neurotransmitter is synthesized from tryptophan?",
+      "options": [
+        "Serotonin",
+        "Dopamine",
+        "Histamine",
+        "GABA"
+      ],
+      "a": "Tryptophan hydroxylation and decarboxylation produce serotonin.",
+      "source": "pp. 330–379",
+      "coreExpansion": true
+    },
+    {
+      "id": "15-594",
+      "chapter": 15,
+      "topic": "Methionine metabolism",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What is the major activated methyl-group donor?",
+      "options": [
+        "S-adenosylmethionine",
+        "S-adenosylhomocysteine",
+        "Methylmalonyl-CoA",
+        "UDP-glucose"
+      ],
+      "a": "SAM donates methyl groups in transmethylation reactions.",
+      "source": "pp. 330–379",
+      "coreExpansion": true
+    },
+    {
+      "id": "15-595",
+      "chapter": 15,
+      "topic": "Methionine metabolism",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which enzyme joins homocysteine and serine in transsulfuration?",
+      "options": [
+        "Cystathionine β-synthase",
+        "Methionine synthase",
+        "Cystathionine γ-lyase",
+        "Glutamate dehydrogenase"
+      ],
+      "a": "CBS requires PLP and forms cystathionine.",
+      "source": "pp. 330–379",
+      "coreExpansion": true
+    },
+    {
+      "id": "15-596",
+      "chapter": 15,
+      "topic": "Branched-chain amino acids",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which enzyme complex is defective in maple syrup urine disease?",
+      "options": [
+        "Branched-chain α-ketoacid dehydrogenase",
+        "Pyruvate dehydrogenase",
+        "α-Ketoglutarate dehydrogenase",
+        "Propionyl-CoA carboxylase"
+      ],
+      "a": "Defective oxidative decarboxylation of branched-chain keto acids causes their accumulation.",
+      "source": "pp. 330–379",
+      "coreExpansion": true
+    },
+    {
+      "id": "15-597",
+      "chapter": 15,
+      "topic": "Specialized products",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which amino acid is decarboxylated to histamine?",
+      "options": [
+        "Histidine",
+        "Tyrosine",
+        "Tryptophan",
+        "Glutamate"
+      ],
+      "a": "Histidine decarboxylase uses PLP.",
+      "source": "pp. 330–379",
+      "coreExpansion": true
+    },
+    {
+      "id": "15-598",
+      "chapter": 15,
+      "topic": "Specialized products",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which amino acid is decarboxylated to GABA?",
+      "options": [
+        "Glutamate",
+        "Aspartate",
+        "Glycine",
+        "Glutamine"
+      ],
+      "a": "Glutamate decarboxylase is PLP-dependent.",
+      "source": "pp. 330–379",
+      "coreExpansion": true
+    },
+    {
+      "id": "15-599",
+      "chapter": 15,
+      "topic": "Ammonia metabolism",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which enzyme incorporates ammonia into glutamine?",
+      "options": [
+        "Glutamine synthetase",
+        "Glutaminase",
+        "Glutamate decarboxylase",
+        "Arginase"
+      ],
+      "a": "Glutamine synthetase consumes ATP to form glutamine from glutamate and ammonia.",
+      "source": "pp. 330–379",
+      "coreExpansion": true
+    },
+    {
+      "id": "16-600",
+      "chapter": 16,
+      "topic": "Integration",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What does skeletal muscle release to liver in the glucose-alanine cycle?",
+      "options": [
+        "Alanine",
+        "Ketone bodies only",
+        "Glycogen",
+        "Cholesterol"
+      ],
+      "a": "Alanine transfers carbon and amino nitrogen to liver.",
+      "source": "pp. 380–386",
+      "coreExpansion": true
+    },
+    {
+      "id": "16-601",
+      "chapter": 16,
+      "topic": "Integration",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which fuel becomes increasingly important for brain during prolonged fasting?",
+      "options": [
+        "Ketone bodies",
+        "Long-chain fatty acids directly",
+        "Glycogen from blood",
+        "Triacylglycerol particles"
+      ],
+      "a": "The brain can oxidize ketone bodies, reducing glucose demand.",
+      "source": "pp. 380–386",
+      "coreExpansion": true
+    },
+    {
+      "id": "17-602",
+      "chapter": 17,
+      "topic": "Purine metabolism",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which enzyme converts AMP to IMP?",
+      "options": [
+        "AMP deaminase",
+        "Adenylate kinase",
+        "HGPRT",
+        "Xanthine oxidase"
+      ],
+      "a": "AMP deaminase removes the amino group to produce IMP.",
+      "source": "pp. 387–402",
+      "coreExpansion": true
+    },
+    {
+      "id": "17-603",
+      "chapter": 17,
+      "topic": "Pyrimidine metabolism",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which enzyme reduces ribonucleotides to deoxyribonucleotides?",
+      "options": [
+        "Ribonucleotide reductase",
+        "Thymidylate synthase",
+        "DNA ligase",
+        "Uridine phosphorylase"
+      ],
+      "a": "Ribonucleotide reductase supplies deoxyribonucleotide precursors.",
+      "source": "pp. 387–402",
+      "coreExpansion": true
+    },
+    {
+      "id": "18-604",
+      "chapter": 18,
+      "topic": "Calcium",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which hormone increases renal calcium reabsorption and stimulates calcitriol synthesis?",
+      "options": [
+        "Parathyroid hormone",
+        "Calcitonin",
+        "Insulin",
+        "Aldosterone"
+      ],
+      "a": "PTH raises circulating calcium through renal, skeletal and vitamin D-mediated effects.",
+      "source": "pp. 403–426",
+      "coreExpansion": true
+    },
+    {
+      "id": "18-605",
+      "chapter": 18,
+      "topic": "Iron",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which protein exports iron from enterocytes and macrophages?",
+      "options": [
+        "Ferroportin",
+        "Ferritin",
+        "Transferrin",
+        "Haptoglobin"
+      ],
+      "a": "Hepcidin regulates ferroportin and iron release into plasma.",
+      "source": "pp. 403–426",
+      "coreExpansion": true
+    },
+    {
+      "id": "18-606",
+      "chapter": 18,
+      "topic": "Copper",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which disorder is associated with impaired biliary copper excretion?",
+      "options": [
+        "Wilson disease",
+        "Hemochromatosis",
+        "McArdle disease",
+        "Gaucher disease"
+      ],
+      "a": "Wilson disease is caused by ATP7B dysfunction and copper accumulation.",
+      "source": "pp. 403–426",
+      "coreExpansion": true
+    },
+    {
+      "id": "18-607",
+      "chapter": 18,
+      "topic": "Trace elements",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which trace element is part of glutathione peroxidase's catalytic selenocysteine?",
+      "options": [
+        "Selenium",
+        "Zinc",
+        "Manganese",
+        "Copper"
+      ],
+      "a": "Selenoproteins participate in peroxide reduction.",
+      "source": "pp. 403–426",
+      "coreExpansion": true
+    },
+    {
+      "id": "18-608",
+      "chapter": 18,
+      "topic": "Trace elements",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which metal is required by carbonic anhydrase?",
+      "options": [
+        "Zinc",
+        "Iron",
+        "Copper",
+        "Selenium"
+      ],
+      "a": "Carbonic anhydrase contains catalytic zinc.",
+      "source": "pp. 403–426",
+      "coreExpansion": true
+    },
+    {
+      "id": "18-609",
+      "chapter": 18,
+      "topic": "Trace elements",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which mineral is needed for thyroid hormone synthesis?",
+      "options": [
+        "Iodine",
+        "Fluoride",
+        "Manganese",
+        "Selenium alone"
+      ],
+      "a": "Iodine is incorporated into tyrosyl residues of thyroglobulin.",
+      "source": "pp. 403–426",
+      "coreExpansion": true
+    },
+    {
+      "id": "19-610",
+      "chapter": 19,
+      "topic": "Hormone signaling",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which enzyme cleaves PIP₂ into IP₃ and DAG?",
+      "options": [
+        "Phospholipase C",
+        "Phospholipase A₂",
+        "Adenylyl cyclase",
+        "Guanylyl cyclase"
+      ],
+      "a": "IP₃ mobilizes intracellular calcium; DAG activates protein kinase C.",
+      "source": "pp. 427–452",
+      "coreExpansion": true
+    },
+    {
+      "id": "19-611",
+      "chapter": 19,
+      "topic": "Pituitary",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which anterior pituitary hormone stimulates adrenal cortisol synthesis?",
+      "options": [
+        "ACTH",
+        "TSH",
+        "FSH",
+        "Prolactin"
+      ],
+      "a": "ACTH acts on adrenal cortex through cAMP signaling.",
+      "source": "pp. 427–452",
+      "coreExpansion": true
+    },
+    {
+      "id": "19-612",
+      "chapter": 19,
+      "topic": "Thyroid",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which enzyme catalyzes iodination and coupling during thyroid hormone synthesis?",
+      "options": [
+        "Thyroid peroxidase",
+        "5′-deiodinase",
+        "Tyrosine hydroxylase",
+        "Thyroglobulin protease"
+      ],
+      "a": "TPO catalyzes iodide oxidation, organification and coupling.",
+      "source": "pp. 427–452",
+      "coreExpansion": true
+    },
+    {
+      "id": "19-613",
+      "chapter": 19,
+      "topic": "Adrenal cortex",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which adrenal zone produces aldosterone?",
+      "options": [
+        "Zona glomerulosa",
+        "Zona fasciculata",
+        "Zona reticularis",
+        "Adrenal medulla"
+      ],
+      "a": "Aldosterone regulates renal sodium retention and potassium excretion.",
+      "source": "pp. 427–452",
+      "coreExpansion": true
+    },
+    {
+      "id": "19-614",
+      "chapter": 19,
+      "topic": "Adrenal cortex",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which steroid hormone promotes gluconeogenesis in stress?",
+      "options": [
+        "Cortisol",
+        "Aldosterone",
+        "Estradiol",
+        "Progesterone"
+      ],
+      "a": "Glucocorticoids regulate glucose, protein and lipid metabolism.",
+      "source": "pp. 427–452",
+      "coreExpansion": true
+    },
+    {
+      "id": "19-615",
+      "chapter": 19,
+      "topic": "Steroid hormones",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Where are classical steroid hormone receptors located?",
+      "options": [
+        "Inside target cells",
+        "Only on the cell exterior",
+        "Only in lysosomal lumen",
+        "Only in mitochondrial matrix"
+      ],
+      "a": "Steroid receptors act as ligand-regulated transcription factors.",
+      "source": "pp. 427–452",
+      "coreExpansion": true
+    },
+    {
+      "id": "19-616",
+      "chapter": 19,
+      "topic": "Posterior pituitary",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which hormone increases collecting duct water permeability?",
+      "options": [
+        "Vasopressin",
+        "Oxytocin",
+        "TSH",
+        "ACTH"
+      ],
+      "a": "V2 receptor signaling promotes aquaporin-2 insertion.",
+      "source": "pp. 427–452",
+      "coreExpansion": true
+    },
+    {
+      "id": "20-617",
+      "chapter": 20,
+      "topic": "Liver function",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which test assesses hepatic synthetic function through the extrinsic coagulation pathway?",
+      "options": [
+        "Prothrombin time",
+        "ALT alone",
+        "GGT alone",
+        "Serum amylase"
+      ],
+      "a": "PT may reflect synthesis of clotting factors; vitamin K status and anticoagulants also affect it.",
+      "source": "pp. 453–467",
+      "coreExpansion": true
+    },
+    {
+      "id": "20-618",
+      "chapter": 20,
+      "topic": "Renal function",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which substance is classically used as a reference filtration marker?",
+      "options": [
+        "Inulin",
+        "Albumin",
+        "Glucose",
+        "Bilirubin"
+      ],
+      "a": "Inulin is filtered without appreciable tubular reabsorption or secretion.",
+      "source": "pp. 453–467",
+      "coreExpansion": true
+    },
+    {
+      "id": "20-619",
+      "chapter": 20,
+      "topic": "Renal function",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which quantities are required to calculate creatinine clearance?",
+      "options": [
+        "Urine creatinine, urine flow and plasma creatinine",
+        "Plasma creatinine alone",
+        "Urine sodium and glucose",
+        "Serum albumin and bilirubin"
+      ],
+      "a": "Clearance = urine concentration × urine flow / plasma concentration.",
+      "source": "pp. 453–467",
+      "coreExpansion": true
+    },
+    {
+      "id": "20-620",
+      "chapter": 20,
+      "topic": "Gastric function",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which gastric cells secrete hydrochloric acid?",
+      "options": [
+        "Parietal cells",
+        "Chief cells",
+        "G cells",
+        "Goblet cells"
+      ],
+      "a": "Parietal cells secrete acid through H⁺/K⁺-ATPase and also produce intrinsic factor.",
+      "source": "pp. 453–467",
+      "coreExpansion": true
+    },
+    {
+      "id": "21-621",
+      "chapter": 21,
+      "topic": "Electrolytes",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which cation predominates in extracellular fluid?",
+      "options": [
+        "Sodium",
+        "Potassium",
+        "Magnesium",
+        "Calcium"
+      ],
+      "a": "Sodium is the main extracellular cation; potassium predominates intracellularly.",
+      "source": "pp. 468–486",
+      "coreExpansion": true
+    },
+    {
+      "id": "21-622",
+      "chapter": 21,
+      "topic": "Water balance",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which hormone promotes water conservation in response to increased plasma osmolality?",
+      "options": [
+        "ADH",
+        "Insulin",
+        "Calcitonin",
+        "Glucagon"
+      ],
+      "a": "Vasopressin increases renal collecting-duct water permeability.",
+      "source": "pp. 468–486",
+      "coreExpansion": true
+    },
+    {
+      "id": "21-623",
+      "chapter": 21,
+      "topic": "Acid-base",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What is the primary disturbance in respiratory acidosis?",
+      "options": [
+        "Increased PaCO₂",
+        "Decreased PaCO₂",
+        "Increased bicarbonate as primary change",
+        "Decreased lactate"
+      ],
+      "a": "Hypoventilation can retain CO₂, increasing carbonic acid.",
+      "source": "pp. 468–486",
+      "coreExpansion": true
+    },
+    {
+      "id": "21-624",
+      "chapter": 21,
+      "topic": "Acid-base",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What is the major renal adaptive mechanism for sustained acid excretion?",
+      "options": [
+        "Increased ammonium excretion",
+        "Increased bicarbonate excretion",
+        "Reduced hydrogen ion secretion",
+        "Complete cessation of filtration"
+      ],
+      "a": "Renal ammoniagenesis allows acid excretion and generation of new bicarbonate.",
+      "source": "pp. 468–486",
+      "coreExpansion": true
+    },
+    {
+      "id": "22-625",
+      "chapter": 22,
+      "topic": "Collagen",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which collagen modification is impaired in scurvy?",
+      "options": [
+        "Proline and lysine hydroxylation",
+        "Glycine phosphorylation",
+        "Tyrosine iodination",
+        "Methionine methylation"
+      ],
+      "a": "Vitamin C is required for efficient collagen hydroxylase activity.",
+      "source": "pp. 487–501",
+      "coreExpansion": true
+    },
+    {
+      "id": "22-626",
+      "chapter": 22,
+      "topic": "Muscle",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which protein hydrolyzes ATP to drive actin-based contraction?",
+      "options": [
+        "Myosin",
+        "Troponin C",
+        "Tropomyosin",
+        "Collagen"
+      ],
+      "a": "Myosin motors convert ATP hydrolysis into force.",
+      "source": "pp. 487–501",
+      "coreExpansion": true
+    },
+    {
+      "id": "22-627",
+      "chapter": 22,
+      "topic": "Protein misfolding",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What is a characteristic structural feature of amyloid fibrils?",
+      "options": [
+        "Cross-β sheet organization",
+        "Pure random coil",
+        "Lipid bilayer only",
+        "Double-stranded DNA"
+      ],
+      "a": "Amyloid fibrils contain ordered cross-β structures.",
+      "source": "pp. 487–501",
+      "coreExpansion": true
+    },
+    {
+      "id": "22-628",
+      "chapter": 22,
+      "topic": "Body fluids",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which CSF change commonly accompanies bacterial meningitis?",
+      "options": [
+        "Reduced glucose with increased protein",
+        "Increased glucose with reduced protein",
+        "Absent protein in every case",
+        "Identical glucose to plasma in all cases"
+      ],
+      "a": "CSF glucose may decrease and protein rise in bacterial infection; findings require clinical interpretation.",
+      "source": "pp. 487–501",
+      "coreExpansion": true
+    },
+    {
+      "id": "23-629",
+      "chapter": 23,
+      "topic": "Nutrition",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What does positive nitrogen balance mean?",
+      "options": [
+        "Nitrogen intake exceeds losses",
+        "Nitrogen losses exceed intake",
+        "Zero protein intake",
+        "No nitrogen excretion"
+      ],
+      "a": "Positive balance occurs during net protein accretion.",
+      "source": "pp. 502–522",
+      "coreExpansion": true
+    },
+    {
+      "id": "23-630",
+      "chapter": 23,
+      "topic": "Nutrition",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What does biological value of dietary protein measure?",
+      "options": [
+        "Fraction of absorbed nitrogen retained",
+        "Total calorie content",
+        "Fraction of carbohydrate absorbed",
+        "Protein solubility only"
+      ],
+      "a": "Biological value assesses retention of absorbed protein nitrogen.",
+      "source": "pp. 502–522",
+      "coreExpansion": true
+    },
+    {
+      "id": "23-631",
+      "chapter": 23,
+      "topic": "Nutrition",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which feature is particularly characteristic of kwashiorkor?",
+      "options": [
+        "Edema",
+        "Isolated vitamin C deficiency",
+        "Polycythemia",
+        "Hyperthyroidism"
+      ],
+      "a": "Edematous malnutrition can occur with severe nutritional deficiency.",
+      "source": "pp. 502–522",
+      "coreExpansion": true
+    },
+    {
+      "id": "23-632",
+      "chapter": 23,
+      "topic": "Nutrition",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What is basal metabolic rate measured under?",
+      "options": [
+        "Resting, postabsorptive conditions",
+        "Immediately after vigorous exercise",
+        "Immediately after a large meal",
+        "During maximal cold stress"
+      ],
+      "a": "BMR estimates energy expenditure under standardized resting conditions.",
+      "source": "pp. 502–522",
+      "coreExpansion": true
+    },
+    {
+      "id": "24-633",
+      "chapter": 24,
+      "topic": "DNA replication",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "In which direction does DNA polymerase synthesize DNA?",
+      "options": [
+        "5′ to 3′",
+        "3′ to 5′",
+        "Both directions on the same chain",
+        "Only from the center outward"
+      ],
+      "a": "Polymerase adds nucleotides to an available 3′ hydroxyl.",
+      "source": "pp. 523–541",
+      "coreExpansion": true
+    },
+    {
+      "id": "24-634",
+      "chapter": 24,
+      "topic": "DNA replication",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which enzyme makes the RNA primer?",
+      "options": [
+        "Primase",
+        "DNA ligase",
+        "Helicase",
+        "Topoisomerase"
+      ],
+      "a": "Primase supplies a free 3′ hydroxyl for DNA polymerase.",
+      "source": "pp. 523–541",
+      "coreExpansion": true
+    },
+    {
+      "id": "24-635",
+      "chapter": 24,
+      "topic": "DNA replication",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which enzyme relieves torsional stress ahead of replication forks?",
+      "options": [
+        "Topoisomerase",
+        "Primase",
+        "Telomerase",
+        "DNA ligase"
+      ],
+      "a": "Topoisomerases transiently cleave and reseal DNA.",
+      "source": "pp. 523–541",
+      "coreExpansion": true
+    },
+    {
+      "id": "24-636",
+      "chapter": 24,
+      "topic": "DNA replication",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What is the role of telomerase?",
+      "options": [
+        "Extends chromosome ends using an RNA template",
+        "Removes all introns",
+        "Joins Okazaki fragments",
+        "Repairs every base mismatch"
+      ],
+      "a": "Telomerase is a specialized reverse transcriptase.",
+      "source": "pp. 523–541",
+      "coreExpansion": true
+    },
+    {
+      "id": "24-637",
+      "chapter": 24,
+      "topic": "DNA repair",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which repair mechanism removes small damaged bases via DNA glycosylases?",
+      "options": [
+        "Base excision repair",
+        "Nucleotide excision repair",
+        "Mismatch repair",
+        "Homologous recombination only"
+      ],
+      "a": "DNA glycosylases initiate BER by removing damaged bases.",
+      "source": "pp. 523–541",
+      "coreExpansion": true
+    },
+    {
+      "id": "24-638",
+      "chapter": 24,
+      "topic": "Mutations",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which mutation changes a codon to a stop codon?",
+      "options": [
+        "Nonsense",
+        "Missense",
+        "Silent",
+        "In-frame deletion"
+      ],
+      "a": "Premature stop codons can truncate translation.",
+      "source": "pp. 523–541",
+      "coreExpansion": true
+    },
+    {
+      "id": "25-639",
+      "chapter": 25,
+      "topic": "Transcription",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which eukaryotic RNA polymerase synthesizes pre-mRNA?",
+      "options": [
+        "RNA polymerase II",
+        "RNA polymerase I",
+        "RNA polymerase III",
+        "DNA polymerase α"
+      ],
+      "a": "Pol II transcribes protein-coding genes.",
+      "source": "pp. 542–565",
+      "coreExpansion": true
+    },
+    {
+      "id": "25-640",
+      "chapter": 25,
+      "topic": "RNA processing",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What is removed during pre-mRNA splicing?",
+      "options": [
+        "Introns",
+        "All exons",
+        "5′ cap",
+        "Poly(A) tail"
+      ],
+      "a": "Splicing removes introns and joins exons.",
+      "source": "pp. 542–565",
+      "coreExpansion": true
+    },
+    {
+      "id": "25-641",
+      "chapter": 25,
+      "topic": "Translation",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which enzyme attaches amino acids to their corresponding tRNAs?",
+      "options": [
+        "Aminoacyl-tRNA synthetase",
+        "Peptidyltransferase",
+        "RNA polymerase",
+        "DNA ligase"
+      ],
+      "a": "The synthetase uses ATP to charge tRNA.",
+      "source": "pp. 542–565",
+      "coreExpansion": true
+    },
+    {
+      "id": "25-642",
+      "chapter": 25,
+      "topic": "Translation",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which ribosomal activity forms peptide bonds?",
+      "options": [
+        "Peptidyltransferase",
+        "DNA helicase",
+        "Aminoacyl-tRNA synthetase",
+        "RNA splicing"
+      ],
+      "a": "Ribosomal RNA catalyzes peptide bond formation.",
+      "source": "pp. 542–565",
+      "coreExpansion": true
+    },
+    {
+      "id": "25-643",
+      "chapter": 25,
+      "topic": "Genetic code",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What does degeneracy of the genetic code mean?",
+      "options": [
+        "Several codons may encode the same amino acid",
+        "Each codon encodes several amino acids simultaneously",
+        "Codons lack defined sequence",
+        "The code changes randomly each translation"
+      ],
+      "a": "Most amino acids are specified by multiple synonymous codons.",
+      "source": "pp. 542–565",
+      "coreExpansion": true
+    },
+    {
+      "id": "25-644",
+      "chapter": 25,
+      "topic": "Protein processing",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which protein family helps newly synthesized proteins fold?",
+      "options": [
+        "Chaperones",
+        "Histones",
+        "Ligases",
+        "Integrins"
+      ],
+      "a": "Molecular chaperones assist folding and prevent aggregation.",
+      "source": "pp. 542–565",
+      "coreExpansion": true
+    },
+    {
+      "id": "26-645",
+      "chapter": 26,
+      "topic": "Gene regulation",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What molecule binds the lac repressor to induce the lac operon?",
+      "options": [
+        "Allolactose",
+        "Glucose",
+        "Galactose alone",
+        "cAMP"
+      ],
+      "a": "Allolactose reduces repressor binding to the operator.",
+      "source": "pp. 566–577",
+      "coreExpansion": true
+    },
+    {
+      "id": "26-646",
+      "chapter": 26,
+      "topic": "Gene regulation",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "When is CAP-cAMP activation of the lac operon favored?",
+      "options": [
+        "Low glucose",
+        "High glucose",
+        "Absence of ATP in all cells",
+        "High intracellular lactose regardless of glucose"
+      ],
+      "a": "Low glucose favors cAMP-mediated CAP binding.",
+      "source": "pp. 566–577",
+      "coreExpansion": true
+    },
+    {
+      "id": "26-647",
+      "chapter": 26,
+      "topic": "Gene regulation",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What is a common effect of promoter CpG methylation?",
+      "options": [
+        "Reduced transcription",
+        "Increased translation in every case",
+        "Direct amino acid substitution",
+        "Cleavage of every DNA strand"
+      ],
+      "a": "Promoter methylation can recruit repression machinery.",
+      "source": "pp. 566–577",
+      "coreExpansion": true
+    },
+    {
+      "id": "27-648",
+      "chapter": 27,
+      "topic": "Recombinant DNA",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which enzyme joins inserted DNA to a vector?",
+      "options": [
+        "DNA ligase",
+        "RNA polymerase",
+        "Reverse transcriptase",
+        "Amylase"
+      ],
+      "a": "Ligase forms phosphodiester bonds between compatible DNA ends.",
+      "source": "pp. 578–618",
+      "coreExpansion": true
+    },
+    {
+      "id": "27-649",
+      "chapter": 27,
+      "topic": "PCR",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What is the order of one conventional PCR cycle?",
+      "options": [
+        "Denaturation, annealing, extension",
+        "Annealing, extension, denaturation always first",
+        "Extension, denaturation, ligation",
+        "Ligation, annealing, transcription"
+      ],
+      "a": "Thermal cycling separates strands, binds primers and extends them.",
+      "source": "pp. 578–618",
+      "coreExpansion": true
+    },
+    {
+      "id": "27-650",
+      "chapter": 27,
+      "topic": "Blotting",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which technique detects a specific DNA sequence?",
+      "options": [
+        "Southern blot",
+        "Northern blot",
+        "Western blot",
+        "ELISA"
+      ],
+      "a": "Southern blot hybridizes a DNA probe to separated DNA fragments.",
+      "source": "pp. 578–618",
+      "coreExpansion": true
+    },
+    {
+      "id": "27-651",
+      "chapter": 27,
+      "topic": "Blotting",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which technique detects a specific RNA?",
+      "options": [
+        "Northern blot",
+        "Southern blot",
+        "Western blot",
+        "Biuret assay"
+      ],
+      "a": "Northern blot uses hybridization to RNA.",
+      "source": "pp. 578–618",
+      "coreExpansion": true
+    },
+    {
+      "id": "27-652",
+      "chapter": 27,
+      "topic": "Blotting",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which technique detects a specific protein using antibodies?",
+      "options": [
+        "Western blot",
+        "Southern blot",
+        "Northern blot",
+        "PCR"
+      ],
+      "a": "Western blot combines protein separation, transfer and immunodetection.",
+      "source": "pp. 578–618",
+      "coreExpansion": true
+    },
+    {
+      "id": "28-653",
+      "chapter": 28,
+      "topic": "Genome",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What is a major use of pharmacogenomics?",
+      "options": [
+        "Study genetic effects on drug response",
+        "Measure all proteins by centrifugation",
+        "Replace all clinical evaluation",
+        "Predict drug response from blood group alone"
+      ],
+      "a": "Genetic variation may influence drug metabolism and response.",
+      "source": "pp. 619–624",
+      "coreExpansion": true
+    },
+    {
+      "id": "29-654",
+      "chapter": 29,
+      "topic": "Gene therapy",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What distinguishes ex vivo gene therapy?",
+      "options": [
+        "Cells are modified outside the body and then returned",
+        "All genes are modified directly in the body",
+        "Only germ cells are edited",
+        "No genetic material is introduced"
+      ],
+      "a": "Ex vivo approaches modify harvested cells before administration.",
+      "source": "pp. 625–633",
+      "coreExpansion": true
+    },
+    {
+      "id": "30-655",
+      "chapter": 30,
+      "topic": "Bioinformatics",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which database type organizes information on metabolic pathways?",
+      "options": [
+        "Pathway database such as KEGG",
+        "Only a blood chemistry analyzer",
+        "A protein gel image alone",
+        "A urine dipstick"
+      ],
+      "a": "Pathway databases connect genes, proteins and biochemical reactions.",
+      "source": "pp. 634–637",
+      "coreExpansion": true
+    },
+    {
+      "id": "31-656",
+      "chapter": 31,
+      "topic": "Xenobiotics",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which cofactor donates sulfate in sulfation reactions?",
+      "options": [
+        "PAPS",
+        "SAM",
+        "UDP-glucose",
+        "NADH"
+      ],
+      "a": "3′-phosphoadenosine-5′-phosphosulfate is an activated sulfate donor.",
+      "source": "pp. 638–643",
+      "coreExpansion": true
+    },
+    {
+      "id": "32-657",
+      "chapter": 32,
+      "topic": "Eicosanoids",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which arachidonic acid product promotes platelet aggregation?",
+      "options": [
+        "Thromboxane A₂",
+        "Prostacyclin",
+        "Leukotriene B₄",
+        "Lipoxin A₄"
+      ],
+      "a": "TXA₂ promotes platelet activation and vasoconstriction.",
+      "source": "pp. 644–649",
+      "coreExpansion": true
+    },
+    {
+      "id": "32-658",
+      "chapter": 32,
+      "topic": "Eicosanoids",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which eicosanoid inhibits platelet aggregation and promotes vasodilation?",
+      "options": [
+        "Prostacyclin",
+        "Thromboxane A₂",
+        "Leukotriene C₄",
+        "Leukotriene D₄"
+      ],
+      "a": "PGI₂ opposes platelet aggregation.",
+      "source": "pp. 644–649",
+      "coreExpansion": true
+    },
+    {
+      "id": "33-659",
+      "chapter": 33,
+      "topic": "Membranes",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which process transports solute down its gradient via a membrane protein without ATP expenditure?",
+      "options": [
+        "Facilitated diffusion",
+        "Primary active transport",
+        "Endocytosis",
+        "Secondary active transport against gradient"
+      ],
+      "a": "Facilitated diffusion is passive carrier- or channel-mediated transport.",
+      "source": "pp. 650–654",
+      "coreExpansion": true
+    },
+    {
+      "id": "33-660",
+      "chapter": 33,
+      "topic": "Membranes",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What is the sodium-potassium pump stoichiometry per ATP?",
+      "options": [
+        "3 Na⁺ out, 2 K⁺ in",
+        "2 Na⁺ out, 3 K⁺ in",
+        "3 Na⁺ in, 2 K⁺ out",
+        "1 Na⁺ out, 1 K⁺ in"
+      ],
+      "a": "Na⁺/K⁺-ATPase maintains electrochemical gradients.",
+      "source": "pp. 650–654",
+      "coreExpansion": true
+    },
+    {
+      "id": "34-661",
+      "chapter": 34,
+      "topic": "Antioxidants",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which enzyme decomposes hydrogen peroxide into water and oxygen?",
+      "options": [
+        "Catalase",
+        "Superoxide dismutase",
+        "Glutathione reductase",
+        "Xanthine oxidase"
+      ],
+      "a": "Catalase detoxifies peroxide without using glutathione.",
+      "source": "pp. 655–661",
+      "coreExpansion": true
+    },
+    {
+      "id": "34-662",
+      "chapter": 34,
+      "topic": "Oxidative stress",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which radical can be formed by the Fenton reaction?",
+      "options": [
+        "Hydroxyl radical",
+        "Nitrogen radical only",
+        "Methyl radical only",
+        "Superoxide exclusively"
+      ],
+      "a": "Ferrous iron reacts with peroxide to generate highly reactive hydroxyl radicals.",
+      "source": "pp. 655–661",
+      "coreExpansion": true
+    },
+    {
+      "id": "35-663",
+      "chapter": 35,
+      "topic": "Environment",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which fungal toxin is associated with hepatotoxicity and liver cancer risk?",
+      "options": [
+        "Aflatoxin B₁",
+        "Botulinum toxin",
+        "Tetanus toxin",
+        "Cholera toxin"
+      ],
+      "a": "Aflatoxin can contaminate improperly stored food and form DNA-reactive metabolites.",
+      "source": "pp. 662–668",
+      "coreExpansion": true
+    },
+    {
+      "id": "36-664",
+      "chapter": 36,
+      "topic": "Diabetes",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which pancreatic cells produce insulin?",
+      "options": [
+        "β cells",
+        "α cells",
+        "δ cells",
+        "PP cells"
+      ],
+      "a": "β cells secrete insulin; α cells secrete glucagon.",
+      "source": "pp. 669–684",
+      "coreExpansion": true
+    },
+    {
+      "id": "36-665",
+      "chapter": 36,
+      "topic": "Diabetes",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which metabolic process increases with severe insulin deficiency and promotes ketoacidosis?",
+      "options": [
+        "Hepatic ketogenesis",
+        "Muscle glycogen synthesis",
+        "Adipose glucose uptake",
+        "Hepatic glycogenesis"
+      ],
+      "a": "Unrestrained lipolysis supplies fatty acids for hepatic ketone production.",
+      "source": "pp. 669–684",
+      "coreExpansion": true
+    },
+    {
+      "id": "36-666",
+      "chapter": 36,
+      "topic": "Diabetes",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which peptide is released in equimolar amounts with endogenous insulin?",
+      "options": [
+        "C-peptide",
+        "Glucagon",
+        "Somatostatin",
+        "Amylin in equimolar amount"
+      ],
+      "a": "Proinsulin cleavage releases insulin and C-peptide.",
+      "source": "pp. 669–684",
+      "coreExpansion": true
+    },
+    {
+      "id": "37-667",
+      "chapter": 37,
+      "topic": "Cancer",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which gene class normally restrains cell proliferation?",
+      "options": [
+        "Tumor suppressor genes",
+        "Activated oncogenes",
+        "Ribosomal RNA genes only",
+        "Mitochondrial tRNA genes only"
+      ],
+      "a": "Loss of tumor suppressor function can permit unregulated growth.",
+      "source": "pp. 685–694",
+      "coreExpansion": true
+    },
+    {
+      "id": "37-668",
+      "chapter": 37,
+      "topic": "Cancer",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which protein is a key mediator of DNA damage-induced cell-cycle arrest?",
+      "options": [
+        "p53",
+        "Hemoglobin",
+        "Albumin",
+        "Myosin"
+      ],
+      "a": "p53 coordinates responses to DNA damage including arrest and apoptosis.",
+      "source": "pp. 685–694",
+      "coreExpansion": true
+    },
+    {
+      "id": "38-669",
+      "chapter": 38,
+      "topic": "HIV",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which receptor is central to HIV entry into helper T cells?",
+      "options": [
+        "CD4",
+        "CD8",
+        "CD19",
+        "CD56"
+      ],
+      "a": "HIV entry requires CD4 and an appropriate coreceptor.",
+      "source": "pp. 695–702",
+      "coreExpansion": true
+    },
+    {
+      "id": "38-670",
+      "chapter": 38,
+      "topic": "HIV",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which viral enzyme inserts reverse-transcribed viral DNA into host DNA?",
+      "options": [
+        "Integrase",
+        "Protease",
+        "Reverse transcriptase",
+        "Neuraminidase"
+      ],
+      "a": "Integrase catalyzes integration into the host genome.",
+      "source": "pp. 695–702",
+      "coreExpansion": true
+    },
+    {
+      "id": "39-671",
+      "chapter": 39,
+      "topic": "Bioorganic chemistry",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What are enantiomers?",
+      "options": [
+        "Nonsuperimposable mirror-image stereoisomers",
+        "Identical molecules with different names",
+        "Constitutional isomers always",
+        "Isotopes of the same atom"
+      ],
+      "a": "Enantiomers differ in three-dimensional configuration.",
+      "source": "pp. 703–707",
+      "coreExpansion": true
+    },
+    {
+      "id": "39-672",
+      "chapter": 39,
+      "topic": "Bioorganic chemistry",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Does the D/L designation specify the sign of optical rotation?",
+      "options": [
+        "No, it specifies relative configuration",
+        "Yes, D always means positive rotation",
+        "Yes, L always means positive rotation",
+        "Only for proteins does it specify rotation"
+      ],
+      "a": "D/L configuration and measured optical rotation are independent designations.",
+      "source": "pp. 703–707",
+      "coreExpansion": true
+    },
+    {
+      "id": "40-673",
+      "chapter": 40,
+      "topic": "Buffers",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What is the pH when weak acid and conjugate base concentrations are equal?",
+      "options": [
+        "pKa",
+        "Zero",
+        "7 in every case",
+        "Twice pKa"
+      ],
+      "a": "Henderson–Hasselbalch reduces to pH = pKa at equal concentrations.",
+      "source": "pp. 708–718",
+      "coreExpansion": true
+    },
+    {
+      "id": "40-674",
+      "chapter": 40,
+      "topic": "Osmosis",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What drives osmosis across a selectively permeable membrane?",
+      "options": [
+        "Difference in effective solute concentration",
+        "Equal water chemical potential",
+        "Equal solute concentration alone",
+        "Direct ATP hydrolysis by water"
+      ],
+      "a": "Water moves in response to differences in water chemical potential.",
+      "source": "pp. 708–718",
+      "coreExpansion": true
+    },
+    {
+      "id": "41-675",
+      "chapter": 41,
+      "topic": "Chromatography",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which technique separates molecules primarily by size in a porous stationary phase?",
+      "options": [
+        "Size-exclusion chromatography",
+        "Ion-exchange chromatography",
+        "Affinity chromatography",
+        "Thin-layer chromatography exclusively"
+      ],
+      "a": "Large molecules access fewer pores and generally elute first.",
+      "source": "pp. 719–731",
+      "coreExpansion": true
+    },
+    {
+      "id": "41-676",
+      "chapter": 41,
+      "topic": "Chromatography",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which separation exploits specific binding between analyte and immobilized ligand?",
+      "options": [
+        "Affinity chromatography",
+        "Size-exclusion chromatography",
+        "Paper chromatography",
+        "Differential centrifugation"
+      ],
+      "a": "Affinity binding enables selective retention and elution.",
+      "source": "pp. 719–731",
+      "coreExpansion": true
+    },
+    {
+      "id": "41-677",
+      "chapter": 41,
+      "topic": "Centrifugation",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which property generally causes faster sedimentation at a fixed centrifugal field?",
+      "options": [
+        "Larger sedimentation coefficient",
+        "Smaller sedimentation coefficient",
+        "Complete density matching",
+        "Greater resistance to movement alone"
+      ],
+      "a": "Sedimentation depends on size, shape, buoyancy and friction.",
+      "source": "pp. 719–731",
+      "coreExpansion": true
+    },
+    {
+      "id": "41-678",
+      "chapter": 41,
+      "topic": "Immunoassays",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What generates the measurable signal in conventional ELISA?",
+      "options": [
+        "An enzyme-linked detection reaction",
+        "DNA polymerase amplification only",
+        "Direct sedimentation",
+        "Unlabelled light scattering only"
+      ],
+      "a": "An enzyme label converts substrate to a detectable product.",
+      "source": "pp. 719–731",
+      "coreExpansion": true
+    },
+    {
+      "id": "41-679",
+      "chapter": 41,
+      "topic": "Immunoassays",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which method produces monoclonal antibodies by fusing antibody-producing cells with immortal myeloma cells?",
+      "options": [
+        "Hybridoma technology",
+        "PCR",
+        "Southern blotting",
+        "Gel filtration"
+      ],
+      "a": "Hybridomas combine antibody specificity with sustained growth.",
+      "source": "pp. 719–731",
+      "coreExpansion": true
+    },
+    {
+      "id": "41-680",
+      "chapter": 41,
+      "topic": "Electrophoresis",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What does SDS primarily do in SDS-PAGE?",
+      "options": [
+        "Denatures proteins and provides a roughly uniform charge-to-mass ratio",
+        "Preserves every native complex",
+        "Amplifies DNA",
+        "Removes all peptide bonds"
+      ],
+      "a": "SDS allows separation primarily by polypeptide size.",
+      "source": "pp. 719–731",
+      "coreExpansion": true
+    },
+    {
+      "id": "42-681",
+      "chapter": 42,
+      "topic": "Immunity",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which MHC class presents endogenous peptides to CD8 T cells?",
+      "options": [
+        "MHC I",
+        "MHC II",
+        "IgM",
+        "Complement C3"
+      ],
+      "a": "MHC I presents intracellularly derived peptides to cytotoxic T cells.",
+      "source": "pp. 732–736",
+      "coreExpansion": true
+    },
+    {
+      "id": "42-682",
+      "chapter": 42,
+      "topic": "Immunity",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which MHC class typically presents extracellularly derived peptides to CD4 T cells?",
+      "options": [
+        "MHC II",
+        "MHC I",
+        "IgG",
+        "Complement C5"
+      ],
+      "a": "Professional antigen-presenting cells express MHC II.",
+      "source": "pp. 732–736",
+      "coreExpansion": true
+    },
+    {
+      "id": "42-683",
+      "chapter": 42,
+      "topic": "Complement",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which complement fragment is a major opsonin?",
+      "options": [
+        "C3b",
+        "C3a",
+        "C5a",
+        "C1 inhibitor"
+      ],
+      "a": "C3b promotes phagocytic recognition of coated targets.",
+      "source": "pp. 732–736",
+      "coreExpansion": true
+    },
+    {
+      "id": "42-684",
+      "chapter": 42,
+      "topic": "Immunoglobulins",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which antibody class predominates in mucosal secretions?",
+      "options": [
+        "IgA",
+        "IgG",
+        "IgM",
+        "IgD"
+      ],
+      "a": "Secretory IgA supports mucosal defense.",
+      "source": "pp. 732–736",
+      "coreExpansion": true
+    },
+    {
+      "id": "43-685",
+      "chapter": 43,
+      "topic": "Inheritance",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "What is the recurrence probability for an affected child of two carriers of an autosomal recessive disorder?",
+      "options": [
+        "25%",
+        "0%",
+        "50%",
+        "75%"
+      ],
+      "a": "Each parent transmits the pathogenic allele with probability 1/2; both transmissions occur with probability 1/4.",
+      "source": "pp. 737–744",
+      "coreExpansion": true
+    },
+    {
+      "id": "43-686",
+      "chapter": 43,
+      "topic": "Chromosomal disorders",
+      "type": "MCQ",
+      "kind": "foundation",
+      "q": "Which chromosome trisomy causes Down syndrome?",
+      "options": [
+        "21",
+        "18",
+        "13",
+        "16"
+      ],
+      "a": "Down syndrome is most commonly caused by trisomy 21.",
+      "source": "pp. 737–744",
+      "coreExpansion": true
     }
   ]
 }
