@@ -170,3 +170,94 @@
 :root[data-layout=laptop] #prefs{width:min(80vw,660px)}
 }
 @media(min-width:1120px){:root[data-layout=laptop] .tabbar{top:0;right:auto;bottom:0;width:168px;padding:24px 10px;background:var(--paper);border-top:0;border-right:1px solid var(--line);backdrop-filter:none}:root[data-layout=laptop] .tabinner{display:flex;flex-direction:column;gap:9px}:root[data-layout=laptop] .tabbar button{justify-content:flex-start;padding:12px;min-height:50px}:root[data-layout=laptop] body>main{margin-left:168px;margin-right:auto;padding-bottom:32px;max-width:calc(100vw - 168px)}}
+
+/* v2.6 — Quiet Glass: surface styling only, no changes to learning or layout logic */
+:root{
+ --glass-bg:#eef4f0;
+ --glass-canvas:radial-gradient(ellipse at 8% 0%,#dcece4 0,transparent 45%),radial-gradient(ellipse at 100% 28%,#e1eaf0 0,transparent 42%),linear-gradient(145deg,#f5f8f5,#eaf1ed);
+ --glass-card:linear-gradient(155deg,rgba(255,255,255,.92),rgba(255,255,255,.58));
+ --glass-hero:linear-gradient(145deg,rgba(255,255,255,.88),rgba(210,235,220,.68));
+ --glass-edge:#c9dcd1;--glass-highlight:rgba(255,255,255,.95);
+ --glass-shadow:0 4px 14px rgba(29,66,50,.055),inset 0 1px 0 var(--glass-highlight);
+ --glass-deep-shadow:0 10px 32px rgba(29,66,50,.09),inset 0 1px 0 var(--glass-highlight);
+ --glass-chrome:rgba(247,251,248,.91);
+ --glass-choice:linear-gradient(145deg,rgba(255,255,255,.96),rgba(246,251,248,.78));
+ --glass-green:linear-gradient(150deg,#287c5b,#176348);
+ --glass-answer:linear-gradient(145deg,#f1f9f2,#e7f3eb);
+ --glass-hover:#b0cebb;
+}
+:root[data-theme=dark]{
+ --glass-bg:#101110;
+ --glass-canvas:radial-gradient(ellipse at 5% 0%,#202c26 0,transparent 42%),radial-gradient(ellipse at 100% 25%,#1c2528 0,transparent 40%),linear-gradient(150deg,#121514,#101110);
+ --glass-card:linear-gradient(145deg,rgba(45,50,47,.9),rgba(27,30,28,.82));
+ --glass-hero:linear-gradient(145deg,rgba(43,58,49,.88),rgba(25,33,29,.91));
+ --glass-edge:#414b44;--glass-highlight:rgba(255,255,255,.075);
+ --glass-shadow:0 4px 16px #0003,inset 0 1px 0 var(--glass-highlight);
+ --glass-deep-shadow:0 12px 36px #0004,inset 0 1px 0 var(--glass-highlight);
+ --glass-chrome:rgba(22,26,23,.94);
+ --glass-choice:linear-gradient(145deg,#2c312e,#222623);
+ --glass-green:linear-gradient(145deg,#37634a,#284b38);
+ --glass-answer:linear-gradient(145deg,#26382d,#1e2b23);
+ --glass-hover:#6d8975;
+}
+:root, :root[data-theme=dark]{background:var(--glass-bg)}
+body,[data-theme=dark] body{background:var(--glass-canvas);background-attachment:fixed}
+.hero,[data-theme=dark] .hero{background:var(--glass-hero);border:1px solid var(--glass-edge);box-shadow:var(--glass-deep-shadow);border-radius:24px}
+.stat,.mode,.progressrow,details,.tapcard,.topic-section,.pathdiagram,
+[data-theme=dark] .stat,[data-theme=dark] .mode,[data-theme=dark] .progressrow,[data-theme=dark] details,[data-theme=dark] .tapcard,[data-theme=dark] .pathdiagram{
+ background:var(--glass-card);border:1px solid var(--glass-edge);box-shadow:var(--glass-shadow);color:var(--ink)
+}
+.stat{border-radius:14px}.mode,.progressrow,details,.topic-section{border-radius:16px}
+.mode span{font-size:22px}.mode b{letter-spacing:-.2px}
+.apphead .header-actions>button,.apphead .layout-select,.studytools .layout-select,.studytools .theme-toggle,.studytools #closeStudy{
+ background:var(--glass-card);border:1px solid var(--glass-edge);box-shadow:var(--glass-shadow)
+}
+#homeOverall,#homeCoverage,.milestone-meter,[data-theme=dark] #homeOverall,[data-theme=dark] #homeCoverage,[data-theme=dark] .milestone-meter{
+ background:var(--glass-card);border-color:var(--glass-edge);box-shadow:inset 0 1px 0 var(--glass-highlight)
+}
+.primary,[data-theme=dark] .primary{background:var(--glass-green);border:1px solid var(--glass-hover);box-shadow:0 4px 10px #245c3920,inset 0 1px 0 #ffffff24;color:#fff}
+.learning-entry,[data-theme=dark] .learning-entry{background:var(--glass-hero);border:1px solid var(--glass-hover);box-shadow:var(--glass-shadow);color:var(--green)}
+.chapter{background:var(--glass-card);border:1px solid var(--glass-edge);border-radius:12px;padding:10px;margin:6px 0;box-shadow:inset 0 1px 0 var(--glass-highlight)}
+[data-theme=dark] .chapter{border-color:var(--glass-edge)}
+.chapter:has(input:checked){border-color:var(--glass-hover)}
+.tabbar,[data-theme=dark] .tabbar{background:var(--glass-chrome);border-color:var(--glass-edge);box-shadow:0 -4px 24px #263d3010;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.tabbar button[aria-current=page],[data-theme=dark] .tabbar button[aria-current=page]{background:var(--glass-hero);border:1px solid var(--glass-edge);box-shadow:inset 0 1px 0 var(--glass-highlight);color:var(--green)}
+dialog,[data-theme=dark] dialog{background:var(--glass-canvas);border:1px solid var(--glass-edge);box-shadow:var(--glass-deep-shadow)}
+#study .dialoghead,#study .sessionmeter,#study .studyactions,#study .keyboard-help{background:var(--glass-chrome)}
+#study .dialoghead{border-bottom:1px solid var(--glass-edge)}
+#study #question{background:var(--glass-card);border:1px solid var(--glass-edge);border-radius:17px;padding:11px 13px;box-shadow:var(--glass-shadow)}
+#study #question h2{margin-bottom:5px}
+#study #question.tapcard{background:var(--glass-card);border-color:var(--glass-edge)}
+#study #answers .mcq-choice:not(.correct):not(.incorrect):not(.neutral){
+ background:var(--glass-choice);border:1px solid var(--glass-edge);box-shadow:var(--glass-shadow);color:var(--ink)
+}
+#study #answers .mcq-choice.correct{box-shadow:inset 0 1px 0 #ffffff24,0 0 0 1px #259b5930!important}
+#study #answers .mcq-choice.incorrect{box-shadow:inset 0 1px 0 #ffffff24,0 0 0 1px #ce555530!important}
+#study #answers .mcq-choice .choice-letter{font-weight:750}
+#study .answer,[data-theme=dark] #study .answer{background:var(--glass-answer);border:1px solid var(--glass-hover);box-shadow:inset 0 1px 0 var(--glass-highlight)}
+#study .context-card{background:var(--glass-card);border:1px solid var(--glass-edge);border-radius:16px;box-shadow:var(--glass-shadow)}
+#study .context-reaction{border-color:var(--glass-edge)}
+#study .card-tools-row button:not([aria-pressed=true]){background:var(--glass-card);border-color:var(--glass-edge);box-shadow:inset 0 1px 0 var(--glass-highlight)}
+#study .swipechoices button{box-shadow:var(--glass-shadow)}
+#topicDialog .topic-header,#topicDialog .topic-footer{background:var(--glass-chrome)}
+@media(hover:hover) and (pointer:fine){
+ .mode:hover,.apphead .header-actions>button:hover,#study #answers .mcq-choice:not(:disabled):hover{border-color:var(--glass-hover);box-shadow:var(--glass-deep-shadow)}
+}
+@media(min-width:900px){
+ :root[data-layout=laptop] #study #question{padding:16px 19px;border-radius:20px}
+ :root[data-layout=laptop] #study #question h2{margin:8px 0 3px}
+ :root[data-layout=laptop] #biggerPicture{background:transparent;border-color:var(--glass-edge)}
+ :root[data-layout=laptop] #study .context-card{padding:9px 15px;margin:3px 0 8px}
+ :root[data-layout=laptop] #study .sessionmeter{border-color:var(--glass-edge)}
+}
+@media(min-width:1120px){:root[data-layout=laptop] .tabbar{background:var(--glass-chrome);border-right-color:var(--glass-edge);box-shadow:none}}
+@media(max-width:640px){
+ body,[data-theme=dark] body{background-attachment:scroll}
+ #study[open],#prefs[open]{border:0}
+ #study #question{padding:9px 11px}
+ #study #answers .mcq-choice{border-radius:13px}
+ .tabbar{-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+}
+@media(prefers-reduced-motion:reduce){button,.mode,#answers .mcq-choice{transition:none!important}}
+@media(prefers-contrast:more){:root{--glass-edge:#799486;--glass-hover:#42745b}:root[data-theme=dark]{--glass-edge:#858e88;--glass-hover:#a6c5b1}}
+@media(forced-colors:active){#study #answers .mcq-choice.correct{border:3px double Highlight!important}#study #answers .mcq-choice.incorrect{border:3px dashed CanvasText!important}}
