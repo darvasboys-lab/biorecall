@@ -104,3 +104,5 @@
 
 /* v2.3 core curriculum ledger */
 .core-curriculum-panel #coreChapter{display:block;width:100%;min-height:46px;margin:6px 0 12px;padding:8px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);font:inherit}.core-objective{display:grid;grid-template-columns:20px minmax(0,1fr);gap:4px 8px;align-items:start;padding:9px 0;border-top:1px solid var(--line);font-size:13px;line-height:1.4}.core-objective .core-status{color:var(--green);font-weight:700}.core-objective small{grid-column:2;font-size:11px}.core-curriculum-panel .meter{margin:8px 0}
+
+.assist-status{margin:0 0 7px;padding:7px 9px;border:1px solid #cda95b;border-radius:9px;background:#fff5dc;color:#765519;font-size:12px;font-weight:650}.assist-status[hidden]{display:none!important}[data-theme=dark] .assist-status{background:#30271c;color:#dec28d;border-color:#685132}
